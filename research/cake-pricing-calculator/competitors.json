@@ -1,0 +1,301 @@
+{
+ "pages": {
+  "https://www.omnicalculator.com/food/cake-pricing": {
+   "url": "https://www.omnicalculator.com/food/cake-pricing",
+   "finalUrl": "https://www.omnicalculator.com/food/cake-pricing",
+   "mode": "offline-parse",
+   "domain": "www.omnicalculator.com",
+   "fetchedAt": "2026-11-29T04:50:19.146Z",
+   "title": "Cake Pricing Calculator",
+   "metaDescription": "Estimate the total cost of baking a cake with this cake pricing calculator.",
+   "canonical": "https://www.omnicalculator.com/food/cake-pricing",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Cake Pricing Calculator"
+   ],
+   "h2": [
+    "Ingredient calculator for a homemade cake",
+    "How to price a cake calculator: homemade cake prices",
+    "Cake pricing calculator",
+    "FAQs"
+   ],
+   "h3": [
+    "How much does a cake cost?",
+    "How to price cakes?",
+    "How to develop pricing strategy for cakes?",
+    "How to price a wedding cake?",
+    "How much does it cost to bake a cheesecake?"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Cake Pricing Calculator"
+    },
+    {
+     "level": 2,
+     "text": "Ingredient calculator for a homemade cake"
+    },
+    {
+     "level": 2,
+     "text": "How to price a cake calculator: homemade cake prices"
+    },
+    {
+     "level": 2,
+     "text": "Cake pricing calculator"
+    },
+    {
+     "level": 2,
+     "text": "FAQs"
+    },
+    {
+     "level": 3,
+     "text": "How much does a cake cost?"
+    },
+    {
+     "level": 3,
+     "text": "How to price cakes?"
+    },
+    {
+     "level": 3,
+     "text": "How to develop pricing strategy for cakes?"
+    },
+    {
+     "level": 3,
+     "text": "How to price a wedding cake?"
+    },
+    {
+     "level": 3,
+     "text": "How much does it cost to bake a cheesecake?"
+    }
+   ],
+   "wordCount": 1110,
+   "avgSentenceWords": 18,
+   "faqs": [
+    "How much does a cake cost?",
+    "How to price cakes?",
+    "How to develop pricing strategy for cakes?",
+    "How to price a wedding cake?",
+    "How much does it cost to bake a cheesecake?",
+    "So, how much does a cake cost in total and what to include in the price?"
+   ],
+   "faqSchemaCount": 5,
+   "topics": [
+    {
+     "term": "cake",
+     "weight": 39
+    },
+    {
+     "term": "price",
+     "weight": 24
+    },
+    {
+     "term": "cost",
+     "weight": 17
+    },
+    {
+     "term": "calculator",
+     "weight": 16
+    },
+    {
+     "term": "ingredients",
+     "weight": 13
+    },
+    {
+     "term": "baking",
+     "weight": 10
+    },
+    {
+     "term": "cake pricing",
+     "weight": 9
+    },
+    {
+     "term": "cake cost",
+     "weight": 9
+    },
+    {
+     "term": "much",
+     "weight": 9
+    },
+    {
+     "term": "pricing",
+     "weight": 8
+    },
+    {
+     "term": "cakes",
+     "weight": 8
+    },
+    {
+     "term": "need",
+     "weight": 8
+    },
+    {
+     "term": "pricing calculator",
+     "weight": 8
+    },
+    {
+     "term": "flour",
+     "weight": 7
+    },
+    {
+     "term": "electricity",
+     "weight": 6
+    },
+    {
+     "term": "used",
+     "weight": 6
+    },
+    {
+     "term": "homemade cake",
+     "weight": 6
+    },
+    {
+     "term": "labor",
+     "weight": 5
+    },
+    {
+     "term": "total",
+     "weight": 5
+    },
+    {
+     "term": "equipment",
+     "weight": 5
+    },
+    {
+     "term": "etc",
+     "weight": 5
+    },
+    {
+     "term": "boxes",
+     "weight": 5
+    },
+    {
+     "term": "ingredient",
+     "weight": 5
+    },
+    {
+     "term": "needed",
+     "weight": 5
+    },
+    {
+     "term": "include",
+     "weight": 5
+    },
+    {
+     "term": "delivery",
+     "weight": 5
+    },
+    {
+     "term": "cake servings",
+     "weight": 5
+    },
+    {
+     "term": "cake price",
+     "weight": 5
+    },
+    {
+     "term": "cake prices",
+     "weight": 5
+    },
+    {
+     "term": "hourly rate",
+     "weight": 5
+    }
+   ],
+   "claims": [
+    "To price a cake, most of the bakers charge per slice, between $3 and $8 per one serving.",
+    "Baking a cheesecake at home costs around $14.",
+    "Making a cheesecake by yourself is cheaper than buying one at the store (around $1.5 per serving), but it takes a lot of time, and the price may vary, depending on the quality of ingredients used."
+   ],
+   "schemaTypes": [
+    "Article",
+    "FAQPage"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 0,
+   "lists": 4,
+   "images": 0,
+   "videos": 0,
+   "calculatorInputs": [],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": null,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": false,
+    "examples": false,
+    "stepByStep": true,
+    "costEstimate": true,
+    "chart": false,
+    "definitions": false,
+    "tips": false
+   },
+   "eeat": {
+    "author": "Dominika Śmiałek",
+    "published": "2020-12-30T11:37:41.913Z",
+    "modified": "2026-08-04T15:04:21.594Z",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 1809,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": false
+   },
+   "links": {
+    "internal": 22,
+    "external": 1,
+    "contentInternal": 6,
+    "contentExternal": 1,
+    "internalAnchors": [
+     "cake servings calculator",
+     "ice cream calculator",
+     "donut calculator",
+     "oil to butter conversion",
+     "health benefits of dark chocolate",
+     "cooking measurement converter"
+    ],
+    "internalSample": [
+     "https://www.omnicalculator.com/food/cake-serving",
+     "https://www.omnicalculator.com/food/ice-cream",
+     "https://www.omnicalculator.com/food/donut",
+     "https://www.omnicalculator.com/food/oil-to-butter",
+     "https://www.omnicalculator.com/food/chocolate",
+     "https://www.omnicalculator.com/food/cooking-measurement"
+    ],
+    "externalSample": [
+     "https://google.com/preferences/source?q=omnicalculator.com"
+    ]
+   },
+   "pageType": "tool (JS-rendered; inputs not parsed)",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://craftybase.com/cake-pricing-calculator": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.calculate.co.nz/cake-pricing-calculator.php": [
+   "unreachable (fetch failed)"
+  ],
+  "https://best-calculators.com/food-cooking/cake-pricing/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://calculators.sg/cake-pricing-calculator": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

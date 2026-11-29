@@ -1,0 +1,645 @@
+{
+ "pages": {
+  "https://www.inchcalculator.com/convert/from-megawatt/": {
+   "url": "https://www.inchcalculator.com/convert/from-megawatt/",
+   "finalUrl": "https://www.inchcalculator.com/convert/from-megawatt/",
+   "mode": "offline-parse",
+   "domain": "www.inchcalculator.com",
+   "fetchedAt": "2026-11-29T04:50:33.477Z",
+   "title": "Megawatt (MW) Power Conversion Calculator - Inch Calculator",
+   "metaDescription": "Convert megawatts (MW) to another unit of power such as watts, microwatts, or milliwatts. Learn the formulas for megawatt power conversions.",
+   "canonical": "https://www.inchcalculator.com/convert/from-megawatt/",
+   "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "lang": "en",
+   "h1": [
+    "Megawatt Conversion Calculator"
+   ],
+   "h2": [
+    "Tell Us What You Think",
+    "Result: Converted Measurement",
+    "Megawatt Conversion Calculators",
+    "What Is a Megawatt?",
+    "Cite This Page",
+    "How Much Is a Megawatt?",
+    "How to Convert Megawatts",
+    "Megawatt Conversion Table",
+    "References",
+    "Other Power Units",
+    "Tell Us What You Think!",
+    "About"
+   ],
+   "h3": [
+    "SI Units",
+    "US Customary & Imperial Units",
+    "Other Units",
+    "SI Units",
+    "US Customary & Imperial Units",
+    "Other Units"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Megawatt Conversion Calculator"
+    },
+    {
+     "level": 2,
+     "text": "Tell Us What You Think"
+    },
+    {
+     "level": 2,
+     "text": "Result: Converted Measurement"
+    },
+    {
+     "level": 2,
+     "text": "Megawatt Conversion Calculators"
+    },
+    {
+     "level": 3,
+     "text": "SI Units"
+    },
+    {
+     "level": 3,
+     "text": "US Customary & Imperial Units"
+    },
+    {
+     "level": 3,
+     "text": "Other Units"
+    },
+    {
+     "level": 2,
+     "text": "What Is a Megawatt?"
+    },
+    {
+     "level": 2,
+     "text": "Cite This Page"
+    },
+    {
+     "level": 2,
+     "text": "How Much Is a Megawatt?"
+    },
+    {
+     "level": 2,
+     "text": "How to Convert Megawatts"
+    },
+    {
+     "level": 2,
+     "text": "Megawatt Conversion Table"
+    },
+    {
+     "level": 2,
+     "text": "References"
+    },
+    {
+     "level": 2,
+     "text": "Other Power Units"
+    },
+    {
+     "level": 3,
+     "text": "SI Units"
+    },
+    {
+     "level": 3,
+     "text": "US Customary & Imperial Units"
+    },
+    {
+     "level": 3,
+     "text": "Other Units"
+    }
+   ],
+   "wordCount": 1108,
+   "avgSentenceWords": 55,
+   "faqs": [
+    "What Is a Megawatt?",
+    "How Much Is a Megawatt?"
+   ],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "000 000",
+     "weight": 183
+    },
+    {
+     "term": "btu",
+     "weight": 23
+    },
+    {
+     "term": "kcal",
+     "weight": 20
+    },
+    {
+     "term": "megawatts",
+     "weight": 17
+    },
+    {
+     "term": "conversion",
+     "weight": 13
+    },
+    {
+     "term": "megawatt",
+     "weight": 12
+    },
+    {
+     "term": "power",
+     "weight": 9
+    },
+    {
+     "term": "units",
+     "weight": 8
+    },
+    {
+     "term": "unit",
+     "weight": 7
+    },
+    {
+     "term": "converter",
+     "weight": 7
+    },
+    {
+     "term": "conversions",
+     "weight": 7
+    },
+    {
+     "term": "megawatt conversion",
+     "weight": 6
+    },
+    {
+     "term": "convert",
+     "weight": 6
+    },
+    {
+     "term": "converter megawatts",
+     "weight": 6
+    },
+    {
+     "term": "hour",
+     "weight": 6
+    },
+    {
+     "term": "conversion factor",
+     "weight": 6
+    },
+    {
+     "term": "calculator",
+     "weight": 5
+    },
+    {
+     "term": "value",
+     "weight": 5
+    },
+    {
+     "term": "convert megawatts",
+     "weight": 5
+    },
+    {
+     "term": "units megawatts",
+     "weight": 5
+    },
+    {
+     "term": "below",
+     "weight": 4
+    },
+    {
+     "term": "measurement",
+     "weight": 4
+    },
+    {
+     "term": "factor",
+     "weight": 4
+    },
+    {
+     "term": "conversion calculator",
+     "weight": 3
+    },
+    {
+     "term": "another unit",
+     "weight": 3
+    },
+    {
+     "term": "calculators",
+     "weight": 3
+    },
+    {
+     "term": "watts",
+     "weight": 3
+    },
+    {
+     "term": "customary imperial",
+     "weight": 3
+    },
+    {
+     "term": "imperial units",
+     "weight": 3
+    },
+    {
+     "term": "horsepower",
+     "weight": 3
+    }
+   ],
+   "claims": [
+    "Megawatts can be abbreviated as MW; for example, 1 megawatt can be written as 1 MW.",
+    "One megawatt is the power equal to 1,000,000 watts, or the energy consumption at a rate of 1,000,000 joules per second.",
+    "A conversion factor is a numerical value used to change the units of a measurement without changing the value.[1] You can find the conversion factors for megawatts in the conversion table below."
+   ],
+   "schemaTypes": [
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 1,
+   "lists": 7,
+   "images": 1,
+   "videos": 0,
+   "calculatorInputs": [
+    "Convert Megawatts To",
+    "Megawatts"
+   ],
+   "selectOptionsSample": "watts microwatts milliwatts kilowatts horsepower btu per hour kilocalories per hour",
+   "unitToggle": true,
+   "wordsBeforeTool": 19,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": true,
+    "reset": false
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": true,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": true,
+    "tips": false
+   },
+   "eeat": {
+    "author": "Joe Sexton",
+    "published": "2013-11-10",
+    "modified": "2025-05-09T14:38:56+00:00",
+    "authoritativeSources": [
+     "https://www.nist.gov/pml/owm/metric-si/unit-conversion"
+    ]
+   },
+   "ux": {
+    "htmlKB": 116,
+    "adNetworks": [
+     "gpt",
+     "adthrive"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": true
+   },
+   "links": {
+    "internal": 47,
+    "external": 11,
+    "contentInternal": 24,
+    "contentExternal": 5,
+    "internalAnchors": [
+     "below",
+     "megawatts to watts converter",
+     "megawatts to microwatts converter",
+     "megawatts to milliwatts converter",
+     "megawatts to kilowatts converter",
+     "megawatts to horsepower converter",
+     "megawatts to btu per hour converter",
+     "megawatts to kilocalories per hour converter",
+     "Full bio",
+     "Megawatt Conversion Calculator",
+     "power",
+     "watt",
+     "SI",
+     "electrical calculators",
+     "watts",
+     "joules",
+     "second",
+     "conversion table below",
+     "converters above",
+     "watt conversions"
+    ],
+    "internalSample": [
+     "https://www.inchcalculator.com/convert/from-megawatt/#idx_how_calculator_works",
+     "https://www.inchcalculator.com/convert/megawatt-to-watt/",
+     "https://www.inchcalculator.com/convert/megawatt-to-microwatt/",
+     "https://www.inchcalculator.com/convert/megawatt-to-milliwatt/",
+     "https://www.inchcalculator.com/convert/megawatt-to-kilowatt/",
+     "https://www.inchcalculator.com/convert/megawatt-to-horsepower/",
+     "https://www.inchcalculator.com/convert/megawatt-to-btu-per-hour/",
+     "https://www.inchcalculator.com/convert/megawatt-to-kilocalorie-per-hour/",
+     "https://www.inchcalculator.com/author/joe-sexton/",
+     "https://www.inchcalculator.com/convert/from-megawatt/",
+     "https://www.inchcalculator.com/convert/power/",
+     "https://www.inchcalculator.com/convert/from-watt/",
+     "https://www.inchcalculator.com/si-international-system-of-units/",
+     "https://www.inchcalculator.com/electrical-calculators/",
+     "https://www.inchcalculator.com/convert/from-joule/",
+     "https://www.inchcalculator.com/convert/from-second/",
+     "https://www.inchcalculator.com/convert/from-megawatt/#idx_conversion_table",
+     "https://www.inchcalculator.com/convert/from-megawatt/#idx_conversion_calculators",
+     "https://www.inchcalculator.com/convert/from-microwatt/",
+     "https://www.inchcalculator.com/convert/from-milliwatt/",
+     "https://www.inchcalculator.com/convert/from-kilowatt/",
+     "https://www.inchcalculator.com/convert/from-horsepower/",
+     "https://www.inchcalculator.com/convert/from-btu-per-hour/",
+     "https://www.inchcalculator.com/convert/from-kilocalorie-per-hour/"
+    ],
+    "externalSample": [
+     "https://www.facebook.com/share.php?u=https%3A%2F%2Fwww.inchcalculator.com%2Fconvert%2Ffrom-megawatt%2F",
+     "https://twitter.com/share?url=https%3A%2F%2Fwww.inchcalculator.com%2Fconvert%2Ffrom-megawatt%2F&text=Conversion+Calculators",
+     "https://www.pinterest.com/pin/create/bookmarklet/?url=https%3A%2F%2Fwww.inchcalculator.com%2Fconvert%2Ffrom-megawatt%2F&text=Conversion+Calculators",
+     "https://www.google.com/preferences/source?q=inchcalculator.com",
+     "https://www.nist.gov/pml/owm/metric-si/unit-conversion"
+    ]
+   },
+   "pageType": "tool",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  },
+  "https://www.omnicalculator.com/conversion/power-conversion": {
+   "url": "https://www.omnicalculator.com/conversion/power-conversion",
+   "finalUrl": "https://www.omnicalculator.com/conversion/power-conversion",
+   "mode": "offline-parse",
+   "domain": "www.omnicalculator.com",
+   "fetchedAt": "2026-11-29T04:50:41.993Z",
+   "title": "Power Converter",
+   "metaDescription": "Switch between twenty different units with this power converter!",
+   "canonical": "https://www.omnicalculator.com/conversion/power-conversion",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Power Converter"
+   ],
+   "h2": [
+    "Power units",
+    "Power conversions",
+    "What is a watt?",
+    "SI multiples for watt (W)",
+    "Horsepower 🐎 and its types",
+    "Power converter – how to use"
+   ],
+   "h3": [],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Power Converter"
+    },
+    {
+     "level": 2,
+     "text": "Power units"
+    },
+    {
+     "level": 2,
+     "text": "Power conversions"
+    },
+    {
+     "level": 2,
+     "text": "What is a watt?"
+    },
+    {
+     "level": 2,
+     "text": "SI multiples for watt (W)"
+    },
+    {
+     "level": 2,
+     "text": "Horsepower 🐎 and its types"
+    },
+    {
+     "level": 2,
+     "text": "Power converter – how to use"
+    },
+    {
+     "level": 3,
+     "text": "Related calculators"
+    }
+   ],
+   "wordCount": 1482,
+   "avgSentenceWords": 32,
+   "faqs": [
+    "What is a watt?"
+   ],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "watt",
+     "weight": 43
+    },
+    {
+     "term": "power",
+     "weight": 40
+    },
+    {
+     "term": "horsepower",
+     "weight": 27
+    },
+    {
+     "term": "watts",
+     "weight": 16
+    },
+    {
+     "term": "btu",
+     "weight": 13
+    },
+    {
+     "term": "calculator",
+     "weight": 11
+    },
+    {
+     "term": "units",
+     "weight": 11
+    },
+    {
+     "term": "power converter",
+     "weight": 11
+    },
+    {
+     "term": "converter",
+     "weight": 10
+    },
+    {
+     "term": "value",
+     "weight": 9
+    },
+    {
+     "term": "mechanical",
+     "weight": 8
+    },
+    {
+     "term": "mechanical horsepower",
+     "weight": 8
+    },
+    {
+     "term": "hour",
+     "weight": 7
+    },
+    {
+     "term": "second",
+     "weight": 7
+    },
+    {
+     "term": "unit",
+     "weight": 7
+    },
+    {
+     "term": "air",
+     "weight": 7
+    },
+    {
+     "term": "equal",
+     "weight": 7
+    },
+    {
+     "term": "horsepowers",
+     "weight": 6
+    },
+    {
+     "term": "metric",
+     "weight": 6
+    },
+    {
+     "term": "convert",
+     "weight": 6
+    },
+    {
+     "term": "between",
+     "weight": 6
+    },
+    {
+     "term": "different",
+     "weight": 6
+    },
+    {
+     "term": "power units",
+     "weight": 6
+    },
+    {
+     "term": "air horsepower",
+     "weight": 6
+    },
+    {
+     "term": "metric horsepower",
+     "weight": 6
+    },
+    {
+     "term": "boiler horsepower",
+     "weight": 6
+    },
+    {
+     "term": "radio",
+     "weight": 6
+    },
+    {
+     "term": "radar receivers",
+     "weight": 6
+    },
+    {
+     "term": "kcal",
+     "weight": 5
+    },
+    {
+     "term": "conversion",
+     "weight": 5
+    }
+   ],
+   "claims": [],
+   "schemaTypes": [
+    "Article"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 1,
+   "lists": 5,
+   "images": 1,
+   "videos": 0,
+   "calculatorInputs": [],
+   "selectOptionsSample": "",
+   "unitToggle": true,
+   "wordsBeforeTool": null,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": true,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": true,
+    "tips": false
+   },
+   "eeat": {
+    "author": "Hanna Pamuła",
+    "published": "2018-09-19T12:04:02.590Z",
+    "modified": "2026-09-07T23:13:50.120Z",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 553,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": false
+   },
+   "links": {
+    "internal": 27,
+    "external": 1,
+    "contentInternal": 11,
+    "contentExternal": 1,
+    "internalAnchors": [
+     "dbm to watts calculator",
+     "energy converter",
+     "force of one newton",
+     "RMS to watts calculator",
+     "power factor calculator",
+     "torque to horsepower calculator",
+     "VPD Calculator (Vapor Pressure Deficit)",
+     "Sod Calculator",
+     "Molar Mass Calculator",
+     "Stone Weight Calculator",
+     "Board and Batten Calculator"
+    ],
+    "internalSample": [
+     "https://www.omnicalculator.com/conversion/dbm-to-watts",
+     "https://www.omnicalculator.com/conversion/energy-conversion",
+     "https://www.omnicalculator.com/conversion/force-conversion",
+     "https://www.omnicalculator.com/conversion/rms-to-watts",
+     "https://www.omnicalculator.com/physics/power-factor",
+     "https://www.omnicalculator.com/conversion/torque-to-horsepower",
+     "https://www.omnicalculator.com/biology/vapor-pressure-deficit",
+     "https://www.omnicalculator.com/biology/sod",
+     "https://www.omnicalculator.com/chemistry/molar-mass",
+     "https://www.omnicalculator.com/construction/stone",
+     "https://www.omnicalculator.com/construction/board-and-batten"
+    ],
+    "externalSample": [
+     "https://google.com/preferences/source?q=omnicalculator.com"
+    ]
+   },
+   "pageType": "tool (JS-rendered; inputs not parsed)",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://rapidtables.com/convert/power/megaw-to-watt.html": [
+   "unreachable (fetch failed)"
+  ],
+  "https://everycalculators.com/how-to-calculate-megawatt.html": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.newark.com/power-conversion-calculator": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

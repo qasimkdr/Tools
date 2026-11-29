@@ -1,0 +1,20 @@
+{
+ "pages": {},
+ "failed": {
+  "https://smartasset.com/taxes/new-jersey-tax-calculator": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.bankrate.com/taxes/new-jersey-state-taxes": [
+   "disallowed by robots.txt"
+  ],
+  "https://www.efile.com/new-jersey-tax-estimator": [
+   "unreachable (fetch failed)"
+  ],
+  "https://ustax.tools/new-jersey-tax-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://jupid.com/income-tax-calculator/new-jersey": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

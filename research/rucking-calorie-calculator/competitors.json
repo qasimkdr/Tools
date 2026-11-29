@@ -1,0 +1,20 @@
+{
+ "pages": {},
+ "failed": {
+  "https://www.goruck.com/pages/rucking-calorie-calculator": [
+   "unreachable (fetch failed)"
+  ],
+  "https://calculator.academy/rucking-calorie-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://getfitcraft.com/tools/rucking-calorie-calculator": [
+   "unreachable (fetch failed)"
+  ],
+  "https://shreddeddad.com/rucking-calorie-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://everycalculators.com/rucking-calorie-calculator.html": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "keywords": {
+  "new jersey tax calculator": {
+   "fetchedAt": "2026-11-29T04:49:40.261Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 1300,
+   "fileKd": 13,
+   "fileIntent": "I",
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://smartasset.com/taxes/newjersey-tax-calculator",
+     "domain": "smartasset.com",
+     "title": "newjersey tax calculator",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://smartasset.com/taxes/new-jersey-tax-calculator",
+     "domain": "smartasset.com",
+     "title": "Overview of New Jersey Taxes",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://www.talent.com/tax-calculator/New+Jersey-90000",
+     "domain": "www.talent.com",
+     "title": "Income Tax Calculator New Jersey",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://www.bankrate.com/taxes/new-jersey-state-taxes",
+     "domain": "www.bankrate.com",
+     "title": "new jersey state taxes",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://www.efile.com/new-jersey-tax-estimator",
+     "domain": "www.efile.com",
+     "title": "New Jersey Tax Estimator",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://ustax.tools/new-jersey-tax-calculator/",
+     "domain": "ustax.tools",
+     "title": "New Jersey Tax Calculator",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://www.timetrex.com/resources/new-jersey-payroll-tax-calculator",
+     "domain": "www.timetrex.com",
+     "title": "Free New Jersey Payroll Tax Calculator",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://smartasset.com/taxes/newjersey-paycheck-calculator",
+     "domain": "smartasset.com",
+     "title": "newjersey paycheck calculator",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://jupid.com/income-tax-calculator/new-jersey",
+     "domain": "jupid.com",
+     "title": "New Jersey Tax Calculator",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://www.aarp.org/states/new-jersey/state-taxes-guide/",
+     "domain": "www.aarp.org",
+     "title": "state taxes guide",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "new-jersey-tax-calculator",
+ "page": "new-jersey-tax-calculator",
+ "category": "finance",
+ "name": "New Jersey Tax Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T04:49:40.261Z",
+ "topCompetitors": [
+  {
+   "domain": "smartasset.com",
+   "bestRank": 1,
+   "keywords": 3,
+   "urls": [
+    "https://smartasset.com/taxes/newjersey-tax-calculator",
+    "https://smartasset.com/taxes/new-jersey-tax-calculator",
+    "https://smartasset.com/taxes/newjersey-paycheck-calculator"
+   ]
+  },
+  {
+   "domain": "talent.com",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://www.talent.com/tax-calculator/New+Jersey-90000"
+   ]
+  },
+  {
+   "domain": "bankrate.com",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://www.bankrate.com/taxes/new-jersey-state-taxes"
+   ]
+  },
+  {
+   "domain": "efile.com",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://www.efile.com/new-jersey-tax-estimator"
+   ]
+  },
+  {
+   "domain": "ustax.tools",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://ustax.tools/new-jersey-tax-calculator/"
+   ]
+  },
+  {
+   "domain": "jupid.com",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://jupid.com/income-tax-calculator/new-jersey"
+   ]
+  },
+  {
+   "domain": "aarp.org",
+   "bestRank": 10,
+   "keywords": 1,
+   "urls": [
+    "https://www.aarp.org/states/new-jersey/state-taxes-guide/"
+   ]
+  }
+ ]
+}

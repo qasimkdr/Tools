@@ -1,0 +1,180 @@
+{
+ "keywords": {
+  "cake pricing calculator": {
+   "fetchedAt": "2026-11-29T04:49:40.291Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 1300,
+   "fileKd": 12,
+   "fileIntent": "C",
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://www.omnicalculator.com/food/cake-pricing",
+     "domain": "www.omnicalculator.com",
+     "title": "Cake Pricing Calculator",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://www.etsy.com/listing/4598876375",
+     "domain": "www.etsy.com",
+     "title": "Cake Pricing Calculator Spreadsheet",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://craftybase.com/cake-pricing-calculator",
+     "domain": "craftybase.com",
+     "title": "Free Maker Resources",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://paperform.co/templates/custom-cake-and-dessert-pricing-calculator",
+     "domain": "paperform.co",
+     "title": "Custom Cake and Dessert Pricing Calculator",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://jotform.com/blog/how-to-price-cake",
+     "domain": "jotform.com",
+     "title": "How to price a cake",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://www.calculate.co.nz/cake-pricing-calculator.php",
+     "domain": "www.calculate.co.nz",
+     "title": "Cake Pricing Calculator",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://veenaazmanov.com/cake-pricing-price-cakes/",
+     "domain": "veenaazmanov.com",
+     "title": "Cake Pricing – How to Price your cakes",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://elfsight.com/calculator-form-widget/templates/shopify-cake-price-calculator",
+     "domain": "elfsight.com",
+     "title": "Cake Price Calculator",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://calculators.sg/cake-pricing-calculator",
+     "domain": "calculators.sg",
+     "title": "Cake Pricing Calculator",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://best-calculators.com/food-cooking/cake-pricing/",
+     "domain": "best-calculators.com",
+     "title": "Cake Pricing Calculator - Total and Per-Serving Price",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "cake-pricing-calculator",
+ "page": "cake-pricing-calculator",
+ "category": "everyday",
+ "name": "Cake Pricing Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T04:49:40.291Z",
+ "topCompetitors": [
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://www.omnicalculator.com/food/cake-pricing"
+   ]
+  },
+  {
+   "domain": "etsy.com",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://www.etsy.com/listing/4598876375"
+   ]
+  },
+  {
+   "domain": "craftybase.com",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://craftybase.com/cake-pricing-calculator"
+   ]
+  },
+  {
+   "domain": "paperform.co",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://paperform.co/templates/custom-cake-and-dessert-pricing-calculator"
+   ]
+  },
+  {
+   "domain": "jotform.com",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://jotform.com/blog/how-to-price-cake"
+   ]
+  },
+  {
+   "domain": "calculate.co.nz",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://www.calculate.co.nz/cake-pricing-calculator.php"
+   ]
+  },
+  {
+   "domain": "veenaazmanov.com",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://veenaazmanov.com/cake-pricing-price-cakes/"
+   ]
+  },
+  {
+   "domain": "elfsight.com",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://elfsight.com/calculator-form-widget/templates/shopify-cake-price-calculator"
+   ]
+  },
+  {
+   "domain": "calculators.sg",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://calculators.sg/cake-pricing-calculator"
+   ]
+  },
+  {
+   "domain": "best-calculators.com",
+   "bestRank": 10,
+   "keywords": 1,
+   "urls": [
+    "https://best-calculators.com/food-cooking/cake-pricing/"
+   ]
+  }
+ ]
+}

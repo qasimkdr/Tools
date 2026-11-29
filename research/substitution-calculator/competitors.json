@@ -1,0 +1,293 @@
+{
+ "pages": {
+  "https://www.omnicalculator.com/math/substitution-method": {
+   "url": "https://www.omnicalculator.com/math/substitution-method",
+   "finalUrl": "https://www.omnicalculator.com/math/substitution-method",
+   "mode": "offline-parse",
+   "domain": "www.omnicalculator.com",
+   "fetchedAt": "2026-11-29T04:50:48.517Z",
+   "title": "Substitution Method Calculator",
+   "metaDescription": "Substitution method calculator shows you step-by-step how to solve systems of linear equations using the substitution method.",
+   "canonical": "https://www.omnicalculator.com/math/substitution-method",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Substitution Method Calculator"
+   ],
+   "h2": [
+    "What are systems of linear equations?",
+    "What is the substitution method?",
+    "How to use our substitution method calculator",
+    "Substitution method step-by-step",
+    "Substitution method examples with answers"
+   ],
+   "h3": [],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Substitution Method Calculator"
+    },
+    {
+     "level": 2,
+     "text": "What are systems of linear equations?"
+    },
+    {
+     "level": 2,
+     "text": "What is the substitution method?"
+    },
+    {
+     "level": 2,
+     "text": "How to use our substitution method calculator"
+    },
+    {
+     "level": 2,
+     "text": "Substitution method step-by-step"
+    },
+    {
+     "level": 2,
+     "text": "Substitution method examples with answers"
+    },
+    {
+     "level": 3,
+     "text": "Related calculators"
+    }
+   ],
+   "wordCount": 1148,
+   "avgSentenceWords": 22,
+   "faqs": [
+    "What are systems of linear equations?",
+    "What is the substitution method?"
+   ],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "substitution method",
+     "weight": 50
+    },
+    {
+     "term": "method",
+     "weight": 37
+    },
+    {
+     "term": "substitution",
+     "weight": 33
+    },
+    {
+     "term": "solve",
+     "weight": 25
+    },
+    {
+     "term": "equation",
+     "weight": 25
+    },
+    {
+     "term": "calculator",
+     "weight": 19
+    },
+    {
+     "term": "equations",
+     "weight": 19
+    },
+    {
+     "term": "system",
+     "weight": 18
+    },
+    {
+     "term": "linear equations",
+     "weight": 12
+    },
+    {
+     "term": "linear",
+     "weight": 11
+    },
+    {
+     "term": "method calculator",
+     "weight": 11
+    },
+    {
+     "term": "systems",
+     "weight": 9
+    },
+    {
+     "term": "first equation",
+     "weight": 9
+    },
+    {
+     "term": "second equation",
+     "weight": 9
+    },
+    {
+     "term": "step",
+     "weight": 8
+    },
+    {
+     "term": "variables",
+     "weight": 8
+    },
+    {
+     "term": "first",
+     "weight": 7
+    },
+    {
+     "term": "substitute",
+     "weight": 7
+    },
+    {
+     "term": "second",
+     "weight": 6
+    },
+    {
+     "term": "solving systems",
+     "weight": 6
+    },
+    {
+     "term": "variable",
+     "weight": 6
+    },
+    {
+     "term": "solution",
+     "weight": 6
+    },
+    {
+     "term": "see",
+     "weight": 5
+    },
+    {
+     "term": "method steps",
+     "weight": 5
+    },
+    {
+     "term": "above equation",
+     "weight": 5
+    },
+    {
+     "term": "coefficients",
+     "weight": 4
+    },
+    {
+     "term": "precision",
+     "weight": 4
+    },
+    {
+     "term": "want",
+     "weight": 4
+    },
+    {
+     "term": "have",
+     "weight": 4
+    },
+    {
+     "term": "solving",
+     "weight": 4
+    }
+   ],
+   "claims": [
+    "Substitution Method Calculator We solve the system of linear equations: a1x + b1y = c1 a2x + b2y = c2 Enter the coefficients into the fields below."
+   ],
+   "schemaTypes": [
+    "Article"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 0,
+   "lists": 9,
+   "images": 0,
+   "videos": 0,
+   "calculatorInputs": [],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": null,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": true,
+    "costEstimate": false,
+    "chart": true,
+    "definitions": true,
+    "tips": false
+   },
+   "eeat": {
+    "author": "Anna Szczepanek",
+    "published": "2020-10-15T08:49:43.249Z",
+    "modified": "2026-07-05T15:35:35.026Z",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 610,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": false
+   },
+   "links": {
+    "internal": 30,
+    "external": 1,
+    "contentInternal": 14,
+    "contentExternal": 1,
+    "internalAnchors": [
+     "how to graph quadratic inequalities",
+     "Cramer's rule",
+     "elimination method calculator",
+     "linear combination calculator",
+     "system of equations calculator",
+     "Least Common Multiple Calculator",
+     "Absolute Value Calculator",
+     "Interval Notation Calculator",
+     "Least Common Denominator Calculator",
+     "Null Space Calculator",
+     "Trig Identities Calculator",
+     "Partial Fraction Decomposition Calculator",
+     "Unit Rate Calculator",
+     "Exponential Function Calculator"
+    ],
+    "internalSample": [
+     "https://www.omnicalculator.com/math/graphing-quadratic-inequalities",
+     "https://www.omnicalculator.com/math/cramers-rule",
+     "https://www.omnicalculator.com/math/elimination-method",
+     "https://www.omnicalculator.com/math/linear-combination",
+     "https://www.omnicalculator.com/math/systems-of-equations",
+     "https://www.omnicalculator.com/math/least-common-multiple",
+     "https://www.omnicalculator.com/math/absolute-value",
+     "https://www.omnicalculator.com/math/interval-notation",
+     "https://www.omnicalculator.com/math/least-common-denominator",
+     "https://www.omnicalculator.com/math/null-space",
+     "https://www.omnicalculator.com/math/trig-identities",
+     "https://www.omnicalculator.com/math/partial-fraction-decomposition",
+     "https://www.omnicalculator.com/math/unit-rate",
+     "https://www.omnicalculator.com/math/exponential-function"
+    ],
+    "externalSample": [
+     "https://google.com/preferences/source?q=omnicalculator.com"
+    ]
+   },
+   "pageType": "tool (JS-rendered; inputs not parsed)",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://cuemath.com/calculators/substitution-method-calculator": [
+   "unreachable (fetch failed)"
+  ],
+  "https://mathcracker.com/system-equations-substitution-method-calculator": [
+   "unreachable (fetch failed)"
+  ],
+  "https://mathcheck.net/calculators/substitution-method": [
+   "unreachable (fetch failed)"
+  ],
+  "https://byjus.com/substitution-method-calculator": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

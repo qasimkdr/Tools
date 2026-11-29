@@ -1,0 +1,165 @@
+{
+ "keywords": {
+  "substitution calculator": {
+   "fetchedAt": "2026-11-29T04:49:40.354Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 1600,
+   "fileKd": 12,
+   "fileIntent": "I",
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://www.pearson.com/channels/it-IT/calculators/substitution-method-calculator",
+     "domain": "www.pearson.com",
+     "title": "substitution method calculator",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://www.omnicalculator.com/math/substitution-method",
+     "domain": "www.omnicalculator.com",
+     "title": "Substitution method",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://cuemath.com/calculators/substitution-method-calculator",
+     "domain": "cuemath.com",
+     "title": "Substitution Method Calculator",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://brightchamps.com/math/calculators/substitution-method-calculator",
+     "domain": "brightchamps.com",
+     "title": "Substitution Method Calculator",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://mathcracker.com/system-equations-substitution-method-calculator",
+     "domain": "mathcracker.com",
+     "title": "System of Equations: Substitution Method Calculator",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://mathcheck.net/calculators/substitution-method",
+     "domain": "mathcheck.net",
+     "title": "substitution method",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://totalcalchub.com/us/academic/substitution-calculator",
+     "domain": "totalcalchub.com",
+     "title": "Substitution Calculator 2026 update",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://byjus.com/substitution-method-calculator",
+     "domain": "byjus.com",
+     "title": "Substitution Method",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://everycalculators.com/calculator-substitution.html",
+     "domain": "everycalculators.com",
+     "title": "calculator substitution",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "substitution-calculator",
+ "page": "substitution-calculator",
+ "category": "math",
+ "name": "Substitution Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T04:49:40.354Z",
+ "topCompetitors": [
+  {
+   "domain": "pearson.com",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://www.pearson.com/channels/it-IT/calculators/substitution-method-calculator"
+   ]
+  },
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://www.omnicalculator.com/math/substitution-method"
+   ]
+  },
+  {
+   "domain": "cuemath.com",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://cuemath.com/calculators/substitution-method-calculator"
+   ]
+  },
+  {
+   "domain": "brightchamps.com",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://brightchamps.com/math/calculators/substitution-method-calculator"
+   ]
+  },
+  {
+   "domain": "mathcracker.com",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://mathcracker.com/system-equations-substitution-method-calculator"
+   ]
+  },
+  {
+   "domain": "mathcheck.net",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://mathcheck.net/calculators/substitution-method"
+   ]
+  },
+  {
+   "domain": "totalcalchub.com",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://totalcalchub.com/us/academic/substitution-calculator"
+   ]
+  },
+  {
+   "domain": "byjus.com",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://byjus.com/substitution-method-calculator"
+   ]
+  },
+  {
+   "domain": "everycalculators.com",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://everycalculators.com/calculator-substitution.html"
+   ]
+  }
+ ]
+}
