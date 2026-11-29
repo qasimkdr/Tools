@@ -49,7 +49,9 @@ npm run lint
 pkill -f "http.server 4173"; rm -rf .next out && SHOW_SCHEDULED=1 npm run build && npm run test:e2e -- --trace off
 npm run seo:gaps -- --slugs a,b,c,d,e             # review every ✗; build it or log the skip reason in the brief
 (cd out && python3 -m http.server 4173 &) ; node scripts/seo/self-score.mjs   # ours must beat the best competitor
-npm run seo:screens -- <tmp-dir> a b c d e ; pkill -f "http.server 4173"
+npm run seo:screens -- <tmp-dir> a b c d e        # errors, overflow, cut-off content, text too wide for its field
+npm run seo:review -- <tmp-dir> a b c d e         # full-page desktop+mobile chunks: LOOK AT EVERY IMAGE, fix, repeat (docs/03)
+pkill -f "http.server 4173"
 rm -rf .next out && npm run build && node scripts/check-links.mjs && node scripts/check-schedule.mjs
 # 9. Commit on the session branch, push, fast-forward main, push main (non-negotiable 6). Then report.
 ```

@@ -41,7 +41,7 @@ export default function DeckingCalculator() {
   };
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+    <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
       <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Decking calculator">
         <Segmented label="Units" value={m ? "m" : "ft"} onChange={switchUnit} options={[{ id: "ft", label: "Imperial (ft, in)" }, { id: "m", label: "Metric (m, mm)" }]} />
         <div className="grid grid-cols-2 gap-3">
@@ -63,7 +63,7 @@ export default function DeckingCalculator() {
         </div>
         <details className="rounded-xl border border-[var(--border)] p-3" open={Number(s.steps) > 0}>
           <summary className="cursor-pointer text-sm font-semibold">Deck stairs (treads)</summary>
-          <div className="mt-3 grid grid-cols-3 gap-3">
+          <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
             <Field id="steps" label="Number of steps" value={s.steps} onChange={(v) => set("steps", v)} min={0} inputMode="numeric" />
             <Field id="sw" label="Stair width" suffix={m ? "m" : "ft"} value={s.sw} onChange={(v) => set("sw", v)} min={0} />
             <Field id="td" label="Tread depth" suffix={m ? "mm" : "in"} value={s.td} onChange={(v) => set("td", v)} min={0} hint={m ? "Two 140 mm boards ≈ 286 mm" : "Two 5½″ boards ≈ 11¼″"} />

@@ -23,7 +23,7 @@ export default function PondCalculator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Pond calculator">
           <Segmented label="Units" value={m ? "m" : "ft"} onChange={toggle} options={[{ id: "ft", label: "Feet (US gallons)" }, { id: "m", label: "Meters (liters)" }]} />
           <Segmented label="Shape" value={shape} onChange={(v2) => set("sh", v2)} options={[{ id: "rect", label: "Rectangle" }, { id: "round", label: "Round" }, { id: "oval", label: "Oval / irregular" }]} />

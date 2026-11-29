@@ -31,7 +31,7 @@ export default function PlateRollingCalculator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Plate rolling calculator">
           <Segmented label="Calculate" value={rev ? "dia" : "len"} onChange={(v) => set("m", v)} options={[{ id: "len", label: "Blank length from diameter" }, { id: "dia", label: "Diameter from plate length" }]} />
           <Segmented label="Units" value={mm ? "mm" : "in"} onChange={toggle} options={[{ id: "mm", label: "Metric (mm)" }, { id: "in", label: "Imperial (in)" }]} />
@@ -52,7 +52,7 @@ export default function PlateRollingCalculator() {
           <fieldset className="grid grid-cols-2 gap-3">
             <legend className="label">Weight and stock (optional)</legend>
             <Field id="w" label="Plate width (cylinder height)" suffix={lU} value={s.w} onChange={(v) => set("w", v)} min={0} />
-            <div>
+            <div className="col-span-2 sm:col-span-1">
               <label htmlFor="mat" className="label">Material</label>
               <select id="mat" className="field" value={mat} onChange={(e) => set("mat", e.target.value)}>{MATS.map((m2) => <option key={m2} value={m2}>{MATERIALS[m2].label}</option>)}</select>
             </div>
@@ -91,8 +91,8 @@ export default function PlateRollingCalculator() {
       {!err && !rev && <div>
         <h2 className="text-base font-semibold">Blank length for other thicknesses ({ref.toUpperCase()} {D} {lU}{ang < 360 ? `, ${ang}°` : ""})</h2>
         <div className="mt-3 overflow-x-auto rounded-xl border border-[var(--border)]">
-          <table className="w-full text-sm" data-testid="table">
-            <thead className="bg-[var(--surface-2)]"><tr className="text-left"><th className="px-3 py-1.5">Thickness</th><th className="px-3">Blank length</th><th className="px-3">Neutral diameter</th></tr></thead>
+          <table className="w-full whitespace-nowrap text-sm" data-testid="table">
+            <thead className="bg-[var(--surface-2)]"><tr className="text-left"><th className="px-3 py-1.5">Thickness</th><th className="px-3">Blank length</th><th className="px-3">Neutral dia.</th></tr></thead>
             <tbody>{(mm ? sizes : [0.125, 0.1875, 0.25, 0.375, 0.5, 0.75, 1]).map((tt) => { const n2 = neutralDia(D, ref, tt, k); return <tr key={tt} className="border-t border-[var(--border)]"><td className="px-3 py-1">{tt} {lU}</td><td className="px-3">{r(blankLength(n2, ang) + allow, mm ? 1 : 3)} {lU}</td><td className="px-3">{r(n2, mm ? 1 : 3)}</td></tr>; })}</tbody>
           </table>
         </div>

@@ -32,7 +32,7 @@ export default function BrickCalculator() {
   };
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+    <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
       <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Brick calculator">
         <Segmented label="Units" value={m ? "m" : "ft"} onChange={switchUnit} options={[{ id: "ft", label: "Imperial (ft, in)" }, { id: "m", label: "Metric (m, mm)" }]} />
         <div className="grid grid-cols-2 gap-3">

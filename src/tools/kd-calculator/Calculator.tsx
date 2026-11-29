@@ -21,7 +21,7 @@ export default function KdCalculator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="K/D ratio calculator">
           <div className="grid grid-cols-3 gap-3">
             <Field id="k" label="Kills" value={s.k} onChange={(v) => set("k", v)} min={0} inputMode="numeric" />

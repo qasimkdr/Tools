@@ -30,7 +30,7 @@ export default function SidingCalculator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Siding calculator">
           <Segmented label="Units" value={m ? "m" : "ft"} onChange={toggle} options={[{ id: "ft", label: "Imperial (ft, sq ft)" }, { id: "m", label: "Metric (m, m²)" }]} />
           <div className="overflow-x-auto">
@@ -39,21 +39,21 @@ export default function SidingCalculator() {
               <thead><tr className="text-left text-xs subtle"><th className="pb-1 pr-2 font-medium">Wall</th><th className="pr-2 font-medium">Width</th><th className="pr-2 font-medium">Height</th><th className="font-medium">Gable peak</th></tr></thead>
               <tbody>{wallsIn.map((x, i) => <tr key={i}>
                 <td className="pr-2">{i + 1}</td>
-                {[0, 1, 2].map((k) => <td key={k} className="py-0.5 pr-2"><input aria-label={`Wall ${i + 1} ${["width", "height", "gable peak height"][k]}`} type="number" min={0} step="any" className="field !py-1.5 w-20" value={[x.w, x.h, x.gable][k] || ""} onChange={(e) => setWall(i, k, e.target.value)} /></td>)}
+                {[0, 1, 2].map((k) => <td key={k} className="py-0.5 pr-2"><input aria-label={`Wall ${i + 1} ${["width", "height", "gable peak height"][k]}`} type="number" min={0} step="any" className="field !py-1.5 w-full min-w-[4.5rem]" value={[x.w, x.h, x.gable][k] || ""} onChange={(e) => setWall(i, k, e.target.value)} /></td>)}
               </tr>)}</tbody>
             </table>
-            <div className="mt-2 flex gap-2 text-xs">
-              <button type="button" className="rounded-lg border border-[var(--border)] px-2.5 py-1 font-semibold" onClick={() => set("walls", `${s.walls}|~~`)} disabled={walls.length >= 12}>+ Add wall</button>
-              {walls.length > 1 && <button type="button" className="rounded-lg border border-[var(--border)] px-2.5 py-1 font-semibold" onClick={() => set("walls", s.walls.split("|").slice(0, -1).join("|"))}>Remove last</button>}
+            <div className="mt-2 flex flex-wrap items-center gap-2 text-xs">
+              <button type="button" className="rounded-lg border border-[var(--border)] px-2.5 py-1 font-semibold whitespace-nowrap" onClick={() => set("walls", `${s.walls}|~~`)} disabled={walls.length >= 12}>+ Add wall</button>
+              {walls.length > 1 && <button type="button" className="rounded-lg border border-[var(--border)] px-2.5 py-1 font-semibold whitespace-nowrap" onClick={() => set("walls", s.walls.split("|").slice(0, -1).join("|"))}>Remove last</button>}
               <span className="subtle">Gable peak = height of the triangle above the wall (0 if none).</span>
             </div>
           </div>
-          <fieldset className="grid grid-cols-3 gap-3">
+          <fieldset className="grid grid-cols-2 gap-3 sm:grid-cols-3">
             <legend className="label">Openings to subtract</legend>
-            <Field id="wn" label="Windows" value={s.wn} onChange={(v) => set("wn", v)} min={0} inputMode="numeric" />
+            <div className="col-span-2 sm:col-span-1"><Field id="wn" label="Windows" value={s.wn} onChange={(v) => set("wn", v)} min={0} inputMode="numeric" /></div>
             <Field id="ww" label="Window width" suffix={U} value={s.ww} onChange={(v) => set("ww", v)} min={0} />
             <Field id="wh" label="Window height" suffix={U} value={s.wh} onChange={(v) => set("wh", v)} min={0} />
-            <Field id="dn" label="Doors" value={s.dn} onChange={(v) => set("dn", v)} min={0} inputMode="numeric" />
+            <div className="col-span-2 sm:col-span-1"><Field id="dn" label="Doors" value={s.dn} onChange={(v) => set("dn", v)} min={0} inputMode="numeric" /></div>
             <Field id="dw" label="Door width" suffix={U} value={s.dw} onChange={(v) => set("dw", v)} min={0} />
             <Field id="dh" label="Door height" suffix={U} value={s.dh} onChange={(v) => set("dh", v)} min={0} />
           </fieldset>
@@ -67,7 +67,7 @@ export default function SidingCalculator() {
         </form>
         <ResultCard error={err} label="Siding to order" value={err ? "–" : <span data-testid="squares">{o.squaresRounded} squares</span>}>
           {!err && <>
-            <p className="mt-1 text-sm muted">{r(A(o.withWaste), 0)} {AU} including {waste}% waste ({r(o.squares, 2)} squares; 1 square = 100 sq ft).</p>
+            <p className="mt-1 text-sm muted">{r(A(o.withWaste), 1)} {AU} including {waste}% waste ({r(o.squares, 3)} squares; 1 square = 100 sq ft).</p>
             <dl className="mt-3 grid grid-cols-2 gap-3 text-sm">
               <Stat k="Wall area" v={`${r(A(a.wallArea), 0)} ${AU}`} />
               <Stat k="Gable area" v={`${r(A(a.gableArea), 0)} ${AU}`} />
@@ -82,7 +82,7 @@ export default function SidingCalculator() {
                 <li>Walls: {walls.filter((x) => x.w && x.h).map((x) => `${x.w}×${x.h}`).join(" + ")} = {r(a.wallArea, 0)} sq ft</li>
                 {a.gableArea > 0 && <li>Gables: {walls.filter((x) => x.gable > 0).map((x) => `${x.w}×${x.gable}÷2`).join(" + ")} = {r(a.gableArea, 0)} sq ft</li>}
                 <li>Openings: windows {r(win, 1)} + doors {r(door, 1)}{Number(s.other) ? ` + other ${s.other}` : ""} = {r(openings, 1)} sq ft</li>
-                <li>Net = {r(a.wallArea + a.gableArea, 0)} − {r(openings, 0)} = {r(a.net, 0)} sq ft; × {1 + waste / 100} = {r(o.withWaste, 0)} sq ft → {r(o.squares, 2)} → {o.squaresRounded} squares</li>
+                <li>Net = {r(a.wallArea + a.gableArea, 0)} − {r(openings, 0)} = {r(a.net, 0)} sq ft; × {1 + waste / 100} = {r(o.withWaste, 1)} sq ft → {r(o.squares, 3)} → {o.squaresRounded} squares</li>
               </ol>
             </details>
           </>}

@@ -30,7 +30,7 @@ export default function SheepGestationCalculator({ buildISO }: { buildISO: strin
   const timeline: [number, string][] = [[CYCLE, "One cycle after breeding: ewes that come back into heat (new raddle mark) did not settle."], [len - 42, "Last 6 weeks: most of the lambs' growth happens now; raise the ewe's nutrition (ask your vet or adviser)."], [len - 28, "About 4 weeks before lambing: pre-lambing vaccinations are commonly given now; follow your vet's program."], [len - 7, "One week out: lambing pens, colostrum, iodine and supplies ready; watch for udder fill and a sunken flank."]];
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+    <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
       <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Sheep gestation calculator">
         <Segmented label="I want to" value={mode} onChange={(v) => set("mode", v)} options={[{ id: "ewe", label: "Date one ewe" }, { id: "flock", label: "Flock (ram in/out)" }, { id: "plan", label: "Plan backwards" }]} />
         <div>

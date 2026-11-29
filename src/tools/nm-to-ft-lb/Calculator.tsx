@@ -18,7 +18,7 @@ export default function NmToFtLb() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Torque converter">
           <Field id="v" label="Torque" value={s.v} onChange={(x) => set("v", x)} />
           <div className="grid grid-cols-[1fr_auto_1fr] items-end gap-2">

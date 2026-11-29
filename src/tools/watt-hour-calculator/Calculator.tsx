@@ -36,7 +36,7 @@ export default function WattHourCalculator() {
   const value = mode === "runtime" ? hm(run) : `${f(wh, wh < 10 ? 2 : 1)} Wh`;
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+    <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
       <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Watt hour calculator">
         <Segmented label="Calculate" value={mode} onChange={(v) => set("mode", v)} options={[{ id: "power", label: "Watts × hours" }, { id: "battery", label: "Battery capacity" }, { id: "runtime", label: "Runtime" }]} />
         {mode === "power" && <div className="grid grid-cols-2 gap-3">

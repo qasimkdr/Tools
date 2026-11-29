@@ -24,7 +24,8 @@
     "seo:self": "node scripts/seo/self-score.mjs",
     "seo:gaps": "node scripts/seo/gaps.mjs",
     "seo:record-text": "node scripts/seo/record-text.mjs",
-    "seo:screens": "node scripts/seo/screens.mjs"
+    "seo:screens": "node scripts/seo/screens.mjs",
+    "seo:review": "node scripts/seo/review-shots.mjs"
   },
   "dependencies": {
     "mathjs": "15.2.0",

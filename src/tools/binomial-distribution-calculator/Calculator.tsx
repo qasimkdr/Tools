@@ -32,7 +32,7 @@ export default function BinomialCalculator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Binomial distribution calculator">
           <div className="grid grid-cols-2 gap-3">
             <Field id="n" label="Number of trials (n)" value={s.n} onChange={(v) => set("n", v)} min={1} inputMode="numeric" />

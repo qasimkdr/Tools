@@ -25,7 +25,7 @@ export default function BindingCalculator() {
   };
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+    <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
       <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Quilt binding calculator">
         <Segmented label="Units" value={metric ? "cm" : "in"} onChange={switchUnit} options={[{ id: "in", label: "Inches" }, { id: "cm", label: "Centimeters" }]} />
         <div>

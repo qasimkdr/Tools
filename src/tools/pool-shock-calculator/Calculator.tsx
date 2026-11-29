@@ -30,7 +30,7 @@ export default function PoolShockCalculator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Pool shock calculator">
           <Segmented label="Pool volume" value={vm} onChange={(v) => set("vm", v)} options={[{ id: "known", label: "I know it" }, { id: "rect", label: "Rectangle" }, { id: "round", label: "Round" }, { id: "oval", label: "Oval" }]} />
           {vm === "known" ? <Field id="gal" label="Pool volume" suffix="gal" value={s.gal} onChange={(v) => set("gal", v)} min={0} hint="US gallons" />
@@ -52,7 +52,7 @@ export default function PoolShockCalculator() {
           </div>
           <div>
             <label htmlFor="p" className="label">Shock product</label>
-            <select id="p" className="field" value={prod} onChange={(e) => { set("p", e.target.value); set("pct", ""); }}>{KEYS.map((k) => <option key={k} value={k}>{PRODUCTS[k].label}</option>)}</select>
+            <select id="p" className="field text-sm sm:text-base" value={prod} onChange={(e) => { set("p", e.target.value); set("pct", ""); }}>{KEYS.map((k) => <option key={k} value={k}>{PRODUCTS[k].label}</option>)}</select>
           </div>
           <Field id="pct" label="Available chlorine on the label (optional)" suffix="%" value={s.pct} onChange={(v) => set("pct", v)} min={0} hint={`Default ${P.pct}%; ${solid ? "by weight" : "for liquids, the % on the jug"}`} />
         </form>

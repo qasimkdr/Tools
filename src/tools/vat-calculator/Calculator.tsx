@@ -23,12 +23,12 @@ export default function VatCalculator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="VAT calculator">
           <Segmented label="Calculate" value={mode} onChange={(v) => set("m", v)} options={[{ id: "add", label: "Add VAT" }, { id: "remove", label: "Remove VAT" }, { id: "rate", label: "Find the rate" }, { id: "items", label: "Invoice items" }]} />
           {mode !== "rate" && <>
             <div className="grid grid-cols-2 gap-3">
-              <div>
+              <div className="col-span-2 sm:col-span-1">
                 <label htmlFor="c" className="label">Country</label>
                 <select id="c" className="field" value={country?.id ?? "custom"} onChange={(e) => { set("c", e.target.value); const cc = COUNTRIES.find((x) => x.id === e.target.value); if (cc) { set("rate", String(cc.rates[0])); set("cur", cc.id === "uk" ? "£" : "€"); } }}>
                   {COUNTRIES.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}<option value="custom">Other / custom rate</option>

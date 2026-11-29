@@ -46,7 +46,7 @@ export default function SubwooferBoxCalculator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Subwoofer box calculator">
           <Segmented label="Calculate" value={s.m === "ts" ? "ts" : "dims"} onChange={(v) => set("m", v)} options={[{ id: "dims", label: "Box volume & port" }, { id: "ts", label: "Box size from speaker specs" }]} />
           {s.m !== "ts" ? <>
@@ -59,7 +59,7 @@ export default function SubwooferBoxCalculator() {
               {wedge && <Field id="d2" label="Top depth" suffix={lUnit} value={s.d2} onChange={(v) => set("d2", v)} min={0} />}
               <Field id="t" label="Board thickness" suffix={lUnit} value={s.t} onChange={(v) => set("t", v)} min={0} hint={imp ? "3/4 in MDF = 0.75" : "18 mm = 1.8"} />
             </div>
-            <div className="grid grid-cols-3 gap-3">
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
               <Field id="disp" label="Sub displacement (each)" suffix={vUnit} value={s.disp} onChange={(v) => set("disp", v)} min={0} hint="Spec sheet" />
               <Field id="nsub" label="Number of subs" value={s.nsub} onChange={(v) => set("nsub", v)} min={1} inputMode="numeric" />
               <Field id="brace" label="Bracing" suffix={vUnit} value={s.brace} onChange={(v) => set("brace", v)} min={0} />
@@ -74,7 +74,7 @@ export default function SubwooferBoxCalculator() {
               </div>
               <div className="grid grid-cols-2 gap-3">
                 <Field id="fb" label="Tuning frequency" suffix="Hz" value={s.fb} onChange={(v) => set("fb", v)} min={0} hint="Car subs often 30–40 Hz" />
-                <div>
+                <div className="col-span-2 sm:col-span-1">
                   <label htmlFor="fl" className="label">Port ends</label>
                   <select id="fl" className="field" value={s.fl === "2" ? "2" : "1"} onChange={(e) => set("fl", e.target.value)}><option value="1">One flanged (k = 0.732)</option><option value="2">Both flanged (k = 0.85)</option></select>
                 </div>

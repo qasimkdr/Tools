@@ -52,7 +52,7 @@ export default function ExponentCalculator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Exponent calculator">
           <Segmented label="Calculate" value={mode} onChange={(v) => set("m", v)} options={[{ id: "power", label: "bⁿ" }, { id: "base", label: "Solve base" }, { id: "exp", label: "Solve exponent" }, { id: "rules", label: "Simplify (exponent rules)" }]} />
           {mode === "rules" ? <div>
@@ -79,6 +79,7 @@ export default function ExponentCalculator() {
               <summary className="cursor-pointer text-sm font-semibold">Step by step</summary>
               <ol className="mt-2 list-decimal space-y-1 pl-5 text-sm" data-testid="steps">
                 {nq && nq.d === 1n && nq.n >= 0n && nq.n <= 8n && <li>{s.b}^{s.n} = {Array.from({ length: Number(nq.n) }, () => `(${s.b})`).join(" × ") || "1 (anything to the power 0 is 1)"}</li>}
+                {nq && nq.d === 1n && nq.n > 8n && <li>{s.b}^{s.n} = {s.b} multiplied by itself {String(nq.n)} times ({s.b} × {s.b} × … × {s.b})</li>}
                 {n < 0 && <li>Negative exponent: b^−n = 1 ÷ b^n, so {s.b}^{s.n} = 1 ÷ {s.b}^{String(-n)} = 1 ÷ {fmt(1 / val)}</li>}
                 {nq && nq.d !== 1n && <li>Fractional exponent: b^(p/q) = (q-th root of b)^p → {nq.d}-th root of {s.b} = {fmt(realPow(b, { n: 1n, d: nq.d }))}, raised to {String(nq.n)}</li>}
                 <li>= <strong>{main}</strong></li>

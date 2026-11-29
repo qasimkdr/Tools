@@ -27,18 +27,20 @@ export default function CostBasisCalculator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Cost basis calculator">
-          <div className="overflow-x-auto">
+          <div>
             <span className="label">Purchases (including reinvested dividends)</span>
-            <table className="w-full text-sm" data-testid="lots">
-              <thead><tr className="text-left text-xs subtle"><th className="pb-1 pr-2 font-medium">Date</th><th className="pr-2 font-medium">Shares</th><th className="pr-2 font-medium">Price</th><th className="font-medium">Fees</th></tr></thead>
-              <tbody>{raw.map((l, i) => <tr key={i}>
-                <td className="py-0.5 pr-2"><input aria-label={`Lot ${i + 1} date`} type="date" className="field !py-1.5" value={l.date} onChange={(e) => setLot(i, 0, e.target.value)} /></td>
-                <td className="pr-2"><input aria-label={`Lot ${i + 1} shares`} type="number" min={0} step="any" className="field !py-1.5 w-20" value={l.shares || ""} onChange={(e) => setLot(i, 1, e.target.value)} /></td>
-                <td className="pr-2"><input aria-label={`Lot ${i + 1} price per share`} type="number" min={0} step="any" className="field !py-1.5 w-20" value={l.price || ""} onChange={(e) => setLot(i, 2, e.target.value)} /></td>
-                <td><input aria-label={`Lot ${i + 1} fees`} type="number" min={0} step="any" className="field !py-1.5 w-16" value={l.fees || ""} onChange={(e) => setLot(i, 3, e.target.value)} /></td></tr>)}</tbody>
-            </table>
+            {/* one grid row per lot: date on its own line on phones, 4 columns from sm up (no sideways scrolling) */}
+            <div className="space-y-2 text-sm" data-testid="lots">
+              <div className="hidden grid-cols-[minmax(0,1.5fr)_1fr_1fr_1fr] gap-2 text-xs font-medium subtle sm:grid"><span>Date</span><span>Shares</span><span>Price</span><span>Fees</span></div>
+              {raw.map((l, i) => <div key={i} className="grid grid-cols-3 gap-2 border-b border-[var(--border)] pb-2 sm:grid-cols-[minmax(0,1.5fr)_1fr_1fr_1fr] sm:border-0 sm:pb-0">
+                <input aria-label={`Lot ${i + 1} date`} type="date" className="field col-span-3 !py-1.5 sm:col-span-1" value={l.date} onChange={(e) => setLot(i, 0, e.target.value)} />
+                <label className="min-w-0"><span className="text-[11px] subtle sm:hidden">Shares</span><input aria-label={`Lot ${i + 1} shares`} placeholder="Shares" type="number" min={0} step="any" className="field w-full min-w-0 !py-1.5" value={l.shares || ""} onChange={(e) => setLot(i, 1, e.target.value)} /></label>
+                <label className="min-w-0"><span className="text-[11px] subtle sm:hidden">Price</span><input aria-label={`Lot ${i + 1} price per share`} placeholder="Price $" type="number" min={0} step="any" className="field w-full min-w-0 !py-1.5" value={l.price || ""} onChange={(e) => setLot(i, 2, e.target.value)} /></label>
+                <label className="min-w-0"><span className="text-[11px] subtle sm:hidden">Fees</span><input aria-label={`Lot ${i + 1} fees`} placeholder="Fees $" type="number" min={0} step="any" className="field w-full min-w-0 !py-1.5" value={l.fees || ""} onChange={(e) => setLot(i, 3, e.target.value)} /></label>
+              </div>)}
+            </div>
             <div className="mt-2 flex gap-2 text-xs">
               <button type="button" className="rounded-lg border border-[var(--border)] px-2.5 py-1 font-semibold" onClick={() => set("lots", `${s.lots}|~~~`)} disabled={raw.length >= 25}>+ Add purchase</button>
               {raw.length > 1 && <button type="button" className="rounded-lg border border-[var(--border)] px-2.5 py-1 font-semibold" onClick={() => set("lots", s.lots.split("|").slice(0, -1).join("|"))}>Remove last</button>}

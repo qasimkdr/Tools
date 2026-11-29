@@ -23,7 +23,7 @@ export default function DrywallCalculator() {
   const price = Number(s.price);
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+    <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
       <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Drywall calculator">
         <div className="grid gap-3 sm:grid-cols-2">
           <Segmented label="Measure by" value={room ? "room" : "area"} onChange={(v) => set("mode", v)} options={[{ id: "room", label: "Room size" }, { id: "area", label: "Total area" }]} />

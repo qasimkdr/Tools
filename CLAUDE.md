@@ -47,6 +47,8 @@ Rows with status `hold` are policy-sensitive: never build without the owner's OK
   Many keywords at once: `npm run seo:record-text -- <file.txt>` ("## slug|keyword" then "title|url" lines).
   After building: `npm run seo:gaps -- --slugs <ids>` → feature-parity checklist `research/<id>/gaps.md` (rule 12).
   Screenshots + phone-overflow check: serve `out/` on :4173, `npm run seo:screens -- <dir> <slugs>`. `npm run seo:check` = browser health check.
+  **Visual review is mandatory every batch:** `npm run seo:review -- <dir> <slugs>` (full-page desktop + mobile chunks), then OPEN
+  and inspect every image and fix what you see before committing (docs/03 Step 6).
   Details: `docs/07-SEO-RESEARCH-PIPELINE.md`.
   Paid mode later: `npm run seo:research -- --slug <slug>` (DataForSEO).
 - `npm run test:e2e` → Playwright SEO + functional tests on the static build (desktop + mobile). Must pass before commit.
@@ -59,7 +61,7 @@ Rows with status `hold` are policy-sensitive: never build without the owner's OK
   test builds have no third-party script.
 - Hosting: Netlify (`netlify.toml`, publish `out`), auto-deploys `main`; daily rebuild via build hook in `.github/workflows/daily-build.yml`.
 - IndexNow (Bing): key file `public/271741e4e3c340c1a727f239846ca9c1.txt`, `scripts/indexnow.mjs`; pushes to main submit changed pages, Actions → daily-build → Run workflow with "indexnow_all" submits everything.
-- Visual check: `cd out && python3 -m http.server 4173` + Playwright screenshot (desktop 1366 + mobile 390, light + dark).
+- Visual check: `cd out && python3 -m http.server 4173` + `npm run seo:review` (desktop 1366 + mobile 390; the site is light-only).
 
 ## Non-negotiables
 1. Never link to an unpublished page. Never publish a thin/placeholder page.

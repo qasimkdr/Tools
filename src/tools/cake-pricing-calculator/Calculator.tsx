@@ -37,7 +37,7 @@ export default function CakePricingCalculator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Cake pricing calculator">
           <fieldset className="grid grid-cols-2 gap-3">
             <legend className="label">Materials (this cake)</legend>

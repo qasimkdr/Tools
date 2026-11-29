@@ -16,7 +16,7 @@ export default function RunningRecordCalculator() {
   const maxErr = (p: number) => Math.floor(words * (1 - p) + 1e-9);
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+    <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
       <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Running record calculator">
         <div className="grid grid-cols-2 gap-3">
           <Field id="words" label="Running words" value={s.words} onChange={(v) => set("words", v)} min={1} inputMode="numeric" hint="Words in the passage read" />

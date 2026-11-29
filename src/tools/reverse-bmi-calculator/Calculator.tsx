@@ -25,7 +25,7 @@ export default function ReverseBmiCalculator() {
   const rows = [c.under, 20, 22, c.over - 0.1, c.over, c.obese, 35, 40];
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+    <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
       <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Reverse BMI calculator">
         <Segmented label="Units" value={metric ? "metric" : "us"} onChange={(v) => set("u", v)} options={[{ id: "us", label: "ft, in, lb" }, { id: "metric", label: "cm, kg" }]} />
         {metric ? <Field id="cm" label="Height" suffix="cm" value={s.cm} onChange={(v) => set("cm", v)} min={0} /> : (

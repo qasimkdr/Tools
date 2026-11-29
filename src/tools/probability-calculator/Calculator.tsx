@@ -31,7 +31,7 @@ export default function ProbabilityCalculator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Probability calculator">
           <Segmented label="Calculate" value={mode} onChange={(v) => set("m", v)} options={[{ id: "two", label: "Two events (A, B)" }, { id: "repeat", label: "Repeated tries" }, { id: "single", label: "Single event" }]} />
           {mode === "two" && <>

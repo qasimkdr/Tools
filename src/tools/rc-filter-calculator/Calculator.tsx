@@ -27,7 +27,7 @@ export default function RcFilterCalculator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="RC filter calculator">
           <Segmented label="Filter type" value={type} onChange={(v) => set("t", v)} options={[{ id: "low", label: "Low-pass" }, { id: "high", label: "High-pass" }]} />
           <Segmented label="Solve for" value={mode} onChange={(v) => set("m", v)} options={[{ id: "fc", label: "Cutoff frequency" }, { id: "r", label: "Resistor" }, { id: "c", label: "Capacitor" }]} />

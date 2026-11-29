@@ -23,17 +23,17 @@ export default function BlowInInsulationCalculator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Blow-in insulation calculator">
           <Segmented label="Units" value={m ? "m" : "ft"} onChange={(u) => { if (u === s.u) return; const f = u === "m" ? 1 / 3.28083989501 : 3.28083989501, c = (x: string) => (x === "" ? "" : String(Math.round(Number(x) * f * 100) / 100)); set("u", u); set("l", c(s.l)); set("w", c(s.w)); set("area", s.area === "" ? "" : String(Math.round(Number(s.area) * f * f * 10) / 10)); }} options={[{ id: "ft", label: "Imperial (ft, in)" }, { id: "m", label: "Metric (m², cm)" }]} />
           <Segmented label="Attic area" value={s.am === "area" ? "area" : "dims"} onChange={(v) => set("am", v)} options={[{ id: "dims", label: "Length × width" }, { id: "area", label: "I know the sq ft" }]} />
           {s.am === "area" ? <Field id="area" label="Attic floor area" suffix={m ? "m²" : "sq ft"} value={s.area} onChange={(v) => set("area", v)} min={0} />
             : <div className="grid grid-cols-2 gap-3"><Field id="l" label="Length" suffix={m ? "m" : "ft"} value={s.l} onChange={(v) => set("l", v)} min={0} /><Field id="w" label="Width" suffix={m ? "m" : "ft"} value={s.w} onChange={(v) => set("w", v)} min={0} /></div>}
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid gap-3 sm:grid-cols-2">
             <div><label htmlFor="em" className="label">Existing insulation</label><select id="em" className="field" value={em} onChange={(e) => set("em", e.target.value)}>{MATS.map((m) => <option key={m} value={m}>{MATERIALS[m].label}</option>)}</select></div>
             <Field id="ed" label="Existing depth" suffix="in" value={s.ed} onChange={(v) => set("ed", v)} min={0} hint="0 if none; measure settled depth" />
           </div>
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid gap-3 sm:grid-cols-2">
             <Field id="tr" label="Target R-value" value={s.tr} onChange={(v) => set("tr", v)} min={0} hint="e.g. R-38, R-49, R-60 by climate" />
             <div><label htmlFor="mat" className="label">Material to blow in</label><select id="mat" className="field" value={mat} onChange={(e) => { set("mat", e.target.value); set("rpi", ""); }}>{MATS.map((m) => <option key={m} value={m}>{MATERIALS[m].label}</option>)}</select></div>
             <Field id="rpi" label="R per inch (optional)" value={s.rpi} onChange={(v) => set("rpi", v)} min={0} hint={`Default ${MATERIALS[mat].rPerIn}; use the bag label`} />
@@ -55,8 +55,8 @@ export default function BlowInInsulationCalculator() {
             <details className="mt-3" open>
               <summary className="cursor-pointer text-sm font-semibold">Step by step</summary>
               <ol className="mt-2 list-decimal space-y-1 pl-5 text-sm" data-testid="steps">
-                <li>Existing R ≈ {ed} in × {MATERIALS[em].rPerIn} per inch = R-{r(existingR, 1)}</li>
-                <li>R to add = {tr} − {r(existingR, 1)} = R-{r(res.addR, 1)}</li>
+                <li>Existing R ≈ {ed} in × {MATERIALS[em].rPerIn} per inch = <span className="whitespace-nowrap">R-{r(existingR, 1)}</span></li>
+                <li>R to add = {tr} − {r(existingR, 1)} = <span className="whitespace-nowrap">R-{r(res.addR, 1)}</span></li>
                 <li>Depth = {r(res.addR, 1)} ÷ {rpi} per inch = {r(res.depthIn, 2)} in</li>
                 <li>Volume = {r(area, 0)} sq ft × {r(res.depthIn / 12, 3)} ft = {r(res.cuft, 0)} cu ft</li>
                 {Number.isFinite(nb) && <li>Bags = {r(area, 0)} ÷ {cov} sq ft per bag = {r(area / cov, 2)} → {nb}</li>}
@@ -70,7 +70,7 @@ export default function BlowInInsulationCalculator() {
         <h2 className="text-base font-semibold">Depth to add for common targets</h2>
         <div className="mt-3 overflow-x-auto rounded-xl border border-[var(--border)]">
           <table className="w-full text-sm" data-testid="table">
-            <thead className="bg-[var(--surface-2)]"><tr className="text-left"><th className="px-3 py-1.5">Target</th>{MATS.map((m) => <th key={m} className="px-3">{MATERIALS[m].label.replace("Loose-fill ", "")}</th>)}</tr></thead>
+            <thead className="bg-[var(--surface-2)]"><tr className="text-left"><th className="px-3 py-1.5">Target</th>{MATS.map((m) => <th key={m} className="px-3">{MATERIALS[m].label.replace("Loose-fill ", "").replace(" (mineral)", "")}</th>)}</tr></thead>
             <tbody>{[30, 38, 49, 60].map((t) => <tr key={t} className={`border-t border-[var(--border)] ${t === tr ? "font-semibold" : ""}`}><td className="px-3 py-1">R-{t}</td>{MATS.map((m) => <td key={m} className="px-3">{r(Math.max(0, t - existingR) / MATERIALS[m].rPerIn)} in</td>)}</tr>)}</tbody>
           </table>
         </div>

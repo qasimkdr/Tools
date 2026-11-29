@@ -17,7 +17,7 @@ export default function BraSizeCalculator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e2) => e2.preventDefault()} aria-label="Bra size calculator">
           <Segmented label="Units" value={cm ? "cm" : "in"} onChange={toggle} options={[{ id: "in", label: "Inches" }, { id: "cm", label: "Centimeters" }]} />
           <div className="grid grid-cols-2 gap-3">

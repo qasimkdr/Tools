@@ -42,7 +42,7 @@ export default function RuckingCalorieCalculator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Rucking calorie calculator">
           <Segmented label="Units" value={us ? "us" : "metric"} onChange={toggle} options={[{ id: "us", label: "Imperial (lb, mph)" }, { id: "metric", label: "Metric (kg, km/h)" }]} />
           <div className="grid grid-cols-2 gap-3">

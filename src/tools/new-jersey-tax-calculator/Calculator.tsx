@@ -44,7 +44,7 @@ export default function NewJerseyTaxCalculator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="New Jersey tax calculator">
           <div>
             <label htmlFor="st" className="label">Filing status</label>
@@ -72,7 +72,7 @@ export default function NewJerseyTaxCalculator() {
           <Field id="oth" label="Other NJ deductions (optional)" prefix="$" value={s.oth} onChange={(v) => set("oth", v)} min={0} hint="e.g. medical expenses over 2% of income, alimony paid" />
           <div className="grid grid-cols-2 gap-3">
             <Field id="eitc" label="Federal EITC (optional)" prefix="$" value={s.eitc} onChange={(v) => set("eitc", v)} min={0} hint="NJ adds 40% of it" />
-            <div>
+            <div className="col-span-2 sm:col-span-1">
               <label htmlFor="pf" className="label">Pay frequency</label>
               <select id="pf" className="field" value={per} onChange={(e) => set("pf", e.target.value)}>{Object.entries(FREQ).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select>
             </div>

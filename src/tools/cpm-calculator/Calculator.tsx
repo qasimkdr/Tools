@@ -21,7 +21,7 @@ export default function CpmCalculator() {
   const value = find === "cpm" ? usd(cpm) : find === "cost" ? usd(cost) : int(imp);
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+    <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
       <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="CPM calculator">
         <Segmented label="Find" value={find} onChange={(v) => set("find", v)} options={[{ id: "cpm", label: "CPM" }, { id: "cost", label: "Cost" }, { id: "imp", label: "Impressions" }]} />
         {find !== "cost" && <Field id="cost" label={find === "imp" ? "Budget" : "Total ad cost"} prefix="$" value={s.cost} onChange={(v) => set("cost", v)} min={0} />}

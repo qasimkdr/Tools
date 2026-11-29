@@ -36,10 +36,10 @@ export default function MegawattCalculator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e2) => e2.preventDefault()} aria-label="Megawatt calculator">
           <Segmented label="Calculate" value={mode} onChange={(x) => set("m", x)} options={[{ id: "conv", label: "Convert units" }, { id: "vi", label: "From volts & amps" }, { id: "energy", label: "MW to MWh & homes" }]} />
-          {mode === "conv" && <div className="grid grid-cols-2 gap-3">
+          {mode === "conv" && <div className="grid gap-3 sm:grid-cols-2">
             <Field id="v" label="Power" value={s.v} onChange={(x) => set("v", x)} min={0} />
             <div>
               <label htmlFor="u" className="label">Unit</label>

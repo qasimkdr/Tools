@@ -32,7 +32,7 @@ export default function AcresPerHourCalculator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Acres per hour calculator">
           <Segmented label="Units" value={us ? "us" : "metric"} onChange={(v) => set("u", v)} options={[{ id: "us", label: "Imperial (ft, mph, acres)" }, { id: "metric", label: "Metric (m, km/h, ha)" }]} />
           <Segmented label="Calculate" value={speedMode ? "speed" : "rate"} onChange={(v) => set("m", v)} options={[{ id: "rate", label: "Acres per hour" }, { id: "speed", label: "Speed needed" }]} />

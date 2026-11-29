@@ -30,7 +30,7 @@ export default function StemAndLeafPlotGenerator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Stem and leaf plot generator">
           <Segmented label="Plot" value={two ? "1" : "0"} onChange={(v) => set("two", v)} options={[{ id: "0", label: "One data set" }, { id: "1", label: "Back-to-back (two sets)" }]} />
           <div>
@@ -41,7 +41,7 @@ export default function StemAndLeafPlotGenerator() {
             <label htmlFor="d2" className="label">Data set 2 (left side)</label>
             <textarea id="d2" rows={3} className="field font-mono" value={s.d2} onChange={(e) => set("d2", e.target.value)} spellCheck={false} placeholder="e.g. 18, 22, 25, 30, 34, 40" />
           </div>}
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid gap-3 sm:grid-cols-2">
             <div><label htmlFor="u" className="label">Leaf unit</label><select id="u" className="field" value={s.u} onChange={(e) => set("u", e.target.value)}>{UNITS.map((u) => <option key={u} value={u}>{u === "auto" ? `Auto (${fmtUnit(unit)})` : u}</option>)}</select></div>
             <div><label htmlFor="sp" className="label">Split stems</label><select id="sp" className="field" value={String(split)} onChange={(e) => set("sp", e.target.value)}><option value="1">No (one line per stem)</option><option value="2">Into 2 (0–4, 5–9)</option><option value="5">Into 5 (0–1, 2–3 …)</option></select></div>
           </div>

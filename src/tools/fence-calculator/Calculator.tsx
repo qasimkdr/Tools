@@ -30,7 +30,7 @@ export default function FenceCalculator() {
   const cost = r ? (n("pp") || 0) * r.posts + (n("rp") || 0) * r.rails + (n("bp") || 0) * boards : 0;
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+    <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
       <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Fence calculator">
         <Segmented label="Units" value={m ? "m" : "ft"} onChange={switchUnit} options={[{ id: "ft", label: "Imperial (ft, in)" }, { id: "m", label: "Metric (m, cm)" }]} />
         <Segmented label="Fence style" value={style} onChange={(v) => set("style", v)} options={[{ id: "privacy", label: "Privacy / stockade" }, { id: "shadowbox", label: "Shadowbox" }, { id: "picket", label: "Picket" }]} />

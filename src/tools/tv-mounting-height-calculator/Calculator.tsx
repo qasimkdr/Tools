@@ -32,12 +32,12 @@ export default function TvMountingHeightCalculator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="TV mounting height calculator">
           <Segmented label="Units" value={metric ? "cm" : "in"} onChange={toggle} options={[{ id: "in", label: "Imperial (in)" }, { id: "cm", label: "Metric (cm)" }]} />
           <div className="grid grid-cols-2 gap-3">
             <Field id="size" label="TV size (diagonal)" suffix="in" value={s.size} onChange={(v) => set("size", v)} min={0} hint="Screen size is always in inches" />
-            <div><label htmlFor="ar" className="label">Aspect ratio</label><select id="ar" className="field" value={s.ar} onChange={(e) => set("ar", e.target.value)}><option value="16:9">16:9 (standard TV)</option><option value="21:9">21:9 (ultrawide)</option><option value="4:3">4:3 (older TV)</option></select></div>
+            <div className="col-span-2 sm:col-span-1"><label htmlFor="ar" className="label">Aspect ratio</label><select id="ar" className="field" value={s.ar} onChange={(e) => set("ar", e.target.value)}><option value="16:9">16:9 (standard TV)</option><option value="21:9">21:9 (ultrawide)</option><option value="4:3">4:3 (older TV)</option></select></div>
             <Field id="eye" label="Seated eye height" suffix={lu} value={s.eye} onChange={(v) => set("eye", v)} min={0} hint="Floor to eyes, sitting on your sofa" />
             <Field id="dist" label="Viewing distance" suffix={lu} value={s.dist} onChange={(v) => set("dist", v)} min={0} hint="Eyes to the screen" />
           </div>

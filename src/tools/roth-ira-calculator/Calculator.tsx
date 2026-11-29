@@ -21,11 +21,11 @@ export default function RothIraCalculator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-5" onSubmit={(e) => e.preventDefault()} aria-label="Roth IRA calculator">
           <fieldset className="grid grid-cols-2 gap-3">
             <legend className="label">Eligibility (2026)</legend>
-            <div><label htmlFor="st" className="label">Filing status</label><select id="st" className="field" value={st} onChange={(e) => set("st", e.target.value)}><option value="single">Single / head of household</option><option value="mfj">Married filing jointly</option><option value="mfs">Married filing separately (lived with spouse)</option></select></div>
+            <div className="col-span-2"><label htmlFor="st" className="label">Filing status</label><select id="st" className="field" value={st} onChange={(e) => set("st", e.target.value)}><option value="single">Single / head of household</option><option value="mfj">Married filing jointly</option><option value="mfs">Married filing separately (lived with spouse)</option></select></div>
             <Field id="magi" label="Modified AGI (MAGI)" prefix="$" value={s.magi} onChange={(v) => set("magi", v)} min={0} />
             <Field id="comp" label="Taxable compensation" prefix="$" value={s.comp} onChange={(v) => set("comp", v)} min={0} hint="Wages / self-employment income" />
             <Field id="other" label="Traditional IRA contributions this year" prefix="$" value={s.other} onChange={(v) => set("other", v)} min={0} hint="Share the same limit" />

@@ -28,7 +28,7 @@ export default function DecathlonCalculator() {
 
   return (
     <div className="space-y-8">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <form className="space-y-4" onSubmit={(e) => e.preventDefault()} aria-label="Combined events calculator">
           <Segmented label="Competition" value={hep ? "hep" : "dec"} onChange={(v) => set("ev", v)} options={[{ id: "dec", label: "Decathlon (men)" }, { id: "hep", label: "Heptathlon (women)" }]} />
           <div className="grid grid-cols-2 gap-3">

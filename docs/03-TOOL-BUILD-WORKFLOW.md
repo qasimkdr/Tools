@@ -89,8 +89,15 @@ You get: primary keyword, volume, KD, all merged keywords (≤40), competitor UR
 - `grep -c '<url>' out/sitemap.xml` increased.
 - `npm run test:e2e` passes (SEO checks on every sitemap URL, internal links, no console errors, no mobile overflow).
   Add a functional spec `tests/e2e/<slug>.spec.ts` with 2–3 hand-verified calculations.
-- Screenshot desktop+mobile, light+dark: serve `out/` on :4173, `npm run seo:screens -- <dir> <slugs>` (also flags page errors
-  and horizontal overflow on phones; tables in articles should have ≤4 columns).
+- Automated visual checks: serve `out/` on :4173, `npm run seo:screens -- <dir> <slugs>` flags page errors, sideways scrolling,
+  content cut off at the screen edge (e.g. inside a card) and text that doesn't fit its field (select option / input value).
+- **Visual REVIEW (owner, 2026-11-29: mandatory, not optional):** `npm run seo:review -- <dir> <slugs>` writes FULL-PAGE shots,
+  desktop 1366 + mobile 390, in chunks (`<slug>-<w>-l-<n>.png`). OPEN AND LOOK AT EVERY CHUNK of every new tool (Read tool)
+  before committing: clipped/truncated text, cramped 3-column rows on phones, odd wrapping (e.g. "R-" / "8.8"), empty or
+  wrong step lines, misleading labels (a negative "reduction"), tables wrapping numbers. Fix, rebuild, look again. Report what
+  you checked and fixed. The site has one light theme (no dark mode), so no dark shots are needed. Common fixes: base grid
+  `grid-cols-[minmax(0,1fr)]` so wide tables scroll inside the card; selects with long options full width on phones
+  (`col-span-2 sm:col-span-1` or `grid gap-3 sm:grid-cols-2`); `whitespace-nowrap` on number cells; tables ≤4 columns.
 - `npm run seo:gaps -- --slugs <new slugs>` (Step 2.5): no unreviewed ✗ left in `research/<slug>/gaps.md`.
 - `npm run seo:self -- --slugs <new slugs>` (serve `out/` on :4173): our page must score ≥ the best researched competitor
   on the same rubric (`research/SELF-SCORE.md`). If behind, fix the real gap (content, sources, features), not the wording.
