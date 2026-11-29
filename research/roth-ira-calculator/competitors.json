@@ -1,0 +1,621 @@
+{
+ "pages": {
+  "https://www.calculator.net/roth-ira-calculator.html": {
+   "url": "https://www.calculator.net/roth-ira-calculator.html",
+   "finalUrl": "https://www.calculator.net/roth-ira-calculator.html",
+   "mode": "offline-parse",
+   "domain": "www.calculator.net",
+   "fetchedAt": "2026-11-29T14:25:03.151Z",
+   "title": "Roth IRA Calculator",
+   "metaDescription": "Free Roth IRA calculator to estimate growth, tax savings, total return, and balance at retirement with the option to contribute regularly.",
+   "canonical": null,
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Roth IRA Calculator"
+   ],
+   "h2": [
+    "Result",
+    "Annual Schedule"
+   ],
+   "h3": [
+    "Roth IRA Contributions",
+    "Roth IRA Distribution Details",
+    "Pros of Roth IRA",
+    "Cons of Roth IRA",
+    "Converting Traditional IRAs into Roth IRAs"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Roth IRA Calculator"
+    },
+    {
+     "level": 2,
+     "text": "Result"
+    },
+    {
+     "level": 2,
+     "text": "Annual Schedule"
+    },
+    {
+     "level": 3,
+     "text": "Roth IRA Contributions"
+    },
+    {
+     "level": 3,
+     "text": "Roth IRA Distribution Details"
+    },
+    {
+     "level": 3,
+     "text": "Pros of Roth IRA"
+    },
+    {
+     "level": 3,
+     "text": "Cons of Roth IRA"
+    },
+    {
+     "level": 3,
+     "text": "Converting Traditional IRAs into Roth IRAs"
+    }
+   ],
+   "wordCount": 2625,
+   "avgSentenceWords": 27,
+   "faqs": [],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "roth ira",
+     "weight": 60
+    },
+    {
+     "term": "ira",
+     "weight": 58
+    },
+    {
+     "term": "roth",
+     "weight": 53
+    },
+    {
+     "term": "tax",
+     "weight": 45
+    },
+    {
+     "term": "account",
+     "weight": 23
+    },
+    {
+     "term": "contributions",
+     "weight": 22
+    },
+    {
+     "term": "income",
+     "weight": 22
+    },
+    {
+     "term": "free",
+     "weight": 20
+    },
+    {
+     "term": "tax free",
+     "weight": 20
+    },
+    {
+     "term": "iras",
+     "weight": 19
+    },
+    {
+     "term": "retirement",
+     "weight": 18
+    },
+    {
+     "term": "roth iras",
+     "weight": 18
+    },
+    {
+     "term": "traditional",
+     "weight": 18
+    },
+    {
+     "term": "traditional ira",
+     "weight": 17
+    },
+    {
+     "term": "financial",
+     "weight": 12
+    },
+    {
+     "term": "year",
+     "weight": 12
+    },
+    {
+     "term": "funds",
+     "weight": 12
+    },
+    {
+     "term": "penalty",
+     "weight": 11
+    },
+    {
+     "term": "there",
+     "weight": 11
+    },
+    {
+     "term": "taxes",
+     "weight": 11
+    },
+    {
+     "term": "distributions",
+     "weight": 11
+    },
+    {
+     "term": "five years",
+     "weight": 11
+    },
+    {
+     "term": "taxable",
+     "weight": 10
+    },
+    {
+     "term": "ira account",
+     "weight": 9
+    },
+    {
+     "term": "traditional iras",
+     "weight": 9
+    },
+    {
+     "term": "after",
+     "weight": 9
+    },
+    {
+     "term": "account holder",
+     "weight": 9
+    },
+    {
+     "term": "years",
+     "weight": 9
+    },
+    {
+     "term": "years old",
+     "weight": 9
+    },
+    {
+     "term": "limit",
+     "weight": 9
+    }
+   ],
+   "claims": [
+    "Roth IRA was first introduced and established by the Taxpayer Relief Act of 1997 and is named after Senator William Roth.",
+    "Concerning Roth IRAs five years or older, tax-free and penalty-free withdrawal on earnings can occur after the age of 59 ½.",
+    "There is no required minimum distribution (RMD) for Roth IRAs (unlike those required for traditional IRAs or 401(k)s).",
+    "Tax diversification in retirement–Retirees are required to pay taxes on distributions from retirement plans such as a 401(k) or traditional IRA, as well as for Social Security.",
+    "Low contribution limit–The annual IRA contribution limit for the 2026 tax year is $7,500 for those under the age of 50 or $8,600 for those 50 and older.",
+    "However, low- and middle-income taxpayers can use the Saver's Credit for tax savings between 10% and 50% of the first $2,000 contributed to a Roth IRA.",
+    "Because charities are tax-sheltered entities, contributions with after-tax dollars will be lower than contributions from tax-deferred retirement plans such as traditional IRAs or 401(k)s.",
+    "While traditional IRAs have required minimum distributions starting at 73 years old or later when they officially retire, Roth IRAs don't.",
+    "The following are some conversion methods: Method 1 – Same trustees The easiest method will be to make a transfer from a traditional to a Roth IRA within the same financial institution that holds the funds.",
+    "Method 3 – 60-day rollover Another method is to do a 60-day rollover, which directly delivers the funds inside a traditional IRA by check, then rolls it into a Roth IRA account."
+   ],
+   "schemaTypes": [
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "schemaFormats": [
+    "microdata"
+   ],
+   "tables": 4,
+   "lists": 6,
+   "images": 7,
+   "videos": 0,
+   "calculatorInputs": [
+    "cstartingprinciple",
+    "cannualaddition",
+    "Yes",
+    "No",
+    "cinterestrate",
+    "ccurrentage",
+    "cretirementage",
+    "ctaxtrate"
+   ],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": 56,
+   "actions": {
+    "print": true,
+    "share": false,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": false,
+    "examples": false,
+    "stepByStep": false,
+    "costEstimate": true,
+    "chart": false,
+    "definitions": true,
+    "tips": true
+   },
+   "eeat": {
+    "author": null,
+    "published": null,
+    "modified": null,
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 56,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 1,
+    "viewport": true,
+    "breadcrumbs": true
+   },
+   "links": {
+    "internal": 32,
+    "external": 0,
+    "contentInternal": 32,
+    "contentExternal": 0,
+    "internalAnchors": [
+     "sign in",
+     "home",
+     "financial",
+     "roth ira calculator",
+     "Print",
+     "IRA Calculator",
+     "Retirement Calculator",
+     "Investment Calculator",
+     "Annuity Payout Calculator",
+     "Financial Calculators",
+     "Mortgage",
+     "Loan",
+     "Auto Loan",
+     "Interest",
+     "Payment",
+     "Retirement",
+     "Amortization",
+     "Investment",
+     "Currency",
+     "Inflation"
+    ],
+    "internalSample": [
+     "https://www.calculator.net/",
+     "https://www.calculator.net/my-account/sign-in.php",
+     "https://www.calculator.net/financial-calculator.html",
+     "https://www.calculator.net/roth-ira-calculator.html",
+     "https://www.calculator.net/roth-ira-calculator.html#",
+     "https://www.calculator.net/ira-calculator.html",
+     "https://www.calculator.net/retirement-calculator.html",
+     "https://www.calculator.net/investment-calculator.html",
+     "https://www.calculator.net/annuity-payout-calculator.html",
+     "https://www.calculator.net/mortgage-calculator.html",
+     "https://www.calculator.net/loan-calculator.html",
+     "https://www.calculator.net/auto-loan-calculator.html",
+     "https://www.calculator.net/interest-calculator.html",
+     "https://www.calculator.net/payment-calculator.html",
+     "https://www.calculator.net/amortization-calculator.html",
+     "https://www.calculator.net/currency-calculator.html",
+     "https://www.calculator.net/inflation-calculator.html",
+     "https://www.calculator.net/finance-calculator.html",
+     "https://www.calculator.net/mortgage-payoff-calculator.html",
+     "https://www.calculator.net/tax-calculator.html",
+     "https://www.calculator.net/compound-interest-calculator.html",
+     "https://www.calculator.net/salary-calculator.html",
+     "https://www.calculator.net/401k-calculator.html",
+     "https://www.calculator.net/interest-rate-calculator.html",
+     "https://www.calculator.net/sales-tax-calculator.html"
+    ],
+    "externalSample": []
+   },
+   "pageType": "tool + guide",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  },
+  "https://www.omnicalculator.com/finance/roth-ira": {
+   "url": "https://www.omnicalculator.com/finance/roth-ira",
+   "finalUrl": "https://www.omnicalculator.com/finance/roth-ira",
+   "mode": "offline-parse",
+   "domain": "www.omnicalculator.com",
+   "fetchedAt": "2026-11-29T14:25:11.990Z",
+   "title": "Roth IRA calculator",
+   "metaDescription": "Roth IRA calculator helps you determine your Roth IRA contribution and the growth of your investment to achieve your retirement goals.",
+   "canonical": "https://www.omnicalculator.com/finance/roth-ira",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Roth IRA calculator"
+   ],
+   "h2": [
+    "What is a Roth IRA?",
+    "How to open a Roth IRA",
+    "Who is eligible for a Roth IRA?",
+    "Roth IRA Conversion – If your income is too high for a Roth IRA",
+    "How much can you contribute to a Roth IRA?",
+    "Roth IRA limits",
+    "Spousal IRA contribution rules",
+    "When can you withdraw from Roth IRA?",
+    "Pros and Cons of a Roth IRA"
+   ],
+   "h3": [],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Roth IRA calculator"
+    },
+    {
+     "level": 2,
+     "text": "What is a Roth IRA?"
+    },
+    {
+     "level": 2,
+     "text": "How to open a Roth IRA"
+    },
+    {
+     "level": 2,
+     "text": "Who is eligible for a Roth IRA?"
+    },
+    {
+     "level": 2,
+     "text": "Roth IRA Conversion – If your income is too high for a Roth IRA"
+    },
+    {
+     "level": 2,
+     "text": "How much can you contribute to a Roth IRA?"
+    },
+    {
+     "level": 2,
+     "text": "Roth IRA limits"
+    },
+    {
+     "level": 2,
+     "text": "Spousal IRA contribution rules"
+    },
+    {
+     "level": 2,
+     "text": "When can you withdraw from Roth IRA?"
+    },
+    {
+     "level": 2,
+     "text": "Pros and Cons of a Roth IRA"
+    }
+   ],
+   "wordCount": 2525,
+   "avgSentenceWords": 22,
+   "faqs": [
+    "What is a Roth IRA?",
+    "Who is eligible for a Roth IRA?",
+    "How much can you contribute to a Roth IRA?",
+    "When can you withdraw from Roth IRA?"
+   ],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "roth ira",
+     "weight": 87
+    },
+    {
+     "term": "ira",
+     "weight": 78
+    },
+    {
+     "term": "roth",
+     "weight": 71
+    },
+    {
+     "term": "contribution",
+     "weight": 34
+    },
+    {
+     "term": "income",
+     "weight": 32
+    },
+    {
+     "term": "tax",
+     "weight": 31
+    },
+    {
+     "term": "account",
+     "weight": 20
+    },
+    {
+     "term": "filing",
+     "weight": 18
+    },
+    {
+     "term": "contribute",
+     "weight": 18
+    },
+    {
+     "term": "traditional ira",
+     "weight": 18
+    },
+    {
+     "term": "retirement",
+     "weight": 17
+    },
+    {
+     "term": "eligible",
+     "weight": 14
+    },
+    {
+     "term": "traditional",
+     "weight": 14
+    },
+    {
+     "term": "year",
+     "weight": 13
+    },
+    {
+     "term": "roth account",
+     "weight": 12
+    },
+    {
+     "term": "taxes",
+     "weight": 12
+    },
+    {
+     "term": "must",
+     "weight": 12
+    },
+    {
+     "term": "money",
+     "weight": 11
+    },
+    {
+     "term": "limits",
+     "weight": 11
+    },
+    {
+     "term": "years",
+     "weight": 11
+    },
+    {
+     "term": "gross income",
+     "weight": 11
+    },
+    {
+     "term": "tax free",
+     "weight": 11
+    },
+    {
+     "term": "filing status",
+     "weight": 11
+    },
+    {
+     "term": "married filing",
+     "weight": 11
+    },
+    {
+     "term": "calculator",
+     "weight": 10
+    },
+    {
+     "term": "have",
+     "weight": 10
+    },
+    {
+     "term": "level",
+     "weight": 10
+    },
+    {
+     "term": "married",
+     "weight": 10
+    },
+    {
+     "term": "amount",
+     "weight": 9
+    },
+    {
+     "term": "age",
+     "weight": 9
+    }
+   ],
+   "claims": [
+    "But you must start taking money or required minimum distributions (RMDs) from your traditional IRA at 72 years.",
+    "(And to know all your options, take a look at our RMD calculator as well.) You are eligible to contribute to a Roth IRA even though you have a 401(k) plan.",
+    "How to open a Roth IRA You can open a Roth IRA at any time of the year, but you must make your contribution for the year before the tax filing deadline, typically April 15 of the following year.",
+    "Either way, your Roth IRA return's performance will vary depending on which assets you decide to invest in, but ALL of the return and compound interest earned is 100% yours!",
+    "The maximum you can contribute to a Roth in a year is your compensation or $6,000 ($7,000 if you're age 50 or older), whichever one is lesser.",
+    "In this example, John and Issa could each contribute up to $4,800 to a Roth IRA in 2020, for a total contribution amount of $9,600.",
+    "If your compensation is less than the $6,000 or $7,000 limit, as applicable, then you are permitted to use your spouse's compensation when making your Roth IRA contribution.",
+    "You are eligible to contribute $7,000 to your Roth IRA.",
+    "Roth IRA withdrawal rules are more flexible than those for a 401(k) and the traditional IRA because you already paid taxes on the money you contributed.",
+    "Distribution of your Roth IRA return or investment earnings qualifies based on your age and if you've met the 5-year rule."
+   ],
+   "schemaTypes": [
+    "Article"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 3,
+   "lists": 11,
+   "images": 1,
+   "videos": 0,
+   "calculatorInputs": [],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": null,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": true,
+    "costEstimate": true,
+    "chart": true,
+    "definitions": true,
+    "tips": true
+   },
+   "eeat": {
+    "author": "Oghenekaro Elem",
+    "published": "2020-10-20T14:29:00.707Z",
+    "modified": "2026-09-01T20:49:06.458Z",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 805,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": false
+   },
+   "links": {
+    "internal": 27,
+    "external": 1,
+    "contentInternal": 11,
+    "contentExternal": 1,
+    "internalAnchors": [
+     "What is a Roth IRA?",
+     "How to open a Roth IRA",
+     "How much can you contribute to a Roth IRA?",
+     "When can you withdraw from your Roth IRA?",
+     "Roth IRA income limits?",
+     "RMD calculator",
+     "IRA calculator",
+     "retirement calculator",
+     "compound interest calculator",
+     "MAGI calculator",
+     "ROI calculator"
+    ],
+    "internalSample": [
+     "https://www.omnicalculator.com/finance/roth-ira#what-is-a-roth-ira",
+     "https://www.omnicalculator.com/finance/roth-ira#how-to-open-a-roth-ira",
+     "https://www.omnicalculator.com/finance/roth-ira#how-much-can-you-contribute-to-a-roth-ira",
+     "https://www.omnicalculator.com/finance/roth-ira#when-can-you-withdraw-from-roth-ira",
+     "https://www.omnicalculator.com/finance/roth-ira#roth-ira-limits",
+     "https://www.omnicalculator.com/finance/rmd",
+     "https://www.omnicalculator.com/finance/ira",
+     "https://www.omnicalculator.com/finance/retirement",
+     "https://www.omnicalculator.com/finance/compound-interest",
+     "https://www.omnicalculator.com/finance/magi",
+     "https://www.omnicalculator.com/finance/roi"
+    ],
+    "externalSample": [
+     "https://google.com/preferences/source?q=omnicalculator.com"
+    ]
+   },
+   "pageType": "tool (JS-rendered; inputs not parsed)",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://www.nerdwallet.com/investing/roth-ira-calculator": [
+   "disallowed by robots.txt"
+  ],
+  "https://www.bankrate.com/retirement/roth-ira-plan-calculator/": [
+   "disallowed by robots.txt"
+  ]
+ }
+}

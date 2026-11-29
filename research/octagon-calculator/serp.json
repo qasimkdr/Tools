@@ -1,0 +1,180 @@
+{
+ "keywords": {
+  "octagon calculator": {
+   "fetchedAt": "2026-11-29T14:24:12.042Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 1300,
+   "fileKd": 14,
+   "fileIntent": "I",
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://www.omnicalculator.com/math/octagon",
+     "domain": "www.omnicalculator.com",
+     "title": "Octagon calculator",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://www.inchcalculator.com/octagon-calculator/",
+     "domain": "www.inchcalculator.com",
+     "title": "Octagon Calculator",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://www.piday.org/calculators/octagon-calculator",
+     "domain": "www.piday.org",
+     "title": "Octagon Calculator",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://www.cuemath.com/calculators/octagon-calculator",
+     "domain": "www.cuemath.com",
+     "title": "Octagon Calculator",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://mathcheck.net/calculators/octagon",
+     "domain": "mathcheck.net",
+     "title": "octagon",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://www.gigacalculator.com/calculators/octagon-area-calculator.php",
+     "domain": "www.gigacalculator.com",
+     "title": "Octagon Area Calculator",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://rechneronline.de/pi/octagon.php",
+     "domain": "rechneronline.de",
+     "title": "octagon",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://calculator.academy/octagon-calculator/",
+     "domain": "calculator.academy",
+     "title": "octagon calculator",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://www.ajdesigner.com/octagon/",
+     "domain": "www.ajdesigner.com",
+     "title": "Octagon",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://www.redcrab-software.com/en/Calculator/Octagon",
+     "domain": "www.redcrab-software.com",
+     "title": "Octagon calculator",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "octagon-calculator",
+ "page": "octagon-calculator",
+ "category": "math",
+ "name": "Octagon Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T14:24:12.043Z",
+ "topCompetitors": [
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://www.omnicalculator.com/math/octagon"
+   ]
+  },
+  {
+   "domain": "inchcalculator.com",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://www.inchcalculator.com/octagon-calculator/"
+   ]
+  },
+  {
+   "domain": "piday.org",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://www.piday.org/calculators/octagon-calculator"
+   ]
+  },
+  {
+   "domain": "cuemath.com",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://www.cuemath.com/calculators/octagon-calculator"
+   ]
+  },
+  {
+   "domain": "mathcheck.net",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://mathcheck.net/calculators/octagon"
+   ]
+  },
+  {
+   "domain": "gigacalculator.com",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://www.gigacalculator.com/calculators/octagon-area-calculator.php"
+   ]
+  },
+  {
+   "domain": "rechneronline.de",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://rechneronline.de/pi/octagon.php"
+   ]
+  },
+  {
+   "domain": "calculator.academy",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://calculator.academy/octagon-calculator/"
+   ]
+  },
+  {
+   "domain": "ajdesigner.com",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://www.ajdesigner.com/octagon/"
+   ]
+  },
+  {
+   "domain": "redcrab-software.com",
+   "bestRank": 10,
+   "keywords": 1,
+   "urls": [
+    "https://www.redcrab-software.com/en/Calculator/Octagon"
+   ]
+  }
+ ]
+}

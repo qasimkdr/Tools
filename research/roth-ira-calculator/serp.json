@@ -1,0 +1,180 @@
+{
+ "keywords": {
+  "roth ira calculator": {
+   "fetchedAt": "2026-11-29T14:24:12.137Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": null,
+   "fileKd": null,
+   "fileIntent": null,
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://www.nerdwallet.com/investing/roth-ira-calculator",
+     "domain": "www.nerdwallet.com",
+     "title": "Roth IRA Calculator",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://www.bankrate.com/retirement/roth-ira-plan-calculator/",
+     "domain": "www.bankrate.com",
+     "title": "Roth IRA calculator",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://www.corebridgefinancial.com/rs/home/financial-education/education-center/tools-and-calculators/roth-ira-calculator",
+     "domain": "www.corebridgefinancial.com",
+     "title": "Roth IRA Calculator",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://www.calculator.net/roth-ira-calculator.html",
+     "domain": "www.calculator.net",
+     "title": "Roth IRA Calculator",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://www.nasdaq.com/articles/roth-ira-calculator",
+     "domain": "www.nasdaq.com",
+     "title": "Roth IRA Calculator",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://annuity.org/retirement/ira/roth-ira-calculator",
+     "domain": "annuity.org",
+     "title": "roth ira calculator",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://www.key.com/personal/calculators/roth-ira-calculator.html",
+     "domain": "www.key.com",
+     "title": "Roth IRA Calculator",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://www.omnicalculator.com/finance/roth-ira",
+     "domain": "www.omnicalculator.com",
+     "title": "Roth IRA",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://miniwebtool.com/roth-ira-calculator/",
+     "domain": "miniwebtool.com",
+     "title": "roth ira calculator",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://www.schwab.com/ira/ira-calculators/roth-vs-traditional",
+     "domain": "www.schwab.com",
+     "title": "Roth vs. Traditional IRA calculator",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "roth-ira-calculator",
+ "page": "roth-ira-calculator",
+ "category": "finance",
+ "name": "Roth Ira Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T14:24:12.138Z",
+ "topCompetitors": [
+  {
+   "domain": "nerdwallet.com",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://www.nerdwallet.com/investing/roth-ira-calculator"
+   ]
+  },
+  {
+   "domain": "bankrate.com",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://www.bankrate.com/retirement/roth-ira-plan-calculator/"
+   ]
+  },
+  {
+   "domain": "corebridgefinancial.com",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://www.corebridgefinancial.com/rs/home/financial-education/education-center/tools-and-calculators/roth-ira-calculator"
+   ]
+  },
+  {
+   "domain": "calculator.net",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://www.calculator.net/roth-ira-calculator.html"
+   ]
+  },
+  {
+   "domain": "nasdaq.com",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://www.nasdaq.com/articles/roth-ira-calculator"
+   ]
+  },
+  {
+   "domain": "annuity.org",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://annuity.org/retirement/ira/roth-ira-calculator"
+   ]
+  },
+  {
+   "domain": "key.com",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://www.key.com/personal/calculators/roth-ira-calculator.html"
+   ]
+  },
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://www.omnicalculator.com/finance/roth-ira"
+   ]
+  },
+  {
+   "domain": "miniwebtool.com",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://miniwebtool.com/roth-ira-calculator/"
+   ]
+  },
+  {
+   "domain": "schwab.com",
+   "bestRank": 10,
+   "keywords": 1,
+   "urls": [
+    "https://www.schwab.com/ira/ira-calculators/roth-vs-traditional"
+   ]
+  }
+ ]
+}

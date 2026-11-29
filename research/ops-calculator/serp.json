@@ -1,0 +1,180 @@
+{
+ "keywords": {
+  "ops calculator": {
+   "fetchedAt": "2026-11-29T14:24:11.989Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 1000,
+   "fileKd": 10,
+   "fileIntent": "C",
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://www.omnicalculator.com/sports/on-base-plus-slugging",
+     "domain": "www.omnicalculator.com",
+     "title": "On-base plus slugging",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://www.miniwebtool.com/ops-calculator/",
+     "domain": "www.miniwebtool.com",
+     "title": "ops calculator",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://www.baseball-reference.com/glossary/on-base-plus-slugging/",
+     "domain": "www.baseball-reference.com",
+     "title": "On Base Plus Slugging (OPS)",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://en.wikipedia.org/wiki/On-base_plus_slugging",
+     "domain": "en.wikipedia.org",
+     "title": "On-base plus slugging",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://calculator.academy/ops-calculator/",
+     "domain": "calculator.academy",
+     "title": "OPS Calculator",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://mycalcbuddy.com/sports/baseball-ops",
+     "domain": "mycalcbuddy.com",
+     "title": "Baseball OPS Calculator",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://slopitchcentral.com/en/baseball-calculators/onBaseSlugging",
+     "domain": "slopitchcentral.com",
+     "title": "On Base Plus Slugging (OPS) Calculator",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://legionreport.com/ops-calculator/",
+     "domain": "legionreport.com",
+     "title": "OPS CALCULATOR",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://everycalculators.com/how-do-you-calculate-ops-in-baseball.html",
+     "domain": "everycalculators.com",
+     "title": "OPS Calculator",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://www.platecrate.com/blogs/baseball-101/how-to-calculate-ops-in-baseball-a-comprehensive-guide",
+     "domain": "www.platecrate.com",
+     "title": "How to Calculate OPS in Baseball",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "ops-calculator",
+ "page": "ops-calculator",
+ "category": "education",
+ "name": "Ops Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T14:24:11.989Z",
+ "topCompetitors": [
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://www.omnicalculator.com/sports/on-base-plus-slugging"
+   ]
+  },
+  {
+   "domain": "miniwebtool.com",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://www.miniwebtool.com/ops-calculator/"
+   ]
+  },
+  {
+   "domain": "baseball-reference.com",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://www.baseball-reference.com/glossary/on-base-plus-slugging/"
+   ]
+  },
+  {
+   "domain": "wikipedia.org",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://en.wikipedia.org/wiki/On-base_plus_slugging"
+   ]
+  },
+  {
+   "domain": "calculator.academy",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://calculator.academy/ops-calculator/"
+   ]
+  },
+  {
+   "domain": "mycalcbuddy.com",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://mycalcbuddy.com/sports/baseball-ops"
+   ]
+  },
+  {
+   "domain": "slopitchcentral.com",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://slopitchcentral.com/en/baseball-calculators/onBaseSlugging"
+   ]
+  },
+  {
+   "domain": "legionreport.com",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://legionreport.com/ops-calculator/"
+   ]
+  },
+  {
+   "domain": "everycalculators.com",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://everycalculators.com/how-do-you-calculate-ops-in-baseball.html"
+   ]
+  },
+  {
+   "domain": "platecrate.com",
+   "bestRank": 10,
+   "keywords": 1,
+   "urls": [
+    "https://www.platecrate.com/blogs/baseball-101/how-to-calculate-ops-in-baseball-a-comprehensive-guide"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "pages": {},
+ "failed": {
+  "https://www.emathhelp.net/calculators/linear-algebra/matrix-multiplication-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://omnicalculator.com/math/matrix-multiplication": [
+   "unreachable (fetch failed)"
+  ],
+  "https://mathcracker.com/matrix-multiplication-calculator": [
+   "unreachable (fetch failed)"
+  ],
+  "https://onlinemschool.com/math/assistance/matrix/multiply/": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

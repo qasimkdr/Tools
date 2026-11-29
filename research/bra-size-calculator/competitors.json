@@ -1,0 +1,592 @@
+{
+ "pages": {
+  "https://www.calculator.net/bra-size-calculator.html": {
+   "url": "https://www.calculator.net/bra-size-calculator.html",
+   "finalUrl": "https://www.calculator.net/bra-size-calculator.html",
+   "mode": "offline-parse",
+   "domain": "www.calculator.net",
+   "fetchedAt": "2026-11-29T14:24:14.811Z",
+   "title": "Bra Size Calculator",
+   "metaDescription": "This calculator estimates bra size based on bust size, frame size, and common measurement standards. Also, convert bra sizes in the US, UK, EU, and Australia.",
+   "canonical": null,
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Bra Size Calculator"
+   ],
+   "h2": [
+    "Bra Size Converter"
+   ],
+   "h3": [
+    "Incorrect bra fit",
+    "Bra size"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Bra Size Calculator"
+    },
+    {
+     "level": 2,
+     "text": "Bra Size Converter"
+    },
+    {
+     "level": 3,
+     "text": "Incorrect bra fit"
+    },
+    {
+     "level": 3,
+     "text": "Bra size"
+    }
+   ],
+   "wordCount": 619,
+   "avgSentenceWords": 31,
+   "faqs": [],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "size",
+     "weight": 30
+    },
+    {
+     "term": "band",
+     "weight": 15
+    },
+    {
+     "term": "bra",
+     "weight": 13
+    },
+    {
+     "term": "band size",
+     "weight": 11
+    },
+    {
+     "term": "bra size",
+     "weight": 9
+    },
+    {
+     "term": "cup",
+     "weight": 9
+    },
+    {
+     "term": "cup size",
+     "weight": 9
+    },
+    {
+     "term": "bust",
+     "weight": 6
+    },
+    {
+     "term": "bust size",
+     "weight": 6
+    },
+    {
+     "term": "calculator",
+     "weight": 5
+    },
+    {
+     "term": "fitted",
+     "weight": 5
+    },
+    {
+     "term": "between",
+     "weight": 5
+    },
+    {
+     "term": "different",
+     "weight": 5
+    },
+    {
+     "term": "frame size",
+     "weight": 5
+    },
+    {
+     "term": "incorrectly fitted",
+     "weight": 5
+    },
+    {
+     "term": "fitted bras",
+     "weight": 5
+    },
+    {
+     "term": "sizes",
+     "weight": 4
+    },
+    {
+     "term": "measurements",
+     "weight": 4
+    },
+    {
+     "term": "size calculator",
+     "weight": 3
+    },
+    {
+     "term": "size frame",
+     "weight": 3
+    },
+    {
+     "term": "frame",
+     "weight": 3
+    },
+    {
+     "term": "size band",
+     "weight": 3
+    },
+    {
+     "term": "around",
+     "weight": 3
+    },
+    {
+     "term": "breasts",
+     "weight": 3
+    },
+    {
+     "term": "fit",
+     "weight": 3
+    },
+    {
+     "term": "studies",
+     "weight": 3
+    },
+    {
+     "term": "women",
+     "weight": 3
+    },
+    {
+     "term": "incorrectly",
+     "weight": 3
+    },
+    {
+     "term": "bras",
+     "weight": 3
+    },
+    {
+     "term": "lack",
+     "weight": 3
+    }
+   ],
+   "claims": [
+    "Location Size Cup Incorrect bra fit Surveys and studies often cite that anywhere between 70-85% of women wear incorrectly fitted bras.",
+    "A 34B bra from two different companies, for example, may not fit the same person because of this lack of standardization."
+   ],
+   "schemaTypes": [
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "schemaFormats": [
+    "microdata"
+   ],
+   "tables": 7,
+   "lists": 0,
+   "images": 3,
+   "videos": 0,
+   "calculatorInputs": [
+    "bustsize",
+    "bustsizeunit",
+    "framesize",
+    "framesizeunit",
+    "bclocation",
+    "bcsize",
+    "bccup"
+   ],
+   "selectOptionsSample": "inches centimeters inches centimeters us/ca uk eu (en 13402) fr/be/es australia/new zealand us/ca (underbust +4) uk (underbust +4) uk dress code",
+   "unitToggle": true,
+   "wordsBeforeTool": 60,
+   "actions": {
+    "print": false,
+    "share": false,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": false,
+    "examples": true,
+    "stepByStep": false,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": false,
+    "tips": true
+   },
+   "eeat": {
+    "author": null,
+    "published": null,
+    "modified": null,
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 16,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 1,
+    "viewport": true,
+    "breadcrumbs": true
+   },
+   "links": {
+    "internal": 23,
+    "external": 0,
+    "contentInternal": 23,
+    "contentExternal": 0,
+    "internalAnchors": [
+     "sign in",
+     "home",
+     "other",
+     "bra size calculator",
+     "Other Calculators",
+     "Age",
+     "Date",
+     "Time",
+     "Hours",
+     "GPA",
+     "Grade",
+     "Height",
+     "Concrete",
+     "IP Subnet",
+     "Bra Size",
+     "Password Generator",
+     "Dice Roller",
+     "Conversion",
+     "More Other Calculators",
+     "Financial"
+    ],
+    "internalSample": [
+     "https://www.calculator.net/",
+     "https://www.calculator.net/my-account/sign-in.php",
+     "https://www.calculator.net/other-calculator.html",
+     "https://www.calculator.net/bra-size-calculator.html",
+     "https://www.calculator.net/age-calculator.html",
+     "https://www.calculator.net/date-calculator.html",
+     "https://www.calculator.net/time-calculator.html",
+     "https://www.calculator.net/hours-calculator.html",
+     "https://www.calculator.net/gpa-calculator.html",
+     "https://www.calculator.net/grade-calculator.html",
+     "https://www.calculator.net/height-calculator.html",
+     "https://www.calculator.net/concrete-calculator.html",
+     "https://www.calculator.net/ip-subnet-calculator.html",
+     "https://www.calculator.net/password-generator.html",
+     "https://www.calculator.net/dice-roller.html",
+     "https://www.calculator.net/conversion-calculator.html",
+     "https://www.calculator.net/financial-calculator.html",
+     "https://www.calculator.net/fitness-and-health-calculator.html",
+     "https://www.calculator.net/math-calculator.html",
+     "https://www.calculator.net/about-us.html",
+     "https://www.calculator.net/sitemap.html",
+     "https://www.calculator.net/about-us.html#terms",
+     "https://www.calculator.net/about-us.html#privacy"
+    ],
+    "externalSample": []
+   },
+   "pageType": "tool",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  },
+  "https://www.omnicalculator.com/everyday-life/bra-size": {
+   "url": "https://www.omnicalculator.com/everyday-life/bra-size",
+   "finalUrl": "https://www.omnicalculator.com/everyday-life/bra-size",
+   "mode": "offline-parse",
+   "domain": "www.omnicalculator.com",
+   "fetchedAt": "2026-11-29T14:24:18.701Z",
+   "title": "Bra Size Calculator",
+   "metaDescription": "Find your perfect bra size for US, UK, and Europe with our easy-to-use Bra Size Calculator.",
+   "canonical": "https://www.omnicalculator.com/everyday-life/bra-size",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Bra Size Calculator"
+   ],
+   "h2": [
+    "Taking measurements for correct bra size",
+    "How to calculate bra size",
+    "Sister sizes",
+    "Making sure your bra fits",
+    "Wrong bra signs",
+    "Bras for special tasks",
+    "FAQs"
+   ],
+   "h3": [
+    "How do I determine bra size?",
+    "What are sister sizes?",
+    "What does bra size mean?",
+    "How do I measure bra size?",
+    "How do I measure bra size without measuring tape?"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Bra Size Calculator"
+    },
+    {
+     "level": 2,
+     "text": "Taking measurements for correct bra size"
+    },
+    {
+     "level": 2,
+     "text": "How to calculate bra size"
+    },
+    {
+     "level": 2,
+     "text": "Sister sizes"
+    },
+    {
+     "level": 2,
+     "text": "Making sure your bra fits"
+    },
+    {
+     "level": 2,
+     "text": "Wrong bra signs"
+    },
+    {
+     "level": 2,
+     "text": "Bras for special tasks"
+    },
+    {
+     "level": 2,
+     "text": "FAQs"
+    },
+    {
+     "level": 3,
+     "text": "How do I determine bra size?"
+    },
+    {
+     "level": 3,
+     "text": "What are sister sizes?"
+    },
+    {
+     "level": 3,
+     "text": "What does bra size mean?"
+    },
+    {
+     "level": 3,
+     "text": "How do I measure bra size?"
+    },
+    {
+     "level": 3,
+     "text": "How do I measure bra size without measuring tape?"
+    },
+    {
+     "level": 3,
+     "text": "Related calculators"
+    }
+   ],
+   "wordCount": 2053,
+   "avgSentenceWords": 18,
+   "faqs": [
+    "How do I determine bra size?",
+    "What are sister sizes?",
+    "What does bra size mean?",
+    "How do I measure bra size?",
+    "How do I measure bra size without measuring tape?"
+   ],
+   "faqSchemaCount": 5,
+   "topics": [
+    {
+     "term": "bra",
+     "weight": 54
+    },
+    {
+     "term": "size",
+     "weight": 54
+    },
+    {
+     "term": "bra size",
+     "weight": 32
+    },
+    {
+     "term": "cup",
+     "weight": 26
+    },
+    {
+     "term": "cup size",
+     "weight": 21
+    },
+    {
+     "term": "bust",
+     "weight": 20
+    },
+    {
+     "term": "measurement",
+     "weight": 18
+    },
+    {
+     "term": "sizes",
+     "weight": 15
+    },
+    {
+     "term": "measure",
+     "weight": 14
+    },
+    {
+     "term": "frame",
+     "weight": 14
+    },
+    {
+     "term": "same",
+     "weight": 14
+    },
+    {
+     "term": "sister sizes",
+     "weight": 14
+    },
+    {
+     "term": "tape",
+     "weight": 13
+    },
+    {
+     "term": "band",
+     "weight": 13
+    },
+    {
+     "term": "sister",
+     "weight": 12
+    },
+    {
+     "term": "calculator",
+     "weight": 11
+    },
+    {
+     "term": "bust measurement",
+     "weight": 11
+    },
+    {
+     "term": "measuring tape",
+     "weight": 11
+    },
+    {
+     "term": "check",
+     "weight": 10
+    },
+    {
+     "term": "measuring",
+     "weight": 10
+    },
+    {
+     "term": "find",
+     "weight": 9
+    },
+    {
+     "term": "too",
+     "weight": 9
+    },
+    {
+     "term": "try",
+     "weight": 9
+    },
+    {
+     "term": "measurements",
+     "weight": 8
+    },
+    {
+     "term": "take",
+     "weight": 8
+    },
+    {
+     "term": "perfect",
+     "weight": 7
+    },
+    {
+     "term": "while",
+     "weight": 7
+    },
+    {
+     "term": "make",
+     "weight": 7
+    },
+    {
+     "term": "string",
+     "weight": 7
+    },
+    {
+     "term": "too tight",
+     "weight": 6
+    }
+   ],
+   "claims": [
+    "While a popular belief is that cup size depends only on the size letter (e.g., that 32C, 34C, and 36C are the identical cups with longer band), the truth is different.",
+    "This means that bra sizes 36B, 34C and 32D are sister sizes, and have the same cup.",
+    "If you're in a real emergency, remember that a longer side of a standard US credit card measures precisely 3.5 inches and typical A4 paper size is 8-1/4 × 11-3/4 inches or 210 × 297 mm.",
+    "I round it up, and I find that my under bust size is 32."
+   ],
+   "schemaTypes": [
+    "Article",
+    "FAQPage"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 4,
+   "lists": 8,
+   "images": 1,
+   "videos": 0,
+   "calculatorInputs": [],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": null,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": true,
+    "costEstimate": false,
+    "chart": true,
+    "definitions": true,
+    "tips": true
+   },
+   "eeat": {
+    "author": "Bogna Szyk",
+    "published": "2016-12-14T12:00:18.942Z",
+    "modified": "2024-07-10T14:51:52.257Z",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 723,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": false
+   },
+   "links": {
+    "internal": 20,
+    "external": 1,
+    "contentInternal": 4,
+    "contentExternal": 1,
+    "internalAnchors": [
+     "bikini calculator",
+     "circle skirt",
+     "pleated skirt calculator",
+     "Audiobook Speed Calculator"
+    ],
+    "internalSample": [
+     "https://www.omnicalculator.com/everyday-life/bikini",
+     "https://www.omnicalculator.com/everyday-life/circle-skirt",
+     "https://www.omnicalculator.com/everyday-life/pleated-skirt",
+     "https://www.omnicalculator.com/everyday-life/audiobook-speed"
+    ],
+    "externalSample": [
+     "https://google.com/preferences/source?q=omnicalculator.com"
+    ]
+   },
+   "pageType": "tool (JS-rendered; inputs not parsed)",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://www.miniwebtool.com/bra-size-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.stylecraze.com/tools/bra-size-calculator/": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

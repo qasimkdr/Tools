@@ -1,0 +1,180 @@
+{
+ "keywords": {
+  "bra size calculator": {
+   "fetchedAt": "2026-11-29T14:24:11.924Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": null,
+   "fileKd": null,
+   "fileIntent": null,
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://www.calculator.net/bra-size-calculator.html",
+     "domain": "www.calculator.net",
+     "title": "Bra Size Calculator",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://www.thirdlove.com/pages/bra-size-calculator",
+     "domain": "www.thirdlove.com",
+     "title": "Bra Size Calculator",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://skims.com/pages/bra-calculator",
+     "domain": "skims.com",
+     "title": "bra calculator",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://www.whowhatwear.com/bra-size-calculator",
+     "domain": "www.whowhatwear.com",
+     "title": "This Bra-Size Calculator Is a Thing of Genius",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://www.scarymommy.com/bra-size-calculator",
+     "domain": "www.scarymommy.com",
+     "title": "bra size calculator",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://www.stylecraze.com/tools/bra-size-calculator/",
+     "domain": "www.stylecraze.com",
+     "title": "bra size calculator",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://www.omnicalculator.com/everyday-life/bra-size",
+     "domain": "www.omnicalculator.com",
+     "title": "Bra size",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://www.miniwebtool.com/bra-size-calculator/",
+     "domain": "www.miniwebtool.com",
+     "title": "bra size calculator",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://www.barenecessities.com/blogs/learn/how-to-measure-your-bra-size",
+     "domain": "www.barenecessities.com",
+     "title": "how to measure your bra size",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://www.herroom.com/bra-fitting-tips",
+     "domain": "www.herroom.com",
+     "title": "Bra Fitting",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "bra-size-calculator",
+ "page": "bra-size-calculator",
+ "category": "health",
+ "name": "Bra Size Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T14:24:11.925Z",
+ "topCompetitors": [
+  {
+   "domain": "calculator.net",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://www.calculator.net/bra-size-calculator.html"
+   ]
+  },
+  {
+   "domain": "thirdlove.com",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://www.thirdlove.com/pages/bra-size-calculator"
+   ]
+  },
+  {
+   "domain": "skims.com",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://skims.com/pages/bra-calculator"
+   ]
+  },
+  {
+   "domain": "whowhatwear.com",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://www.whowhatwear.com/bra-size-calculator"
+   ]
+  },
+  {
+   "domain": "scarymommy.com",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://www.scarymommy.com/bra-size-calculator"
+   ]
+  },
+  {
+   "domain": "stylecraze.com",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://www.stylecraze.com/tools/bra-size-calculator/"
+   ]
+  },
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://www.omnicalculator.com/everyday-life/bra-size"
+   ]
+  },
+  {
+   "domain": "miniwebtool.com",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://www.miniwebtool.com/bra-size-calculator/"
+   ]
+  },
+  {
+   "domain": "barenecessities.com",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://www.barenecessities.com/blogs/learn/how-to-measure-your-bra-size"
+   ]
+  },
+  {
+   "domain": "herroom.com",
+   "bestRank": 10,
+   "keywords": 1,
+   "urls": [
+    "https://www.herroom.com/bra-fitting-tips"
+   ]
+  }
+ ]
+}

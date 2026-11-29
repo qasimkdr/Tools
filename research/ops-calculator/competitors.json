@@ -1,0 +1,299 @@
+{
+ "pages": {
+  "https://www.omnicalculator.com/sports/on-base-plus-slugging": {
+   "url": "https://www.omnicalculator.com/sports/on-base-plus-slugging",
+   "finalUrl": "https://www.omnicalculator.com/sports/on-base-plus-slugging",
+   "mode": "offline-parse",
+   "domain": "www.omnicalculator.com",
+   "fetchedAt": "2026-11-29T14:24:27.766Z",
+   "title": "OPS Calculator (On-Base Plus Slugging)",
+   "metaDescription": "Calculate your on-base plus slugging (OPS), on-base percentage (OBP), slugging percentage (SLG), and batting average (BA) using our OPS calculator.",
+   "canonical": "https://www.omnicalculator.com/sports/on-base-plus-slugging",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "OPS Calculator (On-Base Plus Slugging)"
+   ],
+   "h2": [
+    "What is OPS in baseball?",
+    "Baseball acronyms explained",
+    "How to calculate OPS by hand",
+    "How to use the OPS calculator",
+    "OPS rating scale table (What does OPS mean in baseball?)",
+    "FAQs"
+   ],
+   "h3": [
+    "How do I calculate my OPS?",
+    "Who are the all-time historical leaders for OPS?",
+    "What is a player’s Total Bases with 100 hits?",
+    "What is a good score on this scale?"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "OPS Calculator (On-Base Plus Slugging)"
+    },
+    {
+     "level": 2,
+     "text": "What is OPS in baseball?"
+    },
+    {
+     "level": 2,
+     "text": "Baseball acronyms explained"
+    },
+    {
+     "level": 2,
+     "text": "How to calculate OPS by hand"
+    },
+    {
+     "level": 2,
+     "text": "How to use the OPS calculator"
+    },
+    {
+     "level": 2,
+     "text": "OPS rating scale table (What does OPS mean in baseball?)"
+    },
+    {
+     "level": 2,
+     "text": "FAQs"
+    },
+    {
+     "level": 3,
+     "text": "How do I calculate my OPS?"
+    },
+    {
+     "level": 3,
+     "text": "Who are the all-time historical leaders for OPS?"
+    },
+    {
+     "level": 3,
+     "text": "What is a player’s Total Bases with 100 hits?"
+    },
+    {
+     "level": 3,
+     "text": "What is a good score on this scale?"
+    }
+   ],
+   "wordCount": 1185,
+   "avgSentenceWords": 22,
+   "faqs": [
+    "How do I calculate my OPS?",
+    "Who are the all-time historical leaders for OPS?",
+    "What is a player’s Total Bases with 100 hits?",
+    "What is a good score on this scale?",
+    "What is OPS in baseball?"
+   ],
+   "faqSchemaCount": 4,
+   "topics": [
+    {
+     "term": "ops",
+     "weight": 41
+    },
+    {
+     "term": "base",
+     "weight": 22
+    },
+    {
+     "term": "hits",
+     "weight": 20
+    },
+    {
+     "term": "baseball",
+     "weight": 13
+    },
+    {
+     "term": "average",
+     "weight": 13
+    },
+    {
+     "term": "bases",
+     "weight": 13
+    },
+    {
+     "term": "slugging",
+     "weight": 12
+    },
+    {
+     "term": "obp",
+     "weight": 12
+    },
+    {
+     "term": "total bases",
+     "weight": 12
+    },
+    {
+     "term": "percentage",
+     "weight": 11
+    },
+    {
+     "term": "slg",
+     "weight": 11
+    },
+    {
+     "term": "ops calculator",
+     "weight": 11
+    },
+    {
+     "term": "calculator",
+     "weight": 10
+    },
+    {
+     "term": "base plus",
+     "weight": 9
+    },
+    {
+     "term": "plus slugging",
+     "weight": 9
+    },
+    {
+     "term": "player",
+     "weight": 9
+    },
+    {
+     "term": "home runs",
+     "weight": 9
+    },
+    {
+     "term": "walks",
+     "weight": 9
+    },
+    {
+     "term": "slugging percentage",
+     "weight": 9
+    },
+    {
+     "term": "batter",
+     "weight": 9
+    },
+    {
+     "term": "total",
+     "weight": 9
+    },
+    {
+     "term": "hbp",
+     "weight": 8
+    },
+    {
+     "term": "calculate",
+     "weight": 8
+    },
+    {
+     "term": "sacrifice flies",
+     "weight": 8
+    },
+    {
+     "term": "batting average",
+     "weight": 8
+    },
+    {
+     "term": "base percentage",
+     "weight": 8
+    },
+    {
+     "term": "first",
+     "weight": 7
+    },
+    {
+     "term": "safely",
+     "weight": 7
+    },
+    {
+     "term": "score",
+     "weight": 7
+    },
+    {
+     "term": "plus",
+     "weight": 6
+    }
+   ],
+   "claims": [
+    "Here are some of the highest career MLB OPS leaders in baseball history: Babe Ruth: 1.1636 OPS (highest ever); Ted Williams: 1.1155 OPS; Lou Gehrig: 1.0798 OPS; Barry Bonds: 1.0512 OPS; and Mule Suttles: 1.0176 OPS.",
+    "Anything climbing past .900 represents an elite, All-Star level player on the MLB OPS leaders charts."
+   ],
+   "schemaTypes": [
+    "Article",
+    "FAQPage"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 1,
+   "lists": 6,
+   "images": 0,
+   "videos": 0,
+   "calculatorInputs": [],
+   "selectOptionsSample": "",
+   "unitToggle": true,
+   "wordsBeforeTool": null,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": true,
+    "costEstimate": false,
+    "chart": true,
+    "definitions": true,
+    "tips": false
+   },
+   "eeat": {
+    "author": "Claudia Herambourg",
+    "published": "2026-06-11T11:36:56.105Z",
+    "modified": "2026-07-20T09:39:49.739Z",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 627,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": false
+   },
+   "links": {
+    "internal": 21,
+    "external": 1,
+    "contentInternal": 5,
+    "contentExternal": 1,
+    "internalAnchors": [
+     "on-base percentage",
+     "slugging percentage",
+     "batting average",
+     "baseball acronyms explained",
+     "ERA (earned run average) calculator"
+    ],
+    "internalSample": [
+     "https://www.omnicalculator.com/sports/on-base-percentage",
+     "https://www.omnicalculator.com/sports/slugging-percentage",
+     "https://www.omnicalculator.com/sports/batting-average",
+     "https://www.omnicalculator.com/sports/on-base-plus-slugging#baseball-acronyms-explained",
+     "https://www.omnicalculator.com/sports/earned-run-average"
+    ],
+    "externalSample": [
+     "https://google.com/preferences/source?q=omnicalculator.com"
+    ]
+   },
+   "pageType": "tool (JS-rendered; inputs not parsed)",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://www.miniwebtool.com/ops-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.baseball-reference.com/glossary/on-base-plus-slugging/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://calculator.academy/ops-calculator/": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

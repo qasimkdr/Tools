@@ -1,0 +1,183 @@
+{
+ "keywords": {
+  "matrix multiplication calculator": {
+   "fetchedAt": "2026-11-29T14:24:12.093Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 9900,
+   "fileKd": 35,
+   "fileIntent": "I",
+   "semrushCompetitor": {
+    "position": 6,
+    "url": "www.calculator.net/matrix-calculator.html"
+   },
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://planetcalc.com/1208/",
+     "domain": "planetcalc.com",
+     "title": "Matrix Multiplication Calculator",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://omnicalculator.com/math/matrix-multiplication",
+     "domain": "omnicalculator.com",
+     "title": "Matrix multiplication",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://cuemath.com/calculators/matrix-multiplication-calculator",
+     "domain": "cuemath.com",
+     "title": "Matrix Multiplication Calculator",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://www.miniwebtool.com/matrix-multiplication-calculator/",
+     "domain": "www.miniwebtool.com",
+     "title": "matrix multiplication calculator",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://www.transum.org/Maths/Matrices/Multiplier_Advanced.asp",
+     "domain": "www.transum.org",
+     "title": "Advanced Matrix Multiplier",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://www.emathhelp.net/calculators/linear-algebra/matrix-multiplication-calculator/",
+     "domain": "www.emathhelp.net",
+     "title": "Matrix Multiplication Calculator",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://mathcracker.com/matrix-multiplication-calculator",
+     "domain": "mathcracker.com",
+     "title": "Matrix Multiplication Calculator",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://mathcheck.net/calculators/matrix-multiplication",
+     "domain": "mathcheck.net",
+     "title": "matrix multiplication",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://onlinemschool.com/math/assistance/matrix/multiply/",
+     "domain": "onlinemschool.com",
+     "title": "Matrix multiplication calculator",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://gauravtiwari.org/calculators/matrix-operations-calculator/",
+     "domain": "gauravtiwari.org",
+     "title": "Matrix Operations Calculator",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "matrix-calculator",
+ "page": "matrix-calculator",
+ "category": "math",
+ "name": "Matrix Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T14:24:12.094Z",
+ "topCompetitors": [
+  {
+   "domain": "planetcalc.com",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://planetcalc.com/1208/"
+   ]
+  },
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://omnicalculator.com/math/matrix-multiplication"
+   ]
+  },
+  {
+   "domain": "cuemath.com",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://cuemath.com/calculators/matrix-multiplication-calculator"
+   ]
+  },
+  {
+   "domain": "miniwebtool.com",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://www.miniwebtool.com/matrix-multiplication-calculator/"
+   ]
+  },
+  {
+   "domain": "transum.org",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://www.transum.org/Maths/Matrices/Multiplier_Advanced.asp"
+   ]
+  },
+  {
+   "domain": "emathhelp.net",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://www.emathhelp.net/calculators/linear-algebra/matrix-multiplication-calculator/"
+   ]
+  },
+  {
+   "domain": "mathcracker.com",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://mathcracker.com/matrix-multiplication-calculator"
+   ]
+  },
+  {
+   "domain": "mathcheck.net",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://mathcheck.net/calculators/matrix-multiplication"
+   ]
+  },
+  {
+   "domain": "onlinemschool.com",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://onlinemschool.com/math/assistance/matrix/multiply/"
+   ]
+  },
+  {
+   "domain": "gauravtiwari.org",
+   "bestRank": 10,
+   "keywords": 1,
+   "urls": [
+    "https://gauravtiwari.org/calculators/matrix-operations-calculator/"
+   ]
+  }
+ ]
+}

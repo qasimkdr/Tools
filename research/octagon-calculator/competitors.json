@@ -1,0 +1,682 @@
+{
+ "pages": {
+  "https://www.omnicalculator.com/math/octagon": {
+   "url": "https://www.omnicalculator.com/math/octagon",
+   "finalUrl": "https://www.omnicalculator.com/math/octagon",
+   "mode": "offline-parse",
+   "domain": "www.omnicalculator.com",
+   "fetchedAt": "2026-11-29T14:24:39.420Z",
+   "title": "Octagon Calculator",
+   "metaDescription": "If you want to find the area, perimeter, diagonals, circumradius, and inradius of a regular octagon, come in and use the octagon calculator.",
+   "canonical": "https://www.omnicalculator.com/math/octagon",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Octagon Calculator"
+   ],
+   "h2": [
+    "Octagon definition: How many sides does an octagon have?",
+    "Octagon angles: What is an octagon?",
+    "Area of an octagon: How to find the area of a regular octagon?",
+    "Diagonals of a regular octagon",
+    "Circumradius and inradius",
+    "Octagon shape: How to draw an octagon?",
+    "How to use the octagon calculator",
+    "Octagons in real life: the octagon house",
+    "More real-world uses of Octagons: Octagon tiles and camera apertures",
+    "FAQs"
+   ],
+   "h3": [
+    "What are the concave and convex octagons?",
+    "What is the sum of the angles of an octagon?",
+    "How do I calculate the area of an octagon of side 5 cm?",
+    "What is the maximum side length of a regular octagon made using letter-sized paper?"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Octagon Calculator"
+    },
+    {
+     "level": 2,
+     "text": "Octagon definition: How many sides does an octagon have?"
+    },
+    {
+     "level": 2,
+     "text": "Octagon angles: What is an octagon?"
+    },
+    {
+     "level": 2,
+     "text": "Area of an octagon: How to find the area of a regular octagon?"
+    },
+    {
+     "level": 2,
+     "text": "Diagonals of a regular octagon"
+    },
+    {
+     "level": 2,
+     "text": "Circumradius and inradius"
+    },
+    {
+     "level": 2,
+     "text": "Octagon shape: How to draw an octagon?"
+    },
+    {
+     "level": 2,
+     "text": "How to use the octagon calculator"
+    },
+    {
+     "level": 2,
+     "text": "Octagons in real life: the octagon house"
+    },
+    {
+     "level": 2,
+     "text": "More real-world uses of Octagons: Octagon tiles and camera apertures"
+    },
+    {
+     "level": 2,
+     "text": "FAQs"
+    },
+    {
+     "level": 3,
+     "text": "What are the concave and convex octagons?"
+    },
+    {
+     "level": 3,
+     "text": "What is the sum of the angles of an octagon?"
+    },
+    {
+     "level": 3,
+     "text": "How do I calculate the area of an octagon of side 5 cm?"
+    },
+    {
+     "level": 3,
+     "text": "What is the maximum side length of a regular octagon made using letter-sized paper?"
+    }
+   ],
+   "wordCount": 2700,
+   "avgSentenceWords": 21,
+   "faqs": [
+    "What are the concave and convex octagons?",
+    "What is the sum of the angles of an octagon?",
+    "How do I calculate the area of an octagon of side 5 cm?",
+    "What is the maximum side length of a regular octagon made using letter-sized paper?",
+    "Octagon definition: How many sides does an octagon have?",
+    "Octagon angles: What is an octagon?",
+    "Area of an octagon: How to find the area of a regular octagon?",
+    "Octagon shape: How to draw an octagon?"
+   ],
+   "faqSchemaCount": 4,
+   "topics": [
+    {
+     "term": "octagon",
+     "weight": 111
+    },
+    {
+     "term": "area",
+     "weight": 39
+    },
+    {
+     "term": "regular octagon",
+     "weight": 30
+    },
+    {
+     "term": "regular",
+     "weight": 28
+    },
+    {
+     "term": "sides",
+     "weight": 24
+    },
+    {
+     "term": "shape",
+     "weight": 21
+    },
+    {
+     "term": "length",
+     "weight": 20
+    },
+    {
+     "term": "angles",
+     "weight": 19
+    },
+    {
+     "term": "calculator",
+     "weight": 18
+    },
+    {
+     "term": "side",
+     "weight": 18
+    },
+    {
+     "term": "octagon shape",
+     "weight": 18
+    },
+    {
+     "term": "polygon",
+     "weight": 17
+    },
+    {
+     "term": "have",
+     "weight": 17
+    },
+    {
+     "term": "eight",
+     "weight": 16
+    },
+    {
+     "term": "find",
+     "weight": 11
+    },
+    {
+     "term": "has",
+     "weight": 11
+    },
+    {
+     "term": "octagon calculator",
+     "weight": 11
+    },
+    {
+     "term": "side length",
+     "weight": 11
+    },
+    {
+     "term": "octagon angles",
+     "weight": 11
+    },
+    {
+     "term": "diagonal",
+     "weight": 10
+    },
+    {
+     "term": "octagons",
+     "weight": 10
+    },
+    {
+     "term": "square",
+     "weight": 10
+    },
+    {
+     "term": "octagon area",
+     "weight": 9
+    },
+    {
+     "term": "many",
+     "weight": 9
+    },
+    {
+     "term": "many sides",
+     "weight": 9
+    },
+    {
+     "term": "octagon have",
+     "weight": 9
+    },
+    {
+     "term": "see",
+     "weight": 9
+    },
+    {
+     "term": "calculate",
+     "weight": 9
+    },
+    {
+     "term": "diagonals",
+     "weight": 8
+    },
+    {
+     "term": "draw",
+     "weight": 8
+    }
+   ],
+   "claims": [
+    "For any octagons, the sum of all of its internal angles is always 1080°.",
+    "That means that a regular octagon will have internal octagon angles of exactly 1080°/8 = 135° (if you prefer other units, feel free to use our angle converter).",
+    "You will obtain the total area of the octagon: area of octagon = 8 * base * height / 2 = perimeter * apothem / 2.",
+    "Diagonals of a regular octagon In total, an octagon has 20 diagonals; the longest ones are on its axes of symmetry, and they meet at the central point, O, which is also the origin of symmetry.",
+    "The most precise way would be to use proper drawing tools and start drawing the regular octagon shape one side at a time, joining them with the corresponding 135° regular octagon angles.",
+    "So you only need to look for 'star shapes' with 8 pointy arms, and you'll know that this picture was taken using an octagonal aperture.",
+    "A convex octagon has all of its interior angles less than 180°.",
+    "A concave octagon has at least one interior angle greater than 180°.",
+    "A regular octagon is a convex octagon, as all of its angles are 135°.",
+    "The sum of the angles of an octagon is 1080°."
+   ],
+   "schemaTypes": [
+    "Article",
+    "FAQPage"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 0,
+   "lists": 6,
+   "images": 8,
+   "videos": 0,
+   "calculatorInputs": [],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": null,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": true,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": true,
+    "tips": true
+   },
+   "eeat": {
+    "author": "Álvaro Díez",
+    "published": "2017-04-03T11:59:20.786Z",
+    "modified": "2026-07-11T17:09:25.013Z",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 552,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": false
+   },
+   "links": {
+    "internal": 23,
+    "external": 1,
+    "contentInternal": 7,
+    "contentExternal": 1,
+    "internalAnchors": [
+     "angle converter",
+     "polygon shape",
+     "perimeter of a polygon calculator",
+     "triangle area calculator",
+     "special right triangles calculator",
+     "area of an irregular polygon",
+     "aperture area calculator"
+    ],
+    "internalSample": [
+     "https://www.omnicalculator.com/conversion/angle-converter",
+     "https://www.omnicalculator.com/math/regular-polygon",
+     "https://www.omnicalculator.com/math/regular-polygon-perimeter",
+     "https://www.omnicalculator.com/math/triangle-area",
+     "https://www.omnicalculator.com/math/special-right-triangles",
+     "https://www.omnicalculator.com/math/irregular-polygon-area",
+     "https://www.omnicalculator.com/physics/aperture-area"
+    ],
+    "externalSample": [
+     "https://google.com/preferences/source?q=omnicalculator.com"
+    ]
+   },
+   "pageType": "tool (JS-rendered; inputs not parsed)",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  },
+  "https://www.inchcalculator.com/octagon-calculator/": {
+   "url": "https://www.inchcalculator.com/octagon-calculator/",
+   "finalUrl": "https://www.inchcalculator.com/octagon-calculator/",
+   "mode": "offline-parse",
+   "domain": "www.inchcalculator.com",
+   "fetchedAt": "2026-11-29T14:24:42.607Z",
+   "title": "Octagon Calculator - Inch Calculator",
+   "metaDescription": "Calculate any property of a octagon, including the area, perimeter, side length, diagonals, radius, and apothem using our octagon calculator.",
+   "canonical": "https://www.inchcalculator.com/octagon-calculator/",
+   "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "lang": "en",
+   "h1": [
+    "Octagon Calculator"
+   ],
+   "h2": [
+    "Tell Us What You Think",
+    "Results: Octagon Properties",
+    "Share This Result",
+    "On this page:",
+    "Cite This Page",
+    "How to Calculate the Properties of an Octagon",
+    "Similar Geometry Calculators",
+    "Tell Us What You Think!",
+    "About"
+   ],
+   "h3": [
+    "How to Calculate the Area of an Octagon",
+    "How to Calculate the Diagonals of an Octagon",
+    "How to Calculate the Circumradius and Inradius of an Octagon"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Octagon Calculator"
+    },
+    {
+     "level": 2,
+     "text": "Tell Us What You Think"
+    },
+    {
+     "level": 2,
+     "text": "Results: Octagon Properties"
+    },
+    {
+     "level": 2,
+     "text": "Share This Result"
+    },
+    {
+     "level": 2,
+     "text": "On this page:"
+    },
+    {
+     "level": 2,
+     "text": "Cite This Page"
+    },
+    {
+     "level": 2,
+     "text": "How to Calculate the Properties of an Octagon"
+    },
+    {
+     "level": 3,
+     "text": "How to Calculate the Area of an Octagon"
+    },
+    {
+     "level": 3,
+     "text": "How to Calculate the Diagonals of an Octagon"
+    },
+    {
+     "level": 4,
+     "text": "Short Diagonal"
+    },
+    {
+     "level": 4,
+     "text": "Medium Diagonal"
+    },
+    {
+     "level": 4,
+     "text": "Long Diagonal"
+    },
+    {
+     "level": 3,
+     "text": "How to Calculate the Circumradius and Inradius of an Octagon"
+    },
+    {
+     "level": 4,
+     "text": "Circumradius (Radius)"
+    },
+    {
+     "level": 4,
+     "text": "Inradius (Apothem)"
+    },
+    {
+     "level": 2,
+     "text": "Similar Geometry Calculators"
+    }
+   ],
+   "wordCount": 887,
+   "avgSentenceWords": 30,
+   "faqs": [],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "octagon",
+     "weight": 37
+    },
+    {
+     "term": "diagonal",
+     "weight": 23
+    },
+    {
+     "term": "calculate",
+     "weight": 17
+    },
+    {
+     "term": "regular octagon",
+     "weight": 15
+    },
+    {
+     "term": "area",
+     "weight": 12
+    },
+    {
+     "term": "long diagonal",
+     "weight": 12
+    },
+    {
+     "term": "circumradius",
+     "weight": 11
+    },
+    {
+     "term": "equal",
+     "weight": 11
+    },
+    {
+     "term": "short diagonal",
+     "weight": 11
+    },
+    {
+     "term": "medium diagonal",
+     "weight": 11
+    },
+    {
+     "term": "calculator",
+     "weight": 10
+    },
+    {
+     "term": "length",
+     "weight": 10
+    },
+    {
+     "term": "regular",
+     "weight": 10
+    },
+    {
+     "term": "inradius",
+     "weight": 9
+    },
+    {
+     "term": "sqrt",
+     "weight": 9
+    },
+    {
+     "term": "times",
+     "weight": 9
+    },
+    {
+     "term": "square root",
+     "weight": 9
+    },
+    {
+     "term": "long",
+     "weight": 8
+    },
+    {
+     "term": "share",
+     "weight": 8
+    },
+    {
+     "term": "side length",
+     "weight": 8
+    },
+    {
+     "term": "side",
+     "weight": 7
+    },
+    {
+     "term": "short",
+     "weight": 7
+    },
+    {
+     "term": "medium",
+     "weight": 7
+    },
+    {
+     "term": "sides",
+     "weight": 7
+    },
+    {
+     "term": "apothem",
+     "weight": 7
+    },
+    {
+     "term": "octagon calculator",
+     "weight": 6
+    },
+    {
+     "term": "formula",
+     "weight": 6
+    },
+    {
+     "term": "square",
+     "weight": 6
+    },
+    {
+     "term": "root",
+     "weight": 6
+    },
+    {
+     "term": "silver ratio",
+     "weight": 6
+    }
+   ],
+   "claims": [
+    "A regular octagon is symmetric, with all its internal angles measuring 135 degrees, and it can be divided into eight isosceles triangles of equal size.",
+    "The silver ratio of an octagon is equal to 1 + √2.",
+    "So, the area of an octagon is equal to 2 times the silver ratio times the length of the sides a squared.",
+    "Short Diagonal The formula to calculate the short diagonal of a regular octagon is: s = a \\sqrt{2 + \\sqrt{2}} The short diagonal s is equal to the side length a times the square root of 2 plus the square root of 2.",
+    "Medium Diagonal The formula to calculate the medium diagonal of a regular octagon is: m = a \\left ( 1 + \\sqrt{2} \\right ) The medium diagonal m is equal to the side length a times 1 plus the square root of 2."
+   ],
+   "schemaTypes": [
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 1,
+   "lists": 3,
+   "images": 6,
+   "videos": 0,
+   "calculatorInputs": [
+    "Side (a)",
+    "Area (A)",
+    "Perimeter (P)",
+    "Long Diagonal (d)",
+    "Med Diagonal (m)",
+    "Short Diagonal (s)",
+    "Circumradius (R)",
+    "Inradius (r)"
+   ],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": 17,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": true,
+    "reset": false
+   },
+   "content": {
+    "formula": true,
+    "examples": false,
+    "stepByStep": false,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": false,
+    "tips": false
+   },
+   "eeat": {
+    "author": "Joe Sexton",
+    "published": "2023-10-04",
+    "modified": "2023-10-04T20:06:37+00:00",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 125,
+    "adNetworks": [
+     "gpt",
+     "adthrive"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": true
+   },
+   "links": {
+    "internal": 45,
+    "external": 13,
+    "contentInternal": 21,
+    "contentExternal": 7,
+    "internalAnchors": [
+     "below",
+     "Add This to Your Site",
+     "Calculator",
+     "How to Calculate the Properties of an Octagon",
+     "How to Calculate the Area of an Octagon",
+     "How to Calculate the Diagonals of an Octagon",
+     "How to Calculate the Circumradius and Inradius of an Octagon",
+     "Full bio",
+     "Octagon Calculator",
+     "polygon",
+     "isosceles triangles",
+     "find the area",
+     "hexagon",
+     "triangle",
+     "height of one of the isosceles triangles",
+     "Slope Calculator",
+     "Volume Calculator - Find Volume",
+     "Area Calculator - Find Area",
+     "Angle Conversion Calculators",
+     "Area Conversion Calculators"
+    ],
+    "internalSample": [
+     "https://www.inchcalculator.com/octagon-calculator/#idx_how_calculator_works",
+     "https://www.inchcalculator.com/widgets/w/octagon/",
+     "https://www.inchcalculator.com/octagon-calculator/#idx_page_heading",
+     "https://www.inchcalculator.com/octagon-calculator/#idx_how_to_calculate_the_properties_of_an_octagon",
+     "https://www.inchcalculator.com/octagon-calculator/#idx_how_to_calculate_the_area_of_an_octagon",
+     "https://www.inchcalculator.com/octagon-calculator/#idx_how_to_calculate_the_diagonals_of_an_octagon",
+     "https://www.inchcalculator.com/octagon-calculator/#idx_how_to_calculate_the_circumradius_and_inradius_of_an_octagon",
+     "https://www.inchcalculator.com/author/joe-sexton/",
+     "https://www.inchcalculator.com/author/pateakia-heath/",
+     "https://www.inchcalculator.com/octagon-calculator/",
+     "https://www.inchcalculator.com/polygon-calculator/",
+     "https://www.inchcalculator.com/isosceles-triangle-calculator/",
+     "https://www.inchcalculator.com/area-calculator/",
+     "https://www.inchcalculator.com/hexagon-calculator/",
+     "https://www.inchcalculator.com/triangle-calculator/",
+     "https://www.inchcalculator.com/triangle-height-calculator/",
+     "https://www.inchcalculator.com/slope-calculator/",
+     "https://www.inchcalculator.com/volume-calculator/",
+     "https://www.inchcalculator.com/convert/angle/",
+     "https://www.inchcalculator.com/convert/area/",
+     "https://www.inchcalculator.com/geometry-calculators/"
+    ],
+    "externalSample": [
+     "https://www.facebook.com/share.php?u=https%3A%2F%2Fwww.inchcalculator.com%2Foctagon-calculator%2F",
+     "https://twitter.com/share?url=https%3A%2F%2Fwww.inchcalculator.com%2Foctagon-calculator%2F",
+     "https://www.pinterest.com/pin/create/bookmarklet/?url=https%3A%2F%2Fwww.inchcalculator.com%2Foctagon-calculator%2F",
+     "https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.inchcalculator.com%2Foctagon-calculator%2F",
+     "https://twitter.com/share?url=https%3A%2F%2Fwww.inchcalculator.com%2Foctagon-calculator%2F&text=Octagon+Calculator",
+     "https://www.pinterest.com/pin/create/bookmarklet/?url=https%3A%2F%2Fwww.inchcalculator.com%2Foctagon-calculator%2F&text=Octagon+Calculator",
+     "https://www.google.com/preferences/source?q=inchcalculator.com"
+    ]
+   },
+   "pageType": "tool",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://www.gigacalculator.com/calculators/octagon-area-calculator.php": [
+   "disallowed by robots.txt"
+  ],
+  "https://rechneronline.de/pi/octagon.php": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}
