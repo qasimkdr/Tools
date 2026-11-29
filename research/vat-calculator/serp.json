@@ -1,0 +1,180 @@
+{
+ "keywords": {
+  "vat calculator": {
+   "fetchedAt": "2026-11-29T09:28:28.240Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 1300,
+   "fileKd": 12,
+   "fileIntent": "I",
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://wise.com/gb/vat/calculator",
+     "domain": "wise.com",
+     "title": "VAT calculator",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://www.zoho.com/uk/books/free-tools/vat-calculator",
+     "domain": "www.zoho.com",
+     "title": "VAT Calculator",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://www.sage.com/en-gb/blog/vat-calculator/",
+     "domain": "www.sage.com",
+     "title": "VAT calculator",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://informi.co.uk/vat-calculator-interactive",
+     "domain": "informi.co.uk",
+     "title": "vat calculator interactive",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://www.simplybusiness.co.uk/knowledge/articles/how-much-is-vat-online-vat-calculator",
+     "domain": "www.simplybusiness.co.uk",
+     "title": "how much is vat online vat calculator",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://www.clearbooks.co.uk/vat-calculator/",
+     "domain": "www.clearbooks.co.uk",
+     "title": "vat calculator",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://www.calculator.net/vat-calculator.html",
+     "domain": "www.calculator.net",
+     "title": "VAT Calculator",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://anna.money/free-tools/vat-calculator/",
+     "domain": "anna.money",
+     "title": "Online VAT Calculator",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://omnicalculator.com/finance/vat",
+     "domain": "omnicalculator.com",
+     "title": "VAT Calculator",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://www.freshbooks.com/en-gb/tools/vat-calculator",
+     "domain": "www.freshbooks.com",
+     "title": "FreshBooks VAT Calculator",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "vat-calculator",
+ "page": "vat-calculator",
+ "category": "finance",
+ "name": "Vat Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T09:28:28.241Z",
+ "topCompetitors": [
+  {
+   "domain": "wise.com",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://wise.com/gb/vat/calculator"
+   ]
+  },
+  {
+   "domain": "zoho.com",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://www.zoho.com/uk/books/free-tools/vat-calculator"
+   ]
+  },
+  {
+   "domain": "sage.com",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://www.sage.com/en-gb/blog/vat-calculator/"
+   ]
+  },
+  {
+   "domain": "informi.co.uk",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://informi.co.uk/vat-calculator-interactive"
+   ]
+  },
+  {
+   "domain": "simplybusiness.co.uk",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://www.simplybusiness.co.uk/knowledge/articles/how-much-is-vat-online-vat-calculator"
+   ]
+  },
+  {
+   "domain": "clearbooks.co.uk",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://www.clearbooks.co.uk/vat-calculator/"
+   ]
+  },
+  {
+   "domain": "calculator.net",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://www.calculator.net/vat-calculator.html"
+   ]
+  },
+  {
+   "domain": "anna.money",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://anna.money/free-tools/vat-calculator/"
+   ]
+  },
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://omnicalculator.com/finance/vat"
+   ]
+  },
+  {
+   "domain": "freshbooks.com",
+   "bestRank": 10,
+   "keywords": 1,
+   "urls": [
+    "https://www.freshbooks.com/en-gb/tools/vat-calculator"
+   ]
+  }
+ ]
+}

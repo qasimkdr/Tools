@@ -1,0 +1,9 @@
+export const faq = [
+  { q: "How do you calculate the length of plate to roll a cylinder?", a: "Use the centerline (mean) diameter: L = π × (ID + t) or π × (OD − t). For a 1,000 mm inside diameter and 10 mm plate, L = π × 1,010 = 3,173 mm. Using the inside diameter alone gives a blank that's too short, and the outside diameter one that's too long." },
+  { q: "Why use the centerline (neutral axis)?", a: "When plate is rolled, the outside surface stretches and the inside compresses. The layer in between, the neutral axis, keeps its original length, so the flat blank must equal the neutral axis circumference. For rolling it sits very close to mid-thickness." },
+  { q: "What K-factor should I use for plate rolling?", a: "K = 0.5 (neutral axis at mid-thickness) is the usual value for rolled cylinders and large radii. Lower values like 0.33–0.44 are used for tight press-brake bends, where the neutral axis shifts toward the inside." },
+  { q: "How do I calculate a partial arc (not a full cylinder)?", a: "Multiply the full blank length by the angle ÷ 360. A 180° half-shell of 1,000 mm ID in 10 mm plate needs 3,173 × 0.5 = 1,587 mm; a 90° quarter needs 793 mm." },
+  { q: "Should I add extra length for welding?", a: "The formula gives the theoretical length for a closed butt joint. Add any weld gap or trim allowance your procedure needs, and remember the plate ends need pre-bending, since rolls can't curve the last part of the plate on their own." },
+  { q: "How heavy is the rolled plate?", a: "Weight = blank length × width × thickness × density. Carbon steel is about 7.85 g/cm³ (0.2836 lb/in³): a 3,173 × 1,500 × 10 mm plate weighs about 374 kg (823 lb)." },
+  { q: "What diameter will a plate roll to?", a: "Divide the plate length by π to get the centerline diameter, then subtract the thickness for the ID or add it for the OD. A 3,000 mm plate, 10 mm thick, rolls to a 955 mm centerline diameter (945 ID, 965 OD)." },
+];

@@ -1,0 +1,176 @@
+{
+ "keywords": {
+  "speed calculator": {
+   "fetchedAt": "2026-11-29T09:28:28.279Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 6600,
+   "fileKd": 30,
+   "fileIntent": "I",
+   "semrushCompetitor": {
+    "position": 2,
+    "url": "www.calculator.net/speed-calculator.html"
+   },
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://www.inchcalculator.com/speed-calculator/",
+     "domain": "www.inchcalculator.com",
+     "title": "Speed Calculator",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://www.calculator.net/speed-calculator.html",
+     "domain": "www.calculator.net",
+     "title": "Speed Calculator",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://www.omnicalculator.com/conversion/speed",
+     "domain": "www.omnicalculator.com",
+     "title": "Speed converter",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://www.omnicalculator.com/physics/speed",
+     "domain": "www.omnicalculator.com",
+     "title": "Speed Calculator",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://www.gigacalculator.com/calculators/speed-calculator.php",
+     "domain": "www.gigacalculator.com",
+     "title": "Speed Distance Time Calculator",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://www.allaboutcircuits.com/tools/speed-distance-time-calculator/",
+     "domain": "www.allaboutcircuits.com",
+     "title": "Speed Distance Time Calculator",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://www.calculatorsoup.com/calculators/math/speed-distance-time-calculator.php",
+     "domain": "www.calculatorsoup.com",
+     "title": "Speed Distance Time Calculator",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://www.calctool.org/kinetics/speed",
+     "domain": "www.calctool.org",
+     "title": "Speed Calculator",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://lastminuteengineers.com/speed-distance-time-calculator/",
+     "domain": "lastminuteengineers.com",
+     "title": "Speed Distance Time Calculator",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://www.calculator.io/speed-calculator",
+     "domain": "www.calculator.io",
+     "title": "Speed Calculator",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "speed-calculator",
+ "page": "speed-calculator",
+ "category": "science",
+ "name": "Speed Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T09:28:28.279Z",
+ "topCompetitors": [
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 3,
+   "keywords": 2,
+   "urls": [
+    "https://www.omnicalculator.com/conversion/speed",
+    "https://www.omnicalculator.com/physics/speed"
+   ]
+  },
+  {
+   "domain": "inchcalculator.com",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://www.inchcalculator.com/speed-calculator/"
+   ]
+  },
+  {
+   "domain": "calculator.net",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://www.calculator.net/speed-calculator.html"
+   ]
+  },
+  {
+   "domain": "gigacalculator.com",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://www.gigacalculator.com/calculators/speed-calculator.php"
+   ]
+  },
+  {
+   "domain": "allaboutcircuits.com",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://www.allaboutcircuits.com/tools/speed-distance-time-calculator/"
+   ]
+  },
+  {
+   "domain": "calculatorsoup.com",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://www.calculatorsoup.com/calculators/math/speed-distance-time-calculator.php"
+   ]
+  },
+  {
+   "domain": "calctool.org",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://www.calctool.org/kinetics/speed"
+   ]
+  },
+  {
+   "domain": "lastminuteengineers.com",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://lastminuteengineers.com/speed-distance-time-calculator/"
+   ]
+  },
+  {
+   "domain": "calculator.io",
+   "bestRank": 10,
+   "keywords": 1,
+   "urls": [
+    "https://www.calculator.io/speed-calculator"
+   ]
+  }
+ ]
+}

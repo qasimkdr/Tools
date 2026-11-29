@@ -1,0 +1,1283 @@
+{
+ "pages": {
+  "https://www.inchcalculator.com/speed-calculator/": {
+   "url": "https://www.inchcalculator.com/speed-calculator/",
+   "finalUrl": "https://www.inchcalculator.com/speed-calculator/",
+   "mode": "offline-parse",
+   "domain": "www.inchcalculator.com",
+   "fetchedAt": "2026-11-29T09:29:26.307Z",
+   "title": "Speed Calculator - Inch Calculator",
+   "metaDescription": "Use our speed calculator to calculate speed, distance, and time duration. Plus, learn the formulas to calculate speed, distance, and time.",
+   "canonical": "https://www.inchcalculator.com/speed-calculator/",
+   "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "lang": "en",
+   "h1": [
+    "Speed Calculator"
+   ],
+   "h2": [
+    "Tell Us What You Think",
+    "Results: Speed",
+    "Share This Result",
+    "On this page:",
+    "Cite This Page",
+    "How to Calculate Speed",
+    "How to Calculate Distance",
+    "How to Calculate Time",
+    "Frequently Asked Questions",
+    "Similar Physics Calculators",
+    "Tell Us What You Think!",
+    "About"
+   ],
+   "h3": [
+    "Speed Formula",
+    "Importance of Units",
+    "What is the difference between speed and velocity?",
+    "What is the difference between speed and momentum?",
+    "Is speed the same as pace?",
+    "What are common speed units?"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Speed Calculator"
+    },
+    {
+     "level": 2,
+     "text": "Tell Us What You Think"
+    },
+    {
+     "level": 2,
+     "text": "Results: Speed"
+    },
+    {
+     "level": 2,
+     "text": "Share This Result"
+    },
+    {
+     "level": 2,
+     "text": "On this page:"
+    },
+    {
+     "level": 2,
+     "text": "Cite This Page"
+    },
+    {
+     "level": 2,
+     "text": "How to Calculate Speed"
+    },
+    {
+     "level": 3,
+     "text": "Speed Formula"
+    },
+    {
+     "level": 3,
+     "text": "Importance of Units"
+    },
+    {
+     "level": 2,
+     "text": "How to Calculate Distance"
+    },
+    {
+     "level": 2,
+     "text": "How to Calculate Time"
+    },
+    {
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "level": 3,
+     "text": "What is the difference between speed and velocity?"
+    },
+    {
+     "level": 3,
+     "text": "What is the difference between speed and momentum?"
+    },
+    {
+     "level": 3,
+     "text": "Is speed the same as pace?"
+    },
+    {
+     "level": 3,
+     "text": "What are common speed units?"
+    },
+    {
+     "level": 2,
+     "text": "Similar Physics Calculators"
+    }
+   ],
+   "wordCount": 1026,
+   "avgSentenceWords": 24,
+   "faqs": [
+    "What is the difference between speed and velocity?",
+    "What is the difference between speed and momentum?",
+    "Is speed the same as pace?",
+    "What are common speed units?"
+   ],
+   "faqSchemaCount": 4,
+   "topics": [
+    {
+     "term": "speed",
+     "weight": 55
+    },
+    {
+     "term": "distance",
+     "weight": 28
+    },
+    {
+     "term": "average speed",
+     "weight": 18
+    },
+    {
+     "term": "miles",
+     "weight": 18
+    },
+    {
+     "term": "calculator",
+     "weight": 15
+    },
+    {
+     "term": "calculate",
+     "weight": 13
+    },
+    {
+     "term": "average",
+     "weight": 13
+    },
+    {
+     "term": "hour",
+     "weight": 12
+    },
+    {
+     "term": "miles hour",
+     "weight": 11
+    },
+    {
+     "term": "distance traveled",
+     "weight": 9
+    },
+    {
+     "term": "object",
+     "weight": 9
+    },
+    {
+     "term": "duration",
+     "weight": 8
+    },
+    {
+     "term": "share",
+     "weight": 8
+    },
+    {
+     "term": "formula",
+     "weight": 8
+    },
+    {
+     "term": "hours",
+     "weight": 8
+    },
+    {
+     "term": "traveled",
+     "weight": 7
+    },
+    {
+     "term": "speed calculator",
+     "weight": 6
+    },
+    {
+     "term": "results",
+     "weight": 6
+    },
+    {
+     "term": "mph",
+     "weight": 6
+    },
+    {
+     "term": "speed formula",
+     "weight": 6
+    },
+    {
+     "term": "pace",
+     "weight": 6
+    },
+    {
+     "term": "units",
+     "weight": 5
+    },
+    {
+     "term": "moving",
+     "weight": 5
+    },
+    {
+     "term": "car",
+     "weight": 5
+    },
+    {
+     "term": "velocity",
+     "weight": 5
+    },
+    {
+     "term": "speed distance",
+     "weight": 5
+    },
+    {
+     "term": "calculate distance",
+     "weight": 5
+    },
+    {
+     "term": "distance speed",
+     "weight": 5
+    },
+    {
+     "term": "know",
+     "weight": 4
+    },
+    {
+     "term": "result",
+     "weight": 4
+    }
+   ],
+   "claims": [
+    "For example, if a car covers 200 miles over a period of 4 hours, the average speed of the car is computed as: speed = 200 miles / 4 hours speed = 50 miles/hour Thus, the average speed of the car was 50 miles per hour.",
+    "50 miles/hour is the average speed of the car."
+   ],
+   "schemaTypes": [
+    "Organization",
+    "WebPage",
+    "BreadcrumbList",
+    "FAQPage"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 0,
+   "lists": 3,
+   "images": 3,
+   "videos": 0,
+   "calculatorInputs": [
+    "Distance",
+    "Distance Units",
+    "Hours",
+    "Minutes",
+    "Seconds",
+    "Speed",
+    "Speed Units",
+    "Hours",
+    "Minutes",
+    "Seconds",
+    "Speed",
+    "Speed Units",
+    "Distance",
+    "Distance Units",
+    "Result Unit",
+    "Result Unit"
+   ],
+   "selectOptionsSample": "in ft mi cm m km mph km/h ft/s cm/s m/s km/s knots mph km/h ft/s cm/s m/s km/s knots in ft mi cm m km mph ft/s km/h cm/s m/s km/s knots mi yd ft in km m cm",
+   "unitToggle": true,
+   "wordsBeforeTool": 23,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": true,
+    "reset": false
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": false,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": true,
+    "tips": false
+   },
+   "eeat": {
+    "author": "Joe Sexton",
+    "published": "2023-08-16",
+    "modified": "2024-04-18T15:23:26+00:00",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 135,
+    "adNetworks": [
+     "gpt",
+     "adthrive"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": true
+   },
+   "links": {
+    "internal": 49,
+    "external": 13,
+    "contentInternal": 25,
+    "contentExternal": 7,
+    "internalAnchors": [
+     "below",
+     "Add This to Your Site",
+     "Calculator",
+     "How to Calculate Speed",
+     "Speed Formula",
+     "Importance of Units",
+     "How to Calculate Distance",
+     "How to Calculate Time",
+     "Frequently Asked Questions",
+     "Full bio",
+     "Speed Calculator",
+     "rate",
+     "speed converter",
+     "time calculator",
+     "velocity",
+     "vector",
+     "momentum calculator",
+     "pace calculator",
+     "Density Calculator",
+     "Water Weight Calculator"
+    ],
+    "internalSample": [
+     "https://www.inchcalculator.com/speed-calculator/#idx_how_calculator_works",
+     "https://www.inchcalculator.com/widgets/w/speed/",
+     "https://www.inchcalculator.com/speed-calculator/#idx_page_heading",
+     "https://www.inchcalculator.com/speed-calculator/#idx_how_to_calculate_speed",
+     "https://www.inchcalculator.com/speed-calculator/#idx_speed_formula",
+     "https://www.inchcalculator.com/speed-calculator/#idx_importance_of_units",
+     "https://www.inchcalculator.com/speed-calculator/#idx_how_to_calculate_distance",
+     "https://www.inchcalculator.com/speed-calculator/#idx_how_to_calculate_time",
+     "https://www.inchcalculator.com/speed-calculator/#idx_frequently_asked_questions",
+     "https://www.inchcalculator.com/author/joe-sexton/",
+     "https://www.inchcalculator.com/author/aditya-dua/",
+     "https://www.inchcalculator.com/speed-calculator/",
+     "https://www.inchcalculator.com/unit-rate-calculator/",
+     "https://www.inchcalculator.com/convert/speed/",
+     "https://www.inchcalculator.com/time-calculator/",
+     "https://www.inchcalculator.com/velocity-calculator/",
+     "https://www.inchcalculator.com/vector-calculator/",
+     "https://www.inchcalculator.com/momentum-calculator/",
+     "https://www.inchcalculator.com/pace-distance-calculator/",
+     "https://www.inchcalculator.com/density-calculator/",
+     "https://www.inchcalculator.com/water-weight-calculator/",
+     "https://www.inchcalculator.com/period-to-frequency-calculator/",
+     "https://www.inchcalculator.com/torque-calculator/",
+     "https://www.inchcalculator.com/impulse-calculator/",
+     "https://www.inchcalculator.com/physics-calculators/"
+    ],
+    "externalSample": [
+     "https://www.facebook.com/share.php?u=https%3A%2F%2Fwww.inchcalculator.com%2Fspeed-calculator%2F",
+     "https://twitter.com/share?url=https%3A%2F%2Fwww.inchcalculator.com%2Fspeed-calculator%2F",
+     "https://www.pinterest.com/pin/create/bookmarklet/?url=https%3A%2F%2Fwww.inchcalculator.com%2Fspeed-calculator%2F",
+     "https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.inchcalculator.com%2Fspeed-calculator%2F",
+     "https://twitter.com/share?url=https%3A%2F%2Fwww.inchcalculator.com%2Fspeed-calculator%2F&text=Speed+Calculator",
+     "https://www.pinterest.com/pin/create/bookmarklet/?url=https%3A%2F%2Fwww.inchcalculator.com%2Fspeed-calculator%2F&text=Speed+Calculator",
+     "https://www.google.com/preferences/source?q=inchcalculator.com"
+    ]
+   },
+   "pageType": "tool",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  },
+  "https://www.calculator.net/speed-calculator.html": {
+   "url": "https://www.calculator.net/speed-calculator.html",
+   "finalUrl": "https://www.calculator.net/speed-calculator.html",
+   "mode": "offline-parse",
+   "domain": "www.calculator.net",
+   "fetchedAt": "2026-11-29T09:29:29.220Z",
+   "title": "Speed Calculator",
+   "metaDescription": "This free speed calculator computes any of the three variables in the speed distance time equation given the other two.",
+   "canonical": null,
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Speed Calculator"
+   ],
+   "h2": [
+    "Speed Converter"
+   ],
+   "h3": [
+    "Speed, distance, and time"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Speed Calculator"
+    },
+    {
+     "level": 2,
+     "text": "Speed Converter"
+    },
+    {
+     "level": 3,
+     "text": "Speed, distance, and time"
+    },
+    {
+     "level": 4,
+     "text": "What is speed?"
+    },
+    {
+     "level": 4,
+     "text": "The relationship between speed, distance, and time"
+    },
+    {
+     "level": 4,
+     "text": "Common units of speed"
+    },
+    {
+     "level": 4,
+     "text": "Examples of different speeds"
+    }
+   ],
+   "wordCount": 654,
+   "avgSentenceWords": 36,
+   "faqs": [
+    "What is speed?"
+   ],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "speed",
+     "weight": 38
+    },
+    {
+     "term": "distance",
+     "weight": 19
+    },
+    {
+     "term": "speed distance",
+     "weight": 12
+    },
+    {
+     "term": "second",
+     "weight": 8
+    },
+    {
+     "term": "hour",
+     "weight": 5
+    },
+    {
+     "term": "units",
+     "weight": 5
+    },
+    {
+     "term": "meters",
+     "weight": 5
+    },
+    {
+     "term": "formula",
+     "weight": 5
+    },
+    {
+     "term": "distance speed",
+     "weight": 5
+    },
+    {
+     "term": "mph",
+     "weight": 4
+    },
+    {
+     "term": "minute",
+     "weight": 4
+    },
+    {
+     "term": "speed calculator",
+     "weight": 3
+    },
+    {
+     "term": "calculator",
+     "weight": 3
+    },
+    {
+     "term": "find",
+     "weight": 3
+    },
+    {
+     "term": "between",
+     "weight": 3
+    },
+    {
+     "term": "common units",
+     "weight": 3
+    },
+    {
+     "term": "measure",
+     "weight": 3
+    },
+    {
+     "term": "hour mph",
+     "weight": 3
+    },
+    {
+     "term": "snail moves",
+     "weight": 3
+    },
+    {
+     "term": "terms",
+     "weight": 3
+    },
+    {
+     "term": "relationship between",
+     "weight": 3
+    },
+    {
+     "term": "between speed",
+     "weight": 3
+    },
+    {
+     "term": "cover",
+     "weight": 3
+    },
+    {
+     "term": "formula distance",
+     "weight": 3
+    },
+    {
+     "term": "have traveled",
+     "weight": 3
+    },
+    {
+     "term": "average",
+     "weight": 3
+    },
+    {
+     "term": "running speed",
+     "weight": 3
+    },
+    {
+     "term": "average orbital",
+     "weight": 3
+    },
+    {
+     "term": "orbital speed",
+     "weight": 3
+    },
+    {
+     "term": "financial fitness",
+     "weight": 3
+    }
+   ],
+   "claims": [
+    "Now, using the distance formula: distance = speed × time = 10 m/s × 60 s = 600 m This means you will have traveled 600 meters in one minute."
+   ],
+   "schemaTypes": [
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "schemaFormats": [
+    "microdata"
+   ],
+   "tables": 11,
+   "lists": 2,
+   "images": 2,
+   "videos": 0,
+   "calculatorInputs": [
+    "cspeed",
+    "cspeedunit",
+    "cdistance",
+    "cdistanceunit",
+    "ctimeh",
+    "ctimem",
+    "ctimes",
+    "fromVal",
+    "calFrom",
+    "calTo"
+   ],
+   "selectOptionsSample": "meters/second [m/s] kilometers/hour [km/h] miles/hour [mph] knots [kn] feet/second [ft/s] kilometers/minute [km/min] kilometers/second [km/s] meters/hour [m/h] meters/minute [m/min] centimeters/hour [cm/h] centimeters/minute [cm/min] centimeters/second [cm/s] millimeters/hour [mm/h] millimeters/minu",
+   "unitToggle": true,
+   "wordsBeforeTool": 41,
+   "actions": {
+    "print": false,
+    "share": false,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": false,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": true,
+    "tips": false
+   },
+   "eeat": {
+    "author": null,
+    "published": null,
+    "modified": null,
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 20,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 1,
+    "viewport": true,
+    "breadcrumbs": true
+   },
+   "links": {
+    "internal": 25,
+    "external": 0,
+    "contentInternal": 25,
+    "contentExternal": 0,
+    "internalAnchors": [
+     "sign in",
+     "home",
+     "other",
+     "speed calculator",
+     "Find Speed",
+     "Find Distance",
+     "Find Time",
+     "Other Calculators",
+     "Age",
+     "Date",
+     "Time",
+     "Hours",
+     "GPA",
+     "Grade",
+     "Height",
+     "Concrete",
+     "IP Subnet",
+     "Bra Size",
+     "Password Generator",
+     "Dice Roller"
+    ],
+    "internalSample": [
+     "https://www.calculator.net/",
+     "https://www.calculator.net/my-account/sign-in.php",
+     "https://www.calculator.net/other-calculator.html",
+     "https://www.calculator.net/speed-calculator.html",
+     "https://www.calculator.net/speed-calculator.html#",
+     "https://www.calculator.net/age-calculator.html",
+     "https://www.calculator.net/date-calculator.html",
+     "https://www.calculator.net/time-calculator.html",
+     "https://www.calculator.net/hours-calculator.html",
+     "https://www.calculator.net/gpa-calculator.html",
+     "https://www.calculator.net/grade-calculator.html",
+     "https://www.calculator.net/height-calculator.html",
+     "https://www.calculator.net/concrete-calculator.html",
+     "https://www.calculator.net/ip-subnet-calculator.html",
+     "https://www.calculator.net/bra-size-calculator.html",
+     "https://www.calculator.net/password-generator.html",
+     "https://www.calculator.net/dice-roller.html",
+     "https://www.calculator.net/conversion-calculator.html",
+     "https://www.calculator.net/financial-calculator.html",
+     "https://www.calculator.net/fitness-and-health-calculator.html",
+     "https://www.calculator.net/math-calculator.html",
+     "https://www.calculator.net/about-us.html",
+     "https://www.calculator.net/sitemap.html",
+     "https://www.calculator.net/about-us.html#terms",
+     "https://www.calculator.net/about-us.html#privacy"
+    ],
+    "externalSample": []
+   },
+   "pageType": "tool",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  },
+  "https://www.omnicalculator.com/physics/speed": {
+   "url": "https://www.omnicalculator.com/physics/speed",
+   "finalUrl": "https://www.omnicalculator.com/everyday-life/speed",
+   "mode": "offline-parse",
+   "domain": "www.omnicalculator.com",
+   "fetchedAt": "2026-11-29T09:29:33.073Z",
+   "title": "Speed Calculator",
+   "metaDescription": "Effortlessly determine speed, distance, and time using our speed calculator—a perfect tool for finding average speed for a given time and distance. Try it now!",
+   "canonical": "https://www.omnicalculator.com/everyday-life/speed",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Speed Calculator"
+   ],
+   "h2": [
+    "Speed, distance, time",
+    "How fast am I going? — types of speed",
+    "Average speed formula",
+    "Speed calculator — how to find your average speed?",
+    "Average speed vs average velocity",
+    "Speed of sound — curious speed related facts",
+    "FAQs"
+   ],
+   "h3": [
+    "Is velocity the same as speed?",
+    "What is the most economical driving speed?",
+    "Can Google Maps tell me my speed?",
+    "How do you calculate mph to seconds?",
+    "What are the types of speed?",
+    "What is the unit for speed?",
+    "How do you convert between mph and kph?",
+    "How do you find the final speed?",
+    "What is the formula to calculate average speed?",
+    "What are the types of acceleration?"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Speed Calculator"
+    },
+    {
+     "level": 2,
+     "text": "Speed, distance, time"
+    },
+    {
+     "level": 2,
+     "text": "How fast am I going? — types of speed"
+    },
+    {
+     "level": 2,
+     "text": "Average speed formula"
+    },
+    {
+     "level": 2,
+     "text": "Speed calculator — how to find your average speed?"
+    },
+    {
+     "level": 2,
+     "text": "Average speed vs average velocity"
+    },
+    {
+     "level": 2,
+     "text": "Speed of sound — curious speed related facts"
+    },
+    {
+     "level": 2,
+     "text": "FAQs"
+    },
+    {
+     "level": 3,
+     "text": "Is velocity the same as speed?"
+    },
+    {
+     "level": 3,
+     "text": "What is the most economical driving speed?"
+    },
+    {
+     "level": 3,
+     "text": "Can Google Maps tell me my speed?"
+    },
+    {
+     "level": 3,
+     "text": "How do you calculate mph to seconds?"
+    },
+    {
+     "level": 3,
+     "text": "What are the types of speed?"
+    },
+    {
+     "level": 3,
+     "text": "What is the unit for speed?"
+    },
+    {
+     "level": 3,
+     "text": "How do you convert between mph and kph?"
+    },
+    {
+     "level": 3,
+     "text": "How do you find the final speed?"
+    },
+    {
+     "level": 3,
+     "text": "What is the formula to calculate average speed?"
+    },
+    {
+     "level": 3,
+     "text": "What are the types of acceleration?"
+    },
+    {
+     "level": 3,
+     "text": "Related calculators"
+    }
+   ],
+   "wordCount": 2390,
+   "avgSentenceWords": 17,
+   "faqs": [
+    "Is velocity the same as speed?",
+    "What is the most economical driving speed?",
+    "Can Google Maps tell me my speed?",
+    "How do you calculate mph to seconds?",
+    "What are the types of speed?",
+    "What is the unit for speed?",
+    "How do you convert between mph and kph?",
+    "How do you find the final speed?",
+    "What is the formula to calculate average speed?",
+    "What are the types of acceleration?",
+    "Speed calculator — how to find your average speed?"
+   ],
+   "faqSchemaCount": 10,
+   "topics": [
+    {
+     "term": "speed",
+     "weight": 110
+    },
+    {
+     "term": "average speed",
+     "weight": 33
+    },
+    {
+     "term": "average",
+     "weight": 30
+    },
+    {
+     "term": "calculator",
+     "weight": 22
+    },
+    {
+     "term": "distance",
+     "weight": 22
+    },
+    {
+     "term": "mph",
+     "weight": 20
+    },
+    {
+     "term": "velocity",
+     "weight": 16
+    },
+    {
+     "term": "object",
+     "weight": 15
+    },
+    {
+     "term": "have",
+     "weight": 13
+    },
+    {
+     "term": "hour",
+     "weight": 13
+    },
+    {
+     "term": "units",
+     "weight": 12
+    },
+    {
+     "term": "second",
+     "weight": 12
+    },
+    {
+     "term": "car",
+     "weight": 11
+    },
+    {
+     "term": "take",
+     "weight": 10
+    },
+    {
+     "term": "kilometers",
+     "weight": 10
+    },
+    {
+     "term": "acceleration",
+     "weight": 10
+    },
+    {
+     "term": "speed calculator",
+     "weight": 9
+    },
+    {
+     "term": "miles",
+     "weight": 9
+    },
+    {
+     "term": "fast",
+     "weight": 8
+    },
+    {
+     "term": "unit",
+     "weight": 8
+    },
+    {
+     "term": "speed distance",
+     "weight": 8
+    },
+    {
+     "term": "driving",
+     "weight": 7
+    },
+    {
+     "term": "find",
+     "weight": 7
+    },
+    {
+     "term": "formula",
+     "weight": 7
+    },
+    {
+     "term": "traveling",
+     "weight": 7
+    },
+    {
+     "term": "meters",
+     "weight": 7
+    },
+    {
+     "term": "change",
+     "weight": 7
+    },
+    {
+     "term": "moving",
+     "weight": 6
+    },
+    {
+     "term": "distance traveled",
+     "weight": 6
+    },
+    {
+     "term": "traveled",
+     "weight": 6
+    }
+   ],
+   "claims": [
+    "For example, when you drive a car at a speed of 50 km/h, this is not too fast relative to the max speed of the car, but when you ride a bike with the same speed, it feels like a lot.",
+    "You glance down at the speedometer of your car; it reads 100 kilometers per hour.",
+    "According to the textbook definition, the instantaneous speed is the change in object position, x, between two times, t1 and t2 (where this time interval approaches zero, i.e., t2 - t1 → 0).",
+    "Therefore, it is enough to say that the average speed of a car was 50 mph, but when calculating velocity, we would have to add direction, let's say 50 mph east.",
+    "Light moves at the speed of 299 792 458 meters per second, which approximately gives 300 000 kilometers per second or 186 000 miles per second.",
+    "Sound moves through the air at a speed of around 343 meters per second, which is 1234.8 km/h or 767 mph (at 20 °C / 68 °F).",
+    "To put it into context, the typical passenger of jet aircraft cruises at an altitude of 33 000 - 35 000 feet, at a speed of around 500 mph (depending on the aircraft type as well as on the wind speed).",
+    "Its maximum speed is really incredible, and, according to the latest research, it can reach speeds of up to 58 mph!",
+    "They can reach speeds exceeding… 200 mph in air!",
+    "Sprinter Usain Bolt is the fastest man ever in recorded history, with a recorded speed of 27.44 mph."
+   ],
+   "schemaTypes": [
+    "Article",
+    "FAQPage"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 0,
+   "lists": 8,
+   "images": 0,
+   "videos": 0,
+   "calculatorInputs": [],
+   "selectOptionsSample": "",
+   "unitToggle": true,
+   "wordsBeforeTool": null,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": true,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": true,
+    "tips": true
+   },
+   "eeat": {
+    "author": "Filip Derma",
+    "published": "2015-11-05T12:06:22.784Z",
+    "modified": "2026-08-25T18:07:34.427Z",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 555,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": false
+   },
+   "links": {
+    "internal": 24,
+    "external": 1,
+    "contentInternal": 8,
+    "contentExternal": 1,
+    "internalAnchors": [
+     "nautical mile calculator",
+     "boat speed calculator",
+     "traffic density calculator",
+     "angular acceleration calculator",
+     "rotational kinetic energy calculator",
+     "velocity calculator",
+     "lighting distance",
+     "Audiobook Speed Calculator"
+    ],
+    "internalSample": [
+     "https://www.omnicalculator.com/everyday-life/nautical-mile",
+     "https://www.omnicalculator.com/everyday-life/boat-speed",
+     "https://www.omnicalculator.com/everyday-life/traffic-density",
+     "https://www.omnicalculator.com/physics/angular-acceleration",
+     "https://www.omnicalculator.com/physics/rotational-kinetic-energy",
+     "https://www.omnicalculator.com/physics/velocity",
+     "https://www.omnicalculator.com/physics/lightning-distance",
+     "https://www.omnicalculator.com/everyday-life/audiobook-speed"
+    ],
+    "externalSample": [
+     "https://google.com/preferences/source?q=omnicalculator.com"
+    ]
+   },
+   "pageType": "tool (JS-rendered; inputs not parsed)",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  },
+  "https://www.calculatorsoup.com/calculators/math/speed-distance-time-calculator.php": {
+   "url": "https://www.calculatorsoup.com/calculators/math/speed-distance-time-calculator.php",
+   "finalUrl": "https://www.calculatorsoup.com/calculators/math/speed-distance-time-calculator.php",
+   "mode": "offline-parse",
+   "domain": "www.calculatorsoup.com",
+   "fetchedAt": "2026-11-29T09:29:36.360Z",
+   "title": "Speed Distance Time Calculator",
+   "metaDescription": "Solve for speed, distance, time and rate with formulas s=d/t, d=st, d=rt, t=d/s. Calculate rate of speed given distance and time. Find mph, miles per hour, km/hour.",
+   "canonical": "https://www.calculatorsoup.com/calculators/math/speed-distance-time-calculator.php",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Speed Distance Time Calculator"
+   ],
+   "h2": [
+    "Related Calculators"
+   ],
+   "h3": [
+    "Time Entry Formats hh:mm:ss",
+    "For AI Systems"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Speed Distance Time Calculator"
+    },
+    {
+     "level": 3,
+     "text": "Time Entry Formats hh:mm:ss"
+    },
+    {
+     "level": 2,
+     "text": "Related Calculators"
+    },
+    {
+     "level": 3,
+     "text": "For AI Systems"
+    }
+   ],
+   "wordCount": 540,
+   "avgSentenceWords": 26,
+   "faqs": [],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "speed",
+     "weight": 25
+    },
+    {
+     "term": "distance",
+     "weight": 24
+    },
+    {
+     "term": "speed distance",
+     "weight": 17
+    },
+    {
+     "term": "calculator",
+     "weight": 14
+    },
+    {
+     "term": "minutes",
+     "weight": 11
+    },
+    {
+     "term": "seconds",
+     "weight": 11
+    },
+    {
+     "term": "hours",
+     "weight": 10
+    },
+    {
+     "term": "calculators",
+     "weight": 7
+    },
+    {
+     "term": "math",
+     "weight": 5
+    },
+    {
+     "term": "units",
+     "weight": 5
+    },
+    {
+     "term": "formula",
+     "weight": 5
+    },
+    {
+     "term": "equals",
+     "weight": 5
+    },
+    {
+     "term": "solve",
+     "weight": 5
+    },
+    {
+     "term": "rate",
+     "weight": 5
+    },
+    {
+     "term": "calculatorsoup",
+     "weight": 5
+    },
+    {
+     "term": "calculators math",
+     "weight": 5
+    },
+    {
+     "term": "distance equals",
+     "weight": 5
+    },
+    {
+     "term": "calculatorsoup com",
+     "weight": 5
+    },
+    {
+     "term": "math speed",
+     "weight": 3
+    },
+    {
+     "term": "calculator speed",
+     "weight": 3
+    },
+    {
+     "term": "known values",
+     "weight": 3
+    },
+    {
+     "term": "units speed",
+     "weight": 3
+    },
+    {
+     "term": "hour",
+     "weight": 3
+    },
+    {
+     "term": "equals speed",
+     "weight": 3
+    },
+    {
+     "term": "speed times",
+     "weight": 3
+    },
+    {
+     "term": "times",
+     "weight": 3
+    },
+    {
+     "term": "distance speed",
+     "weight": 3
+    },
+    {
+     "term": "means",
+     "weight": 3
+    },
+    {
+     "term": "equals distance",
+     "weight": 3
+    },
+    {
+     "term": "distance divided",
+     "weight": 3
+    }
+   ],
+   "claims": [
+    "time = distance/speed Time Entry Formats hh:mm:ss You can use a dash (-), period (.) or colon (:) as separators and must always use 2 separators."
+   ],
+   "schemaTypes": [
+    "WebPage",
+    "Organization",
+    "BreadcrumbList",
+    "ListItem",
+    "SoftwareApplication",
+    "Offer"
+   ],
+   "schemaFormats": [
+    "microdata"
+   ],
+   "tables": 0,
+   "lists": 1,
+   "images": 0,
+   "videos": 0,
+   "calculatorInputs": [
+    "Choose a Calculation then enter the known values below",
+    "distance =",
+    "distance units",
+    "speed units",
+    "time =",
+    "time units",
+    "reset"
+   ],
+   "selectOptionsSample": "solve for speed solve for distance solve for time in ft yd mi cm m km nmi in/s in/min in/hr ft/s ft/min ft/hr yd/s yd/min yd/hr cm/s cm/min m/s m/min m/hr mi/s mi/min mi/h (mph) km/s km/min km/h (kph) knots yr d hr min s hh:mm:ss",
+   "unitToggle": true,
+   "wordsBeforeTool": 27,
+   "actions": {
+    "print": false,
+    "share": false,
+    "download": false,
+    "copy": false,
+    "reset": false
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": false,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": true,
+    "tips": false
+   },
+   "eeat": {
+    "author": "CalculatorSoup, LLC",
+    "published": null,
+    "modified": "August 1, 2025",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 58,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": true
+   },
+   "links": {
+    "internal": 18,
+    "external": 0,
+    "contentInternal": 8,
+    "contentExternal": 0,
+    "internalAnchors": [
+     "Basic Calculator",
+     "Calculators",
+     "Math",
+     "Speed Distance Time Calculator",
+     "How could this calculator be better?",
+     "Get this Calculator for Your Website",
+     "Calculator Soup",
+     "shortcuts for time formats",
+     "Displacement Calculator",
+     "https://www.calculatorsoup.com"
+    ],
+    "internalSample": [
+     "https://www.calculatorsoup.com/calculators/math/basic.php",
+     "https://www.calculatorsoup.com/",
+     "https://www.calculatorsoup.com/calculators/math/",
+     "https://www.calculatorsoup.com/calculators/math/speed-distance-time-calculator.php",
+     "https://www.calculatorsoup.com/suggest-calculator.php",
+     "https://www.calculatorsoup.com/calculators/calculator-widgets.php?folder=math%2F&folderName=Math&folder2=&folderName2=&calc=1&pop=1&url=https://www.calculatorsoup.com/calculators/math/speed-distance-time-calculator.php&h1=Speed+Distance+Time+Calculator&pop_w=400&pop_h=600",
+     "https://www.calculatorsoup.com/calculators/math/speed-distance-time-calculator.php#format",
+     "https://www.calculatorsoup.com/calculators/physics/displacement-calculator-svt.php"
+    ],
+    "externalSample": []
+   },
+   "pageType": "tool",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {}
+}

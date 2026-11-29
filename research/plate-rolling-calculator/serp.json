@@ -1,0 +1,173 @@
+{
+ "keywords": {
+  "plate rolling calculator": {
+   "fetchedAt": "2026-11-29T09:28:28.078Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 1000,
+   "fileKd": 7,
+   "fileIntent": "I",
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://industrialmonitordirect.com/blogs/knowledgebase/plate-rolling-elongation-calculating-flat-plate-length",
+     "domain": "industrialmonitordirect.com",
+     "title": "Plate Rolling Elongation",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://demonstrations.wolfram.com/ForcesAndDraftsInFlatRolling/",
+     "domain": "demonstrations.wolfram.com",
+     "title": "Forces and Drafts in Flat Rolling",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://www.thefabricator.com/article/bending/plate-rolling-rolls-on",
+     "domain": "www.thefabricator.com",
+     "title": "Plate rolling rolls on",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://eng-tips.com/threads/elongation-in-playe-rolling-process.490980",
+     "domain": "eng-tips.com",
+     "title": "Elongation in plate rolling",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://cr4.globalspec.com/thread/32177/Rolling-Steel-Plate-Calculations",
+     "domain": "cr4.globalspec.com",
+     "title": "Rolling Steel Plate Calculations",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://www.thefabricator.com/article/bending/a-plate-rolling-primer",
+     "domain": "www.thefabricator.com",
+     "title": "A plate rolling primer",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://en.wikipedia.org/wiki/Plate_rolling_machine",
+     "domain": "en.wikipedia.org",
+     "title": "Plate rolling machine",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://machinemfg.com/basic-guide-to-roll-bending-and-plate-roll-capacity-conversion",
+     "domain": "machinemfg.com",
+     "title": "basic guide to roll bending",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://centralsteel.com/resource/stretch-out-length-for-rolled-cylinders",
+     "domain": "centralsteel.com",
+     "title": "stretch out length for rolled cylinders",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://www.apriori.com/Collateral/Documents/English-US/online_help/2019_R2/COST_MODEL_GUIDE/AP_CMG0140Roll_Bending_(2-,_3-,_and_4-roll).html",
+     "domain": "www.apriori.com",
+     "title": "Roll Bending",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "plate-rolling-calculator",
+ "page": "plate-rolling-calculator",
+ "category": "construction",
+ "name": "Plate Rolling Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T09:28:28.078Z",
+ "topCompetitors": [
+  {
+   "domain": "thefabricator.com",
+   "bestRank": 3,
+   "keywords": 2,
+   "urls": [
+    "https://www.thefabricator.com/article/bending/plate-rolling-rolls-on",
+    "https://www.thefabricator.com/article/bending/a-plate-rolling-primer"
+   ]
+  },
+  {
+   "domain": "industrialmonitordirect.com",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://industrialmonitordirect.com/blogs/knowledgebase/plate-rolling-elongation-calculating-flat-plate-length"
+   ]
+  },
+  {
+   "domain": "wolfram.com",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://demonstrations.wolfram.com/ForcesAndDraftsInFlatRolling/"
+   ]
+  },
+  {
+   "domain": "eng-tips.com",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://eng-tips.com/threads/elongation-in-playe-rolling-process.490980"
+   ]
+  },
+  {
+   "domain": "globalspec.com",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://cr4.globalspec.com/thread/32177/Rolling-Steel-Plate-Calculations"
+   ]
+  },
+  {
+   "domain": "wikipedia.org",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://en.wikipedia.org/wiki/Plate_rolling_machine"
+   ]
+  },
+  {
+   "domain": "machinemfg.com",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://machinemfg.com/basic-guide-to-roll-bending-and-plate-roll-capacity-conversion"
+   ]
+  },
+  {
+   "domain": "centralsteel.com",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://centralsteel.com/resource/stretch-out-length-for-rolled-cylinders"
+   ]
+  },
+  {
+   "domain": "apriori.com",
+   "bestRank": 10,
+   "keywords": 1,
+   "urls": [
+    "https://www.apriori.com/Collateral/Documents/English-US/online_help/2019_R2/COST_MODEL_GUIDE/AP_CMG0140Roll_Bending_(2-,_3-,_and_4-roll).html"
+   ]
+  }
+ ]
+}

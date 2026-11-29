@@ -1,0 +1,306 @@
+{
+ "pages": {
+  "https://www.calculator.net/vat-calculator.html": {
+   "url": "https://www.calculator.net/vat-calculator.html",
+   "finalUrl": "https://www.calculator.net/vat-calculator.html",
+   "mode": "offline-parse",
+   "domain": "www.calculator.net",
+   "fetchedAt": "2026-11-29T09:29:11.782Z",
+   "title": "VAT Calculator",
+   "metaDescription": "Free VAT (value-added tax) calculator to find any value of the net before VAT tax amount, tax price, VAT tax rate, and final VAT inclusive price.",
+   "canonical": null,
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "VAT Calculator"
+   ],
+   "h2": [],
+   "h3": [
+    "What is VAT?",
+    "Simplified Example of the Process of VAT",
+    "VAT vs. Sales Tax"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "VAT Calculator"
+    },
+    {
+     "level": 3,
+     "text": "What is VAT?"
+    },
+    {
+     "level": 3,
+     "text": "Simplified Example of the Process of VAT"
+    },
+    {
+     "level": 3,
+     "text": "VAT vs. Sales Tax"
+    }
+   ],
+   "wordCount": 1048,
+   "avgSentenceWords": 23,
+   "faqs": [
+    "What is VAT?"
+   ],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "vat",
+     "weight": 41
+    },
+    {
+     "term": "tax",
+     "weight": 31
+    },
+    {
+     "term": "sales tax",
+     "weight": 26
+    },
+    {
+     "term": "sales",
+     "weight": 17
+    },
+    {
+     "term": "coffee",
+     "weight": 15
+    },
+    {
+     "term": "coffee beans",
+     "weight": 12
+    },
+    {
+     "term": "shop owner",
+     "weight": 9
+    },
+    {
+     "term": "beans",
+     "weight": 9
+    },
+    {
+     "term": "countries",
+     "weight": 8
+    },
+    {
+     "term": "government",
+     "weight": 7
+    },
+    {
+     "term": "shop",
+     "weight": 7
+    },
+    {
+     "term": "total",
+     "weight": 7
+    },
+    {
+     "term": "goods",
+     "weight": 6
+    },
+    {
+     "term": "services",
+     "weight": 6
+    },
+    {
+     "term": "owner",
+     "weight": 6
+    },
+    {
+     "term": "roaster",
+     "weight": 6
+    },
+    {
+     "term": "because",
+     "weight": 6
+    },
+    {
+     "term": "financial",
+     "weight": 5
+    },
+    {
+     "term": "calculator",
+     "weight": 5
+    },
+    {
+     "term": "imposed",
+     "weight": 5
+    },
+    {
+     "term": "during",
+     "weight": 5
+    },
+    {
+     "term": "farmer",
+     "weight": 5
+    },
+    {
+     "term": "pound",
+     "weight": 5
+    },
+    {
+     "term": "vat rate",
+     "weight": 5
+    },
+    {
+     "term": "value added",
+     "weight": 5
+    },
+    {
+     "term": "consumption tax",
+     "weight": 5
+    },
+    {
+     "term": "coffee shop",
+     "weight": 5
+    },
+    {
+     "term": "roasted coffee",
+     "weight": 5
+    },
+    {
+     "term": "however because",
+     "weight": 5
+    },
+    {
+     "term": "rate",
+     "weight": 4
+    }
+   ],
+   "claims": [
+    "VAT is commonly used by governments around the world as one of their main sources of revenue, and accounts for approximately 20 percent of worldwide tax revenue.",
+    "All countries that are part of the European Union (EU) are legally required to enforce a minimum VAT rate, and since its introduction in the 20th century, European VAT rates have consistently increased.",
+    "If the roaster pays a total of $5.00 per pound of fresh coffee beans, the VAT, which is $0.50 ($5.00 x 10%), is added to that cost, so the farmer receives a total of $5.50 from the roaster for each pound of coffee beans.",
+    "This means that the shop owner must pay a total of $11.00 per pound, $10.00 for the roasted coffee beans, and 10% VAT which is $1.00.",
+    "However, because the farmer already paid the first $0.50 to the government, the roaster only has to pay $0.50 in VAT to the government.",
+    "For every 5 cups of coffee sold, the shop owner receives a total of $22.00 from customers who buy his coffee, $20.00, and $2.00 VAT.",
+    "However, because a total of $1.00 in VAT has already been paid to the government by the farmer and roaster before, the shop owner only pays $1.00 to the government.",
+    "In general, retail sales tax rates are lower than VAT rates, 4-10 percent as opposed to 14-25 percent."
+   ],
+   "schemaTypes": [
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "schemaFormats": [
+    "microdata"
+   ],
+   "tables": 3,
+   "lists": 1,
+   "images": 4,
+   "videos": 0,
+   "calculatorInputs": [
+    "taxrate",
+    "beforetax",
+    "finalprice",
+    "taxamount"
+   ],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": 26,
+   "actions": {
+    "print": false,
+    "share": false,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": false,
+    "examples": true,
+    "stepByStep": false,
+    "costEstimate": true,
+    "chart": false,
+    "definitions": true,
+    "tips": false
+   },
+   "eeat": {
+    "author": null,
+    "published": null,
+    "modified": null,
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 12,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 1,
+    "viewport": true,
+    "breadcrumbs": true
+   },
+   "links": {
+    "internal": 29,
+    "external": 0,
+    "contentInternal": 29,
+    "contentExternal": 0,
+    "internalAnchors": [
+     "sign in",
+     "home",
+     "financial",
+     "vat calculator",
+     "Sales Tax Calculator",
+     "Financial Calculators",
+     "Mortgage",
+     "Loan",
+     "Auto Loan",
+     "Interest",
+     "Payment",
+     "Retirement",
+     "Amortization",
+     "Investment",
+     "Currency",
+     "Inflation",
+     "Finance",
+     "Mortgage Payoff",
+     "Income Tax",
+     "Compound Interest"
+    ],
+    "internalSample": [
+     "https://www.calculator.net/",
+     "https://www.calculator.net/my-account/sign-in.php",
+     "https://www.calculator.net/financial-calculator.html",
+     "https://www.calculator.net/vat-calculator.html",
+     "https://www.calculator.net/sales-tax-calculator.html",
+     "https://www.calculator.net/mortgage-calculator.html",
+     "https://www.calculator.net/loan-calculator.html",
+     "https://www.calculator.net/auto-loan-calculator.html",
+     "https://www.calculator.net/interest-calculator.html",
+     "https://www.calculator.net/payment-calculator.html",
+     "https://www.calculator.net/retirement-calculator.html",
+     "https://www.calculator.net/amortization-calculator.html",
+     "https://www.calculator.net/investment-calculator.html",
+     "https://www.calculator.net/currency-calculator.html",
+     "https://www.calculator.net/inflation-calculator.html",
+     "https://www.calculator.net/finance-calculator.html",
+     "https://www.calculator.net/mortgage-payoff-calculator.html",
+     "https://www.calculator.net/tax-calculator.html",
+     "https://www.calculator.net/compound-interest-calculator.html",
+     "https://www.calculator.net/salary-calculator.html",
+     "https://www.calculator.net/401k-calculator.html",
+     "https://www.calculator.net/interest-rate-calculator.html",
+     "https://www.calculator.net/fitness-and-health-calculator.html",
+     "https://www.calculator.net/math-calculator.html",
+     "https://www.calculator.net/other-calculator.html"
+    ],
+    "externalSample": []
+   },
+   "pageType": "tool",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://omnicalculator.com/finance/vat": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.sage.com/en-gb/blog/vat-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://wise.com/gb/vat/calculator": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.clearbooks.co.uk/vat-calculator/": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

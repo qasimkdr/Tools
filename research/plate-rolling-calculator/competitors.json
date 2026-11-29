@@ -1,0 +1,17 @@
+{
+ "pages": {},
+ "failed": {
+  "https://centralsteel.com/resource/stretch-out-length-for-rolled-cylinders": [
+   "unreachable (fetch failed)"
+  ],
+  "https://industrialmonitordirect.com/blogs/knowledgebase/plate-rolling-elongation-calculating-flat-plate-length": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.thefabricator.com/article/bending/a-plate-rolling-primer": [
+   "unreachable (fetch failed)"
+  ],
+  "https://machinemfg.com/basic-guide-to-roll-bending-and-plate-roll-capacity-conversion": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

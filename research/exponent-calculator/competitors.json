@@ -1,0 +1,1179 @@
+{
+ "pages": {
+  "https://www.calculator.net/exponent-calculator.html": {
+   "url": "https://www.calculator.net/exponent-calculator.html",
+   "finalUrl": "https://www.calculator.net/exponent-calculator.html",
+   "mode": "offline-parse",
+   "domain": "www.calculator.net",
+   "fetchedAt": "2026-11-29T09:28:41.662Z",
+   "title": "Exponent Calculator",
+   "metaDescription": "This free exponent calculator determines the result of exponentiation, including expressions that use the irrational number e as a base.",
+   "canonical": null,
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Exponent Calculator"
+   ],
+   "h2": [],
+   "h3": [
+    "What is an exponent?",
+    "Basic exponent laws and rules"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Exponent Calculator"
+    },
+    {
+     "level": 3,
+     "text": "What is an exponent?"
+    },
+    {
+     "level": 3,
+     "text": "Basic exponent laws and rules"
+    }
+   ],
+   "wordCount": 710,
+   "avgSentenceWords": 24,
+   "faqs": [
+    "What is an exponent?"
+   ],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "exponent",
+     "weight": 20
+    },
+    {
+     "term": "exponents",
+     "weight": 14
+    },
+    {
+     "term": "base",
+     "weight": 11
+    },
+    {
+     "term": "calculator",
+     "weight": 10
+    },
+    {
+     "term": "bases",
+     "weight": 10
+    },
+    {
+     "term": "positive",
+     "weight": 9
+    },
+    {
+     "term": "negative",
+     "weight": 9
+    },
+    {
+     "term": "same",
+     "weight": 7
+    },
+    {
+     "term": "negative bases",
+     "weight": 6
+    },
+    {
+     "term": "math",
+     "weight": 5
+    },
+    {
+     "term": "imaginary",
+     "weight": 5
+    },
+    {
+     "term": "number",
+     "weight": 5
+    },
+    {
+     "term": "positive integer",
+     "weight": 5
+    },
+    {
+     "term": "imaginary numbers",
+     "weight": 5
+    },
+    {
+     "term": "fractional exponents",
+     "weight": 5
+    },
+    {
+     "term": "compute",
+     "weight": 4
+    },
+    {
+     "term": "fractional",
+     "weight": 4
+    },
+    {
+     "term": "raised",
+     "weight": 4
+    },
+    {
+     "term": "result",
+     "weight": 4
+    },
+    {
+     "term": "sign",
+     "weight": 3
+    },
+    {
+     "term": "exponent calculator",
+     "weight": 3
+    },
+    {
+     "term": "root",
+     "weight": 3
+    },
+    {
+     "term": "exponentiation",
+     "weight": 3
+    },
+    {
+     "term": "integer",
+     "weight": 3
+    },
+    {
+     "term": "compute imaginary",
+     "weight": 3
+    },
+    {
+     "term": "numbers",
+     "weight": 3
+    },
+    {
+     "term": "decimal form",
+     "weight": 3
+    },
+    {
+     "term": "exponent laws",
+     "weight": 3
+    },
+    {
+     "term": "rules",
+     "weight": 3
+    },
+    {
+     "term": "same base",
+     "weight": 3
+    }
+   ],
+   "claims": [
+    "an × am = a(n+m) EX: 22 × 24 = 4 × 16 = 64 22 × 24 = 2(2 + 4) = 26 = 64 When an exponent is negative, the negative sign is removed by reciprocating the base and raising it to the positive exponent.",
+    "a(-n) = 1 an EX: 2(-3) = 1 ÷ 2 ÷ 2 ÷ 2 = 1 8 EX: 2(-3) = 1 23 = 1 8 When exponents that share the same base are divided, the exponents are subtracted.",
+    "am an = a(m - n) EX: 22 24 = 4 16 = 1 4 22 24 = 2(2-4) = 2-2 = 1 22 = 1 4 When exponents are raised to another exponent, the exponents are multiplied.",
+    "(am)n = a(m × n) EX: (22)4 = 44 = 256 (22)4 = 2(2 × 4) = 28 = 256 When multiplied bases are raised to an exponent, the exponent is distributed to both bases.",
+    "(a × b)n = an × bn EX: (2 × 4)2 = 82 = 64 (2 × 4)2 = 22 × 42 = 4 × 16 = 64 Similarly, when divided bases are raised to an exponent, the exponent is distributed to both bases.",
+    "( a b )n = an bn EX: ( 2 5 )2 = 2 5 × 2 5 = 4 25 ( 2 5 )2 = 22 52 = 4 25 When an exponent is 1, the base remains the same.",
+    "a1 = a When an exponent is 0, the result of the exponentiation of any base will always be 1, although some debate surrounds 00 being 1 or undefined.",
+    "a0 = 1 Shown below is an example of an argument for a0=1 using one of the previously mentioned exponent laws.",
+    "If an × am = a(n+m) Then an × a0 = a(n+0) = an Thus, the only way for an to remain unchanged by multiplication, and this exponent law to remain true, is for a0 to be 1.",
+    "When an exponent is a fraction where the numerator is 1, the nth root of the base is taken."
+   ],
+   "schemaTypes": [
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "schemaFormats": [
+    "microdata"
+   ],
+   "tables": 31,
+   "lists": 0,
+   "images": 4,
+   "videos": 0,
+   "calculatorInputs": [
+    "base",
+    "exponent",
+    "fresult"
+   ],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": 24,
+   "actions": {
+    "print": false,
+    "share": false,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": false,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": true,
+    "tips": false
+   },
+   "eeat": {
+    "author": null,
+    "published": null,
+    "modified": null,
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 15,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 1,
+    "viewport": true,
+    "breadcrumbs": true
+   },
+   "links": {
+    "internal": 21,
+    "external": 0,
+    "contentInternal": 21,
+    "contentExternal": 0,
+    "internalAnchors": [
+     "sign in",
+     "home",
+     "math",
+     "exponent calculator",
+     "use e as base",
+     "Scientific Calculator",
+     "Log Calculator",
+     "Root Calculator",
+     "Math Calculators",
+     "Scientific",
+     "Fraction",
+     "Percentage",
+     "Triangle",
+     "Volume",
+     "Standard Deviation",
+     "Random Number Generator",
+     "More Math Calculators",
+     "Financial",
+     "Fitness and Health",
+     "Math"
+    ],
+    "internalSample": [
+     "https://www.calculator.net/",
+     "https://www.calculator.net/my-account/sign-in.php",
+     "https://www.calculator.net/math-calculator.html",
+     "https://www.calculator.net/exponent-calculator.html",
+     "https://www.calculator.net/exponent-calculator.html#",
+     "https://www.calculator.net/scientific-calculator.html",
+     "https://www.calculator.net/log-calculator.html",
+     "https://www.calculator.net/root-calculator.html",
+     "https://www.calculator.net/fraction-calculator.html",
+     "https://www.calculator.net/percent-calculator.html",
+     "https://www.calculator.net/triangle-calculator.html",
+     "https://www.calculator.net/volume-calculator.html",
+     "https://www.calculator.net/standard-deviation-calculator.html",
+     "https://www.calculator.net/random-number-generator.html",
+     "https://www.calculator.net/financial-calculator.html",
+     "https://www.calculator.net/fitness-and-health-calculator.html",
+     "https://www.calculator.net/other-calculator.html",
+     "https://www.calculator.net/about-us.html",
+     "https://www.calculator.net/sitemap.html",
+     "https://www.calculator.net/about-us.html#terms",
+     "https://www.calculator.net/about-us.html#privacy"
+    ],
+    "externalSample": []
+   },
+   "pageType": "tool",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  },
+  "https://www.inchcalculator.com/exponent-calculator": {
+   "url": "https://www.inchcalculator.com/exponent-calculator",
+   "finalUrl": "https://www.inchcalculator.com/exponent-calculator/",
+   "mode": "offline-parse",
+   "domain": "www.inchcalculator.com",
+   "fetchedAt": "2026-11-29T09:28:45.105Z",
+   "title": "Exponent Calculator - Raise a Value to an Exponent - Inch Calculator",
+   "metaDescription": "Use our exponent calculator to solve the value of a base number raised to any exponent, plus learn the rules to calculate an exponent.",
+   "canonical": "https://www.inchcalculator.com/exponent-calculator/",
+   "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "lang": "en",
+   "h1": [
+    "Exponent Calculator"
+   ],
+   "h2": [
+    "Tell Us What You Think",
+    "Results: Solution",
+    "Share This Result",
+    "On this page:",
+    "Cite This Page",
+    "How to Calculate an Exponent",
+    "How to Calculate a Negative Exponent",
+    "Special Exponent Rules",
+    "Exponent Table",
+    "Similar Math Resources",
+    "Tell Us What You Think!",
+    "About"
+   ],
+   "h3": [],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Exponent Calculator"
+    },
+    {
+     "level": 2,
+     "text": "Tell Us What You Think"
+    },
+    {
+     "level": 2,
+     "text": "Results: Solution"
+    },
+    {
+     "level": 2,
+     "text": "Share This Result"
+    },
+    {
+     "level": 2,
+     "text": "On this page:"
+    },
+    {
+     "level": 2,
+     "text": "Cite This Page"
+    },
+    {
+     "level": 2,
+     "text": "How to Calculate an Exponent"
+    },
+    {
+     "level": 2,
+     "text": "How to Calculate a Negative Exponent"
+    },
+    {
+     "level": 2,
+     "text": "Special Exponent Rules"
+    },
+    {
+     "level": 2,
+     "text": "Exponent Table"
+    },
+    {
+     "level": 2,
+     "text": "Similar Math Resources"
+    }
+   ],
+   "wordCount": 677,
+   "avgSentenceWords": 24,
+   "faqs": [],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "exponent",
+     "weight": 29
+    },
+    {
+     "term": "calculator",
+     "weight": 13
+    },
+    {
+     "term": "base",
+     "weight": 10
+    },
+    {
+     "term": "calculate",
+     "weight": 9
+    },
+    {
+     "term": "share",
+     "weight": 8
+    },
+    {
+     "term": "powers",
+     "weight": 8
+    },
+    {
+     "term": "number",
+     "weight": 7
+    },
+    {
+     "term": "result",
+     "weight": 6
+    },
+    {
+     "term": "negative",
+     "weight": 6
+    },
+    {
+     "term": "base value",
+     "weight": 6
+    },
+    {
+     "term": "times",
+     "weight": 5
+    },
+    {
+     "term": "value",
+     "weight": 5
+    },
+    {
+     "term": "exponents",
+     "weight": 5
+    },
+    {
+     "term": "equal",
+     "weight": 5
+    },
+    {
+     "term": "exponent calculator",
+     "weight": 5
+    },
+    {
+     "term": "negative exponent",
+     "weight": 5
+    },
+    {
+     "term": "exponent table",
+     "weight": 5
+    },
+    {
+     "term": "special",
+     "weight": 4
+    },
+    {
+     "term": "itself",
+     "weight": 4
+    },
+    {
+     "term": "same",
+     "weight": 4
+    },
+    {
+     "term": "see",
+     "weight": 3
+    },
+    {
+     "term": "facebook share",
+     "weight": 3
+    },
+    {
+     "term": "page",
+     "weight": 3
+    },
+    {
+     "term": "special exponent",
+     "weight": 3
+    },
+    {
+     "term": "exponent rules",
+     "weight": 3
+    },
+    {
+     "term": "rules",
+     "weight": 3
+    },
+    {
+     "term": "table",
+     "weight": 3
+    },
+    {
+     "term": "inch calculator",
+     "weight": 3
+    },
+    {
+     "term": "expressed",
+     "weight": 3
+    },
+    {
+     "term": "raising",
+     "weight": 3
+    }
+   ],
+   "claims": [
+    "For a negative exponent rather than multiplying the number by itself the number of times for the exponent, you divide the number by itself, starting with 1.",
+    "Negative exponents are often expressed as 1 over the base with a positive exponent.",
+    "When the exponent is 1, the result of raising a base to the exponent will always be equal to the base.",
+    "a1 = a When the exponent is 0, the result of raising a base to the exponent will always be equal to 1.",
+    "a0 = 1 When the exponent is 2 you can also say that the base value is squared.",
+    "When the exponent is 3 you can say that the base value is cubed.",
+    "Exponent Table Exponent table showing the powers of 2, powers of 3, powers of 4, and powers of 5."
+   ],
+   "schemaTypes": [
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 1,
+   "lists": 2,
+   "images": 2,
+   "videos": 0,
+   "calculatorInputs": [
+    "Base (a)",
+    "Exponent (x)"
+   ],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": 18,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": true,
+    "reset": false
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": false,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": false,
+    "tips": false
+   },
+   "eeat": {
+    "author": "Joe Sexton",
+    "published": "2020-10-06",
+    "modified": "2025-02-26T14:54:21+00:00",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 109,
+    "adNetworks": [
+     "gpt",
+     "adthrive"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": true
+   },
+   "links": {
+    "internal": 38,
+    "external": 13,
+    "contentInternal": 15,
+    "contentExternal": 7,
+    "internalAnchors": [
+     "below",
+     "Calculator",
+     "How to Calculate an Exponent",
+     "How to Calculate a Negative Exponent",
+     "Special Exponent Rules",
+     "Exponent Table",
+     "Full bio",
+     "Exponent Calculator",
+     "calculator",
+     "Vector Calculator",
+     "Binary Calculator & Converter",
+     "Hexadecimal Calculator & Converter",
+     "Triangle Area Calculator",
+     "Right Triangle Calculator",
+     "See All"
+    ],
+    "internalSample": [
+     "https://www.inchcalculator.com/exponent-calculator/#idx_how_calculator_works",
+     "https://www.inchcalculator.com/exponent-calculator/#idx_page_heading",
+     "https://www.inchcalculator.com/exponent-calculator/#idx_how_to_calculate_an_exponent",
+     "https://www.inchcalculator.com/exponent-calculator/#idx_how_to_calculate_a_negative_exponent",
+     "https://www.inchcalculator.com/exponent-calculator/#idx_special_exponent_rules",
+     "https://www.inchcalculator.com/exponent-calculator/#idx_exponent_table",
+     "https://www.inchcalculator.com/author/joe-sexton/",
+     "https://www.inchcalculator.com/exponent-calculator/",
+     "https://www.inchcalculator.com/calculator/",
+     "https://www.inchcalculator.com/vector-calculator/",
+     "https://www.inchcalculator.com/binary-calculator/",
+     "https://www.inchcalculator.com/hex-calculator/",
+     "https://www.inchcalculator.com/triangle-area-calculator/",
+     "https://www.inchcalculator.com/right-triangle-calculator/",
+     "https://www.inchcalculator.com/math-calculators/"
+    ],
+    "externalSample": [
+     "https://www.facebook.com/share.php?u=https%3A%2F%2Fwww.inchcalculator.com%2Fexponent-calculator%2F",
+     "https://twitter.com/share?url=https%3A%2F%2Fwww.inchcalculator.com%2Fexponent-calculator%2F",
+     "https://www.pinterest.com/pin/create/bookmarklet/?url=https%3A%2F%2Fwww.inchcalculator.com%2Fexponent-calculator%2F",
+     "https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.inchcalculator.com%2Fexponent-calculator%2F",
+     "https://twitter.com/share?url=https%3A%2F%2Fwww.inchcalculator.com%2Fexponent-calculator%2F&text=Exponent+Calculator",
+     "https://www.pinterest.com/pin/create/bookmarklet/?url=https%3A%2F%2Fwww.inchcalculator.com%2Fexponent-calculator%2F&text=Exponent+Calculator",
+     "https://www.google.com/preferences/source?q=inchcalculator.com"
+    ]
+   },
+   "pageType": "tool",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  },
+  "https://www.omnicalculator.com/math/exponent": {
+   "url": "https://www.omnicalculator.com/math/exponent",
+   "finalUrl": "https://www.omnicalculator.com/math/exponent",
+   "mode": "offline-parse",
+   "domain": "www.omnicalculator.com",
+   "fetchedAt": "2026-11-29T09:28:48.227Z",
+   "title": "Exponent Calculator",
+   "metaDescription": "The exponent calculator helps you find the result of any base raised to a positive or negative exponent.",
+   "canonical": "https://www.omnicalculator.com/math/exponent",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Exponent Calculator"
+   ],
+   "h2": [
+    "What is an exponent?",
+    "Laws of exponents",
+    "Negative exponent calculator",
+    "Bacteria cell doubling",
+    "Related topics",
+    "FAQs"
+   ],
+   "h3": [
+    "What is 6 with an exponent of 4?",
+    "How can I multiply exponents?",
+    "How can I divide exponents?",
+    "How can I do fractional exponents?"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Exponent Calculator"
+    },
+    {
+     "level": 2,
+     "text": "What is an exponent?"
+    },
+    {
+     "level": 2,
+     "text": "Laws of exponents"
+    },
+    {
+     "level": 2,
+     "text": "Negative exponent calculator"
+    },
+    {
+     "level": 2,
+     "text": "Bacteria cell doubling"
+    },
+    {
+     "level": 2,
+     "text": "Related topics"
+    },
+    {
+     "level": 2,
+     "text": "FAQs"
+    },
+    {
+     "level": 3,
+     "text": "What is 6 with an exponent of 4?"
+    },
+    {
+     "level": 3,
+     "text": "How can I multiply exponents?"
+    },
+    {
+     "level": 3,
+     "text": "How can I divide exponents?"
+    },
+    {
+     "level": 3,
+     "text": "How can I do fractional exponents?"
+    },
+    {
+     "level": 3,
+     "text": "Related calculators"
+    }
+   ],
+   "wordCount": 1278,
+   "avgSentenceWords": 15,
+   "faqs": [
+    "What is 6 with an exponent of 4?",
+    "How can I multiply exponents?",
+    "How can I divide exponents?",
+    "How can I do fractional exponents?",
+    "What is an exponent?"
+   ],
+   "faqSchemaCount": 4,
+   "topics": [
+    {
+     "term": "exponent",
+     "weight": 29
+    },
+    {
+     "term": "exponents",
+     "weight": 23
+    },
+    {
+     "term": "base",
+     "weight": 16
+    },
+    {
+     "term": "calculator",
+     "weight": 11
+    },
+    {
+     "term": "number",
+     "weight": 11
+    },
+    {
+     "term": "multiply",
+     "weight": 11
+    },
+    {
+     "term": "want",
+     "weight": 8
+    },
+    {
+     "term": "exponent calculator",
+     "weight": 8
+    },
+    {
+     "term": "power",
+     "weight": 7
+    },
+    {
+     "term": "negative",
+     "weight": 7
+    },
+    {
+     "term": "example",
+     "weight": 7
+    },
+    {
+     "term": "cell",
+     "weight": 7
+    },
+    {
+     "term": "same",
+     "weight": 6
+    },
+    {
+     "term": "square root",
+     "weight": 6
+    },
+    {
+     "term": "result",
+     "weight": 5
+    },
+    {
+     "term": "log",
+     "weight": 5
+    },
+    {
+     "term": "write",
+     "weight": 5
+    },
+    {
+     "term": "first",
+     "weight": 5
+    },
+    {
+     "term": "copies",
+     "weight": 5
+    },
+    {
+     "term": "divide",
+     "weight": 5
+    },
+    {
+     "term": "bacteria",
+     "weight": 5
+    },
+    {
+     "term": "cells",
+     "weight": 5
+    },
+    {
+     "term": "minutes",
+     "weight": 5
+    },
+    {
+     "term": "hour",
+     "weight": 5
+    },
+    {
+     "term": "after",
+     "weight": 5
+    },
+    {
+     "term": "square",
+     "weight": 5
+    },
+    {
+     "term": "root",
+     "weight": 5
+    },
+    {
+     "term": "negative exponent",
+     "weight": 5
+    },
+    {
+     "term": "same base",
+     "weight": 5
+    },
+    {
+     "term": "cell doubling",
+     "weight": 5
+    }
+   ],
+   "claims": [
+    "If the exponent is 3, in the example 5³, then the result is 5 × 5 × 5.",
+    "If you wish to do exponentiation by hand, do the following: Determine the base and the power it's raised to, for example, 3⁵.",
+    "Let us look first at the zero exponent: we define 50 = 1, the same with 5 replaced by any positive number x.",
+    "The logic behind this is that we want it to satisfy the first law of exponents, i.e., we want the identity 5n × 50 = 5n + 0 = 5n to hold.",
+    "Then, we swap the base 5 with its reciprocal 1/5 and change the negative exponent to positive so that 5-4 = (1/5)4.",
+    "By the second law of exponents, we want: 54 × 5-4 = 54 - 4 = 50 = 1 and this is only possible if 5-4 = 1/54 = (1/5)4.",
+    "This can be computed using exponents: An hour can be broken down into 3 intervals of 20 minutes; After each 20-minute period, every cell divides into two; hence The number of cells after an hour is 2³ = 8.",
+    "To calculate 6 with an exponent of 4, write it as 64 and multiply four instances of 6 together.",
+    "Subtract the exponents to obtain 37-4 = 33 = 3 × 3 × 3 = 27.",
+    "The general rule is that a fractional exponent like 1/n means to take the n-th root of a number."
+   ],
+   "schemaTypes": [
+    "Article",
+    "FAQPage"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 0,
+   "lists": 5,
+   "images": 0,
+   "videos": 0,
+   "calculatorInputs": [],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": null,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": true,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": true,
+    "tips": false
+   },
+   "eeat": {
+    "author": "Mateusz Mucha",
+    "published": "2015-11-24T13:47:23.882Z",
+    "modified": "2026-07-13T16:50:40.497Z",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 583,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": false
+   },
+   "links": {
+    "internal": 25,
+    "external": 1,
+    "contentInternal": 9,
+    "contentExternal": 1,
+    "internalAnchors": [
+     "fraction exponent calculator",
+     "power of a power calculator",
+     "exponential growth calculator",
+     "perfect cube",
+     "power mod calculator",
+     "logarithm calculator",
+     "Log Rules Made Simple: Understanding the Laws of Logarithms",
+     "How to Solve Log Equations Like a Pro",
+     "Exponential Function Calculator"
+    ],
+    "internalSample": [
+     "https://www.omnicalculator.com/math/fractional-exponent",
+     "https://www.omnicalculator.com/math/power-of-a-power",
+     "https://www.omnicalculator.com/math/exponential-growth",
+     "https://www.omnicalculator.com/math/perfect-cube",
+     "https://www.omnicalculator.com/math/power-modulo",
+     "https://www.omnicalculator.com/math/log",
+     "https://www.omnicalculator.com/log-rules",
+     "https://www.omnicalculator.com/how-to-solve-log-equations",
+     "https://www.omnicalculator.com/math/exponential-function"
+    ],
+    "externalSample": [
+     "https://google.com/preferences/source?q=omnicalculator.com"
+    ]
+   },
+   "pageType": "tool (JS-rendered; inputs not parsed)",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  },
+  "https://www.calculatorsoup.com/calculators/algebra/exponent.php": {
+   "url": "https://www.calculatorsoup.com/calculators/algebra/exponent.php",
+   "finalUrl": "https://www.calculatorsoup.com/calculators/algebra/exponent.php",
+   "mode": "offline-parse",
+   "domain": "www.calculatorsoup.com",
+   "fetchedAt": "2026-11-29T09:28:54.272Z",
+   "title": "Exponents Calculator",
+   "metaDescription": "Calculator for Exponents. Find the power of large integers and decimals. Negative exponents, decimal exponents and large exponents. Exponent Rules. Shows solution for small integers to the power of small integers.",
+   "canonical": "https://www.calculatorsoup.com/calculators/algebra/exponent.php",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Exponents Calculator"
+   ],
+   "h2": [
+    "Exponent Notation:",
+    "Exponent Rules:"
+   ],
+   "h3": [
+    "Examples:",
+    "References",
+    "For AI Systems"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Exponents Calculator"
+    },
+    {
+     "level": 2,
+     "text": "Exponent Notation:"
+    },
+    {
+     "level": 3,
+     "text": "Examples:"
+    },
+    {
+     "level": 2,
+     "text": "Exponent Rules:"
+    },
+    {
+     "level": 3,
+     "text": "References"
+    },
+    {
+     "level": 3,
+     "text": "For AI Systems"
+    }
+   ],
+   "wordCount": 628,
+   "avgSentenceWords": 20,
+   "faqs": [],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "calculator",
+     "weight": 16
+    },
+    {
+     "term": "exponents",
+     "weight": 13
+    },
+    {
+     "term": "power",
+     "weight": 11
+    },
+    {
+     "term": "exponents calculator",
+     "weight": 11
+    },
+    {
+     "term": "cdot",
+     "weight": 10
+    },
+    {
+     "term": "dfrac",
+     "weight": 9
+    },
+    {
+     "term": "exponent",
+     "weight": 7
+    },
+    {
+     "term": "raised",
+     "weight": 7
+    },
+    {
+     "term": "calculators",
+     "weight": 6
+    },
+    {
+     "term": "negative",
+     "weight": 6
+    },
+    {
+     "term": "digit integer",
+     "weight": 6
+    },
+    {
+     "term": "algebra",
+     "weight": 5
+    },
+    {
+     "term": "calculatorsoup",
+     "weight": 5
+    },
+    {
+     "term": "calculators algebra",
+     "weight": 5
+    },
+    {
+     "term": "negative single",
+     "weight": 5
+    },
+    {
+     "term": "single digit",
+     "weight": 5
+    },
+    {
+     "term": "calculatorsoup com",
+     "weight": 5
+    },
+    {
+     "term": "calculate",
+     "weight": 4
+    },
+    {
+     "term": "base",
+     "weight": 4
+    },
+    {
+     "term": "positive",
+     "weight": 4
+    },
+    {
+     "term": "digit",
+     "weight": 4
+    },
+    {
+     "term": "integer",
+     "weight": 4
+    },
+    {
+     "term": "answer",
+     "weight": 3
+    },
+    {
+     "term": "large",
+     "weight": 3
+    },
+    {
+     "term": "real numbers",
+     "weight": 3
+    },
+    {
+     "term": "numbers",
+     "weight": 3
+    },
+    {
+     "term": "large exponents",
+     "weight": 3
+    },
+    {
+     "term": "single",
+     "weight": 3
+    },
+    {
+     "term": "integer raised",
+     "weight": 3
+    },
+    {
+     "term": "example",
+     "weight": 3
+    }
+   ],
+   "claims": [
+    "You can also calculate numbers to the power of large exponents less than 2000, negative exponents, and real numbers or decimals for exponents."
+   ],
+   "schemaTypes": [
+    "WebPage",
+    "Organization",
+    "BreadcrumbList",
+    "ListItem",
+    "SoftwareApplication",
+    "Offer"
+   ],
+   "schemaFormats": [
+    "microdata"
+   ],
+   "tables": 0,
+   "lists": 1,
+   "images": 0,
+   "videos": 0,
+   "calculatorInputs": [
+    "x =",
+    "n =",
+    "reset"
+   ],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": 21,
+   "actions": {
+    "print": false,
+    "share": false,
+    "download": false,
+    "copy": false,
+    "reset": false
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": false,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": true,
+    "tips": false
+   },
+   "eeat": {
+    "author": "CalculatorSoup, LLC",
+    "published": null,
+    "modified": "October 1, 2026",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 54,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": true
+   },
+   "links": {
+    "internal": 19,
+    "external": 1,
+    "contentInternal": 9,
+    "contentExternal": 1,
+    "internalAnchors": [
+     "Basic Calculator",
+     "Calculators",
+     "Algebra",
+     "Exponents Calculator",
+     "How could this calculator be better?",
+     "Get this Calculator for Your Website",
+     "Calculator Soup",
+     "Large Exponents Calculator",
+     "Fractional Exponents Calculator",
+     "Roots Calculator",
+     "https://www.calculatorsoup.com/calculators/algebra/exponent.php",
+     "https://www.calculatorsoup.com"
+    ],
+    "internalSample": [
+     "https://www.calculatorsoup.com/calculators/math/basic.php",
+     "https://www.calculatorsoup.com/",
+     "https://www.calculatorsoup.com/calculators/algebra/",
+     "https://www.calculatorsoup.com/calculators/algebra/exponent.php",
+     "https://www.calculatorsoup.com/suggest-calculator.php",
+     "https://www.calculatorsoup.com/calculators/calculator-widgets.php?folder=algebra%2F&folderName=Algebra&folder2=&folderName2=&calc=1&pop=1&url=https://www.calculatorsoup.com/calculators/algebra/exponent.php&h1=Exponents+Calculator&pop_w=400&pop_h=600",
+     "https://www.calculatorsoup.com/calculators/algebra/large-exponent-calculator.php",
+     "https://www.calculatorsoup.com/calculators/algebra/exponent-fractions.php",
+     "https://www.calculatorsoup.com/calculators/algebra/radical.php"
+    ],
+    "externalSample": [
+     "http://mathworld.wolfram.com/ExponentLaws.html"
+    ]
+   },
+   "pageType": "tool",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://www.rapidtables.com/calc/math/exponent-calculator.html": [
+   "disallowed by robots.txt"
+  ]
+ }
+}

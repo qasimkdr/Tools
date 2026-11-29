@@ -1,0 +1,20 @@
+{
+ "pages": {},
+ "failed": {
+  "https://www.americantrucks.com/wheel-offset-calculator.html": [
+   "unreachable (fetch failed)"
+  ],
+  "https://tirewheelguide.com/calculator/offset/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://omnicalculator.com/everyday-life/wheel-offset": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.calculate.co.nz/wheel-offset-calculator.php": [
+   "unreachable (fetch failed)"
+  ],
+  "https://gtsparkplugs.com/WheelOffsetCalc.html": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

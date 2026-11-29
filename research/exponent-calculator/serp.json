@@ -1,0 +1,180 @@
+{
+ "keywords": {
+  "exponent calculator": {
+   "fetchedAt": "2026-11-29T09:28:28.133Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": null,
+   "fileKd": null,
+   "fileIntent": null,
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://www.pearson.com/channels/calculators/exponent-calculator",
+     "domain": "www.pearson.com",
+     "title": "exponent calculator",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://dqydj.com/exponent-calculator/",
+     "domain": "dqydj.com",
+     "title": "Exponent Calculator",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://www.calculator.net/exponent-calculator.html",
+     "domain": "www.calculator.net",
+     "title": "Exponent Calculator",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://www.inchcalculator.com/exponent-calculator",
+     "domain": "www.inchcalculator.com",
+     "title": "Exponent Calculator",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://www.omnicalculator.com/math/exponent",
+     "domain": "www.omnicalculator.com",
+     "title": "Exponent Calculator",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://www.rapidtables.com/calc/math/exponent-calculator.html",
+     "domain": "www.rapidtables.com",
+     "title": "Exponents Calculator",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://www.gigacalculator.com/calculators/exponent-calculator.php",
+     "domain": "www.gigacalculator.com",
+     "title": "Exponent Calculator",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://www.calculatorsoup.com/calculators/algebra/exponent.php",
+     "domain": "www.calculatorsoup.com",
+     "title": "Exponent Calculator",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://cuemath.com/calculators/exponent-calculator",
+     "domain": "cuemath.com",
+     "title": "Exponent Calculator",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://mathcracker.com/exponent-calculator",
+     "domain": "mathcracker.com",
+     "title": "Exponent Calculator",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "exponent-calculator",
+ "page": "exponent-calculator",
+ "category": "math",
+ "name": "Exponent Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T09:28:28.134Z",
+ "topCompetitors": [
+  {
+   "domain": "pearson.com",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://www.pearson.com/channels/calculators/exponent-calculator"
+   ]
+  },
+  {
+   "domain": "dqydj.com",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://dqydj.com/exponent-calculator/"
+   ]
+  },
+  {
+   "domain": "calculator.net",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://www.calculator.net/exponent-calculator.html"
+   ]
+  },
+  {
+   "domain": "inchcalculator.com",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://www.inchcalculator.com/exponent-calculator"
+   ]
+  },
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://www.omnicalculator.com/math/exponent"
+   ]
+  },
+  {
+   "domain": "rapidtables.com",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://www.rapidtables.com/calc/math/exponent-calculator.html"
+   ]
+  },
+  {
+   "domain": "gigacalculator.com",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://www.gigacalculator.com/calculators/exponent-calculator.php"
+   ]
+  },
+  {
+   "domain": "calculatorsoup.com",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://www.calculatorsoup.com/calculators/algebra/exponent.php"
+   ]
+  },
+  {
+   "domain": "cuemath.com",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://cuemath.com/calculators/exponent-calculator"
+   ]
+  },
+  {
+   "domain": "mathcracker.com",
+   "bestRank": 10,
+   "keywords": 1,
+   "urls": [
+    "https://mathcracker.com/exponent-calculator"
+   ]
+  }
+ ]
+}
