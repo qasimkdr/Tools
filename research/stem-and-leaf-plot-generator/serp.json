@@ -1,0 +1,180 @@
+{
+ "keywords": {
+  "stem and leaf plot generator": {
+   "fetchedAt": "2026-11-29T09:54:15.827Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 1000,
+   "fileKd": 13,
+   "fileIntent": "C",
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://www.geogebra.org/m/payaagsb",
+     "domain": "www.geogebra.org",
+     "title": "Stem and Leaf Plot Generator",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://www.omnicalculator.com/statistics/stem-and-leaf-plot",
+     "domain": "www.omnicalculator.com",
+     "title": "Stem and leaf plot",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://www.calculatorsoup.com/calculators/statistics/stemleaf.php",
+     "domain": "www.calculatorsoup.com",
+     "title": "Stem and Leaf Plot Generator",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://reference.wolfram.com/language/StatisticalPlots/ref/StemLeafPlot.html",
+     "domain": "reference.wolfram.com",
+     "title": "StemLeafPlot",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://rosettacode.org/wiki/Stem-and-leaf_plot",
+     "domain": "rosettacode.org",
+     "title": "Stem-and-leaf plot",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://ssj4mathgenius.github.io/Introductory-Statistics-OER/2%20Unit%20One%20Content/Constructing%20Stem_and_Leaf%20Plots.html",
+     "domain": "ssj4mathgenius.github.io",
+     "title": "Constructing Stem-and-Leaf Plots",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://mathworks.com/matlabcentral/fileexchange/30217-stem-and-leaf-plot",
+     "domain": "mathworks.com",
+     "title": "Stem and leaf plot",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://www.statskingdom.com/stem-and-leaf.html",
+     "domain": "www.statskingdom.com",
+     "title": "Stem and Leaf Plot Calculator",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://online.stat.psu.edu/stat414/book/export/html/739",
+     "domain": "online.stat.psu.edu",
+     "title": "13.2 Stem-and-Leaf Plots",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://en.wikipedia.org/wiki/Stemplot",
+     "domain": "en.wikipedia.org",
+     "title": "Stem-and-leaf display",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "stem-and-leaf-plot-generator",
+ "page": "stem-and-leaf-plot-generator",
+ "category": "math",
+ "name": "Stem And Leaf Plot Generator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T09:54:15.828Z",
+ "topCompetitors": [
+  {
+   "domain": "geogebra.org",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://www.geogebra.org/m/payaagsb"
+   ]
+  },
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://www.omnicalculator.com/statistics/stem-and-leaf-plot"
+   ]
+  },
+  {
+   "domain": "calculatorsoup.com",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://www.calculatorsoup.com/calculators/statistics/stemleaf.php"
+   ]
+  },
+  {
+   "domain": "wolfram.com",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://reference.wolfram.com/language/StatisticalPlots/ref/StemLeafPlot.html"
+   ]
+  },
+  {
+   "domain": "rosettacode.org",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://rosettacode.org/wiki/Stem-and-leaf_plot"
+   ]
+  },
+  {
+   "domain": "github.io",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://ssj4mathgenius.github.io/Introductory-Statistics-OER/2%20Unit%20One%20Content/Constructing%20Stem_and_Leaf%20Plots.html"
+   ]
+  },
+  {
+   "domain": "mathworks.com",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://mathworks.com/matlabcentral/fileexchange/30217-stem-and-leaf-plot"
+   ]
+  },
+  {
+   "domain": "statskingdom.com",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://www.statskingdom.com/stem-and-leaf.html"
+   ]
+  },
+  {
+   "domain": "psu.edu",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://online.stat.psu.edu/stat414/book/export/html/739"
+   ]
+  },
+  {
+   "domain": "wikipedia.org",
+   "bestRank": 10,
+   "keywords": 1,
+   "urls": [
+    "https://en.wikipedia.org/wiki/Stemplot"
+   ]
+  }
+ ]
+}

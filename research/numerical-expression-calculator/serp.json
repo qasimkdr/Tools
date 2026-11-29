@@ -1,0 +1,173 @@
+{
+ "keywords": {
+  "numerical expression calculator": {
+   "fetchedAt": "2026-11-29T09:54:15.778Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 1000,
+   "fileKd": 9,
+   "fileIntent": "I",
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://mathcracker.com/numerical-expression",
+     "domain": "mathcracker.com",
+     "title": "Numerical Expression",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://wikipedia.com/wiki/Formula_calculator",
+     "domain": "wikipedia.com",
+     "title": "Formula calculator",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://mathportal.org/calculators/numbers-calculators/evaluate-expressions.php",
+     "domain": "mathportal.org",
+     "title": "Evaluate Expressions",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://psych.fullerton.edu/mbirnbaum/teaching/psych466/Chap_19/Ch19_ex3.htm",
+     "domain": "psych.fullerton.edu",
+     "title": "Calculator that Evaluates an Expression",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://www.ldeo.columbia.edu/users/menke/htmlexpression.html",
+     "domain": "www.ldeo.columbia.edu",
+     "title": "Expression Calculator",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://education.ti.com/html/webhelp/30Xpro/en-gb/content/m_mathtools/mt_expreval.HTML",
+     "domain": "education.ti.com",
+     "title": "Expression Evaluation",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://www.w3schools.com/tools/tool_math_evaluator.php",
+     "domain": "www.w3schools.com",
+     "title": "tool math evaluator",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://wims.imo.universite-paris-saclay.fr/wims/en_tool~number~calcnum.en.html",
+     "domain": "wims.imo.universite-paris-saclay.fr",
+     "title": "calcnum",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://www.basic-mathematics.com/expression-solver-calculator.html",
+     "domain": "www.basic-mathematics.com",
+     "title": "Expression solver calculator",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://www.mathcracker.com/algebraic-expression-calculator",
+     "domain": "www.mathcracker.com",
+     "title": "Algebraic Expression Calculator",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "numerical-expression-calculator",
+ "page": "numerical-expression-calculator",
+ "category": "math",
+ "name": "Numerical Expression Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T09:54:15.779Z",
+ "topCompetitors": [
+  {
+   "domain": "mathcracker.com",
+   "bestRank": 1,
+   "keywords": 2,
+   "urls": [
+    "https://mathcracker.com/numerical-expression",
+    "https://www.mathcracker.com/algebraic-expression-calculator"
+   ]
+  },
+  {
+   "domain": "wikipedia.com",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://wikipedia.com/wiki/Formula_calculator"
+   ]
+  },
+  {
+   "domain": "mathportal.org",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://mathportal.org/calculators/numbers-calculators/evaluate-expressions.php"
+   ]
+  },
+  {
+   "domain": "fullerton.edu",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://psych.fullerton.edu/mbirnbaum/teaching/psych466/Chap_19/Ch19_ex3.htm"
+   ]
+  },
+  {
+   "domain": "columbia.edu",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://www.ldeo.columbia.edu/users/menke/htmlexpression.html"
+   ]
+  },
+  {
+   "domain": "ti.com",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://education.ti.com/html/webhelp/30Xpro/en-gb/content/m_mathtools/mt_expreval.HTML"
+   ]
+  },
+  {
+   "domain": "w3schools.com",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://www.w3schools.com/tools/tool_math_evaluator.php"
+   ]
+  },
+  {
+   "domain": "universite-paris-saclay.fr",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://wims.imo.universite-paris-saclay.fr/wims/en_tool~number~calcnum.en.html"
+   ]
+  },
+  {
+   "domain": "basic-mathematics.com",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://www.basic-mathematics.com/expression-solver-calculator.html"
+   ]
+  }
+ ]
+}

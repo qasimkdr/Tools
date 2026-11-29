@@ -1,0 +1,655 @@
+{
+ "pages": {
+  "https://www.omnicalculator.com/other/tv-mounting-height": {
+   "url": "https://www.omnicalculator.com/other/tv-mounting-height",
+   "finalUrl": "https://www.omnicalculator.com/other/tv-mounting-height",
+   "mode": "offline-parse",
+   "domain": "www.omnicalculator.com",
+   "fetchedAt": "2026-11-29T09:54:17.295Z",
+   "title": "TV Mounting Height Calculator",
+   "metaDescription": "Use the TV mount height calculator to find out how high to hang a TV. Additionally, you can estimate the ideal TV height for any tilt angle.",
+   "canonical": "https://www.omnicalculator.com/other/tv-mounting-height",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "TV Mounting Height Calculator"
+   ],
+   "h2": [
+    "How high to mount a TV with the ideal TV height formula?",
+    "How to find the best height for TV",
+    "How to use our TV mounting height calculator",
+    "FAQs"
+   ],
+   "h3": [
+    "How to determine the height of a wall mounted TV?",
+    "What height should a TV stand be?",
+    "What height should a 55 inch TV be mounted?"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "TV Mounting Height Calculator"
+    },
+    {
+     "level": 2,
+     "text": "How high to mount a TV with the ideal TV height formula?"
+    },
+    {
+     "level": 2,
+     "text": "How to find the best height for TV"
+    },
+    {
+     "level": 2,
+     "text": "How to use our TV mounting height calculator"
+    },
+    {
+     "level": 2,
+     "text": "FAQs"
+    },
+    {
+     "level": 3,
+     "text": "How to determine the height of a wall mounted TV?"
+    },
+    {
+     "level": 3,
+     "text": "What height should a TV stand be?"
+    },
+    {
+     "level": 3,
+     "text": "What height should a 55 inch TV be mounted?"
+    },
+    {
+     "level": 3,
+     "text": "Related calculators"
+    }
+   ],
+   "wordCount": 1060,
+   "avgSentenceWords": 19,
+   "faqs": [
+    "How high to mount a TV with the ideal TV height formula?",
+    "How to determine the height of a wall mounted TV?",
+    "What height should a TV stand be?",
+    "What height should a 55 inch TV be mounted?"
+   ],
+   "faqSchemaCount": 4,
+   "topics": [
+    {
+     "term": "height",
+     "weight": 37
+    },
+    {
+     "term": "angle",
+     "weight": 14
+    },
+    {
+     "term": "tilt angle",
+     "weight": 12
+    },
+    {
+     "term": "eyes",
+     "weight": 12
+    },
+    {
+     "term": "calculator",
+     "weight": 11
+    },
+    {
+     "term": "mounting height",
+     "weight": 11
+    },
+    {
+     "term": "screen",
+     "weight": 10
+    },
+    {
+     "term": "distance",
+     "weight": 10
+    },
+    {
+     "term": "watching",
+     "weight": 9
+    },
+    {
+     "term": "tilt",
+     "weight": 9
+    },
+    {
+     "term": "high",
+     "weight": 9
+    },
+    {
+     "term": "ideal",
+     "weight": 9
+    },
+    {
+     "term": "center",
+     "weight": 8
+    },
+    {
+     "term": "height calculator",
+     "weight": 8
+    },
+    {
+     "term": "mounting",
+     "weight": 7
+    },
+    {
+     "term": "mount",
+     "weight": 7
+    },
+    {
+     "term": "wall",
+     "weight": 7
+    },
+    {
+     "term": "mounted",
+     "weight": 7
+    },
+    {
+     "term": "above",
+     "weight": 7
+    },
+    {
+     "term": "screen size",
+     "weight": 6
+    },
+    {
+     "term": "size",
+     "weight": 6
+    },
+    {
+     "term": "watching height",
+     "weight": 6
+    },
+    {
+     "term": "watching distance",
+     "weight": 6
+    },
+    {
+     "term": "height formula",
+     "weight": 6
+    },
+    {
+     "term": "between",
+     "weight": 6
+    },
+    {
+     "term": "viewing",
+     "weight": 5
+    },
+    {
+     "term": "tan",
+     "weight": 5
+    },
+    {
+     "term": "level",
+     "weight": 5
+    },
+    {
+     "term": "length",
+     "weight": 5
+    },
+    {
+     "term": "viewing angle",
+     "weight": 5
+    }
+   ],
+   "claims": [
+    "Apply the TV mounting height formula to find the best height for your TV: TVH = 105.71\" × 0.1763 + 40\" = 58.64\".",
+    "The TV's bottom edge is simply a half-length of the vertical one below the TV's center, so 58.64\" − 31.87\"/2 = 42.71\" is the height above the ground level.",
+    "Add the height of your eyes to the result of Step 3 to get the ideal wall-mounted TV height."
+   ],
+   "schemaTypes": [
+    "Article",
+    "FAQPage"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 0,
+   "lists": 8,
+   "images": 1,
+   "videos": 0,
+   "calculatorInputs": [],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": null,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": true,
+    "examples": false,
+    "stepByStep": true,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": true,
+    "tips": false
+   },
+   "eeat": {
+    "author": "Wojciech Sas",
+    "published": "2020-11-18T17:06:51.953Z",
+    "modified": "2024-04-12T09:27:44.661Z",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 576,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": false
+   },
+   "links": {
+    "internal": 22,
+    "external": 1,
+    "contentInternal": 6,
+    "contentExternal": 1,
+    "internalAnchors": [
+     "screen size calculator",
+     "aspect ratio calculator",
+     "TV size calculator",
+     "convert the length",
+     "Poker Odds Calculator",
+     "RAID Calculator"
+    ],
+    "internalSample": [
+     "https://www.omnicalculator.com/other/screen-size",
+     "https://www.omnicalculator.com/other/aspect-ratio",
+     "https://www.omnicalculator.com/other/tv-size-distance",
+     "https://www.omnicalculator.com/conversion/length-converter",
+     "https://www.omnicalculator.com/other/poker-odds",
+     "https://www.omnicalculator.com/other/raid"
+    ],
+    "externalSample": [
+     "https://google.com/preferences/source?q=omnicalculator.com"
+    ]
+   },
+   "pageType": "tool (JS-rendered; inputs not parsed)",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  },
+  "https://www.inchcalculator.com/tv-height-calculator/": {
+   "url": "https://www.inchcalculator.com/tv-height-calculator/",
+   "finalUrl": "https://www.inchcalculator.com/tv-height-calculator/",
+   "mode": "offline-parse",
+   "domain": "www.inchcalculator.com",
+   "fetchedAt": "2026-11-29T09:54:20.460Z",
+   "title": "TV Height Calculator - How High to Mount a TV - Inch Calculator",
+   "metaDescription": "Use our TV height calculator to find the right height to mount your TV for the most comfortable viewing experience.",
+   "canonical": "https://www.inchcalculator.com/tv-height-calculator/",
+   "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "lang": "en",
+   "h1": [
+    "TV Height Calculator"
+   ],
+   "h2": [
+    "Tell Us What You Think",
+    "Results: TV Mounting Height",
+    "Share This Result",
+    "On this page:",
+    "Cite This Page",
+    "How High Should You Mount Your TV?",
+    "What is the Best TV Height",
+    "How High is Too High to Mount a TV",
+    "How to Find the TV Height Sweet Spot",
+    "What Can You Do to Make a Higher TV Position More Comfortable",
+    "Similar TV & Video Calculators",
+    "References",
+    "Tell Us What You Think!",
+    "About"
+   ],
+   "h3": [
+    "Screen Height From Floor",
+    "Vertical Angle to Bottom of Screen",
+    "Additional considerations for TV height"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "TV Height Calculator"
+    },
+    {
+     "level": 2,
+     "text": "Tell Us What You Think"
+    },
+    {
+     "level": 2,
+     "text": "Results: TV Mounting Height"
+    },
+    {
+     "level": 3,
+     "text": "Screen Height From Floor"
+    },
+    {
+     "level": 3,
+     "text": "Vertical Angle to Bottom of Screen"
+    },
+    {
+     "level": 2,
+     "text": "Share This Result"
+    },
+    {
+     "level": 2,
+     "text": "On this page:"
+    },
+    {
+     "level": 2,
+     "text": "Cite This Page"
+    },
+    {
+     "level": 2,
+     "text": "How High Should You Mount Your TV?"
+    },
+    {
+     "level": 2,
+     "text": "What is the Best TV Height"
+    },
+    {
+     "level": 2,
+     "text": "How High is Too High to Mount a TV"
+    },
+    {
+     "level": 3,
+     "text": "Additional considerations for TV height"
+    },
+    {
+     "level": 2,
+     "text": "How to Find the TV Height Sweet Spot"
+    },
+    {
+     "level": 2,
+     "text": "What Can You Do to Make a Higher TV Position More Comfortable"
+    },
+    {
+     "level": 2,
+     "text": "Similar TV & Video Calculators"
+    },
+    {
+     "level": 2,
+     "text": "References"
+    }
+   ],
+   "wordCount": 1329,
+   "avgSentenceWords": 31,
+   "faqs": [
+    "How High Should You Mount Your TV?"
+   ],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "height",
+     "weight": 34
+    },
+    {
+     "term": "viewing",
+     "weight": 25
+    },
+    {
+     "term": "mount",
+     "weight": 14
+    },
+    {
+     "term": "viewing angle",
+     "weight": 12
+    },
+    {
+     "term": "room",
+     "weight": 11
+    },
+    {
+     "term": "viewing distance",
+     "weight": 11
+    },
+    {
+     "term": "calculator",
+     "weight": 10
+    },
+    {
+     "term": "angle",
+     "weight": 10
+    },
+    {
+     "term": "high",
+     "weight": 9
+    },
+    {
+     "term": "comfortable",
+     "weight": 9
+    },
+    {
+     "term": "screen",
+     "weight": 8
+    },
+    {
+     "term": "size",
+     "weight": 8
+    },
+    {
+     "term": "share",
+     "weight": 8
+    },
+    {
+     "term": "distance",
+     "weight": 7
+    },
+    {
+     "term": "seating",
+     "weight": 7
+    },
+    {
+     "term": "height calculator",
+     "weight": 6
+    },
+    {
+     "term": "find",
+     "weight": 6
+    },
+    {
+     "term": "sweet spot",
+     "weight": 6
+    },
+    {
+     "term": "back",
+     "weight": 6
+    },
+    {
+     "term": "mounting",
+     "weight": 5
+    },
+    {
+     "term": "spot",
+     "weight": 5
+    },
+    {
+     "term": "position",
+     "weight": 5
+    },
+    {
+     "term": "https",
+     "weight": 5
+    },
+    {
+     "term": "screen size",
+     "weight": 5
+    },
+    {
+     "term": "too high",
+     "weight": 5
+    },
+    {
+     "term": "https www",
+     "weight": 5
+    },
+    {
+     "term": "viewing comfort",
+     "weight": 5
+    },
+    {
+     "term": "average american",
+     "weight": 5
+    },
+    {
+     "term": "american watches",
+     "weight": 5
+    },
+    {
+     "term": "seating height",
+     "weight": 5
+    }
+   ],
+   "claims": [
+    "The average height of your eyes when seated is 42″, assuming an 18″ couch and 24″ from the seat to your eyes."
+   ],
+   "schemaTypes": [
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 1,
+   "lists": 5,
+   "images": 4,
+   "videos": 0,
+   "calculatorInputs": [
+    "TV Screen Size",
+    "TV Screen Size Units",
+    "Seated Eye Height",
+    "Seated Eye Height Units",
+    "Viewing Angle",
+    "Viewing Distance",
+    "Viewing Distance Units",
+    "TV Screen Size",
+    "TV Screen Size Units",
+    "Seated Eye Height",
+    "Seated Eye Height Units",
+    "TV Height From Floor",
+    "TV Height From Floor Units",
+    "Viewing Distance",
+    "Viewing Distance Units",
+    "Result Unit",
+    "Result Unit"
+   ],
+   "selectOptionsSample": "in cm in ft cm m in ft cm m in cm in ft cm m in ft cm m in ft cm m in ft cm m in ft cm m",
+   "unitToggle": true,
+   "wordsBeforeTool": 31,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": true,
+    "reset": false
+   },
+   "content": {
+    "formula": false,
+    "examples": false,
+    "stepByStep": true,
+    "costEstimate": true,
+    "chart": true,
+    "definitions": true,
+    "tips": true
+   },
+   "eeat": {
+    "author": "Joe Sexton",
+    "published": "2016-06-22",
+    "modified": "2024-02-28T15:16:17+00:00",
+    "authoritativeSources": [
+     "https://ieeexplore.ieee.org/document/7513358"
+    ]
+   },
+   "ux": {
+    "htmlKB": 129,
+    "adNetworks": [
+     "gpt",
+     "adthrive"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": true
+   },
+   "links": {
+    "internal": 43,
+    "external": 17,
+    "contentInternal": 20,
+    "contentExternal": 11,
+    "internalAnchors": [
+     "below",
+     "Calculator",
+     "How High Should You Mount Your TV?",
+     "What is the Best TV Height",
+     "How High is Too High to Mount a TV",
+     "Additional considerations for TV height",
+     "How to Find the TV Height Sweet Spot",
+     "What Can You Do to Make a Higher TV Position More Comfortable",
+     "References",
+     "Full bio",
+     "TV Height Calculator",
+     "mounting options vary in price",
+     "32″-70″ tilting mount",
+     "Learn more",
+     "TV viewing distance calculator",
+     "Aspect Ratio Calculator",
+     "TV Mounting and Installation Cost Guide",
+     "TV Size and Viewing Distance Calculator",
+     "TV Size and Viewing Distance Ranges",
+     "16:9 TV Dimensions – Screen Size Chart"
+    ],
+    "internalSample": [
+     "https://www.inchcalculator.com/tv-height-calculator/#idx_how_calculator_works",
+     "https://www.inchcalculator.com/tv-height-calculator/#idx_page_heading",
+     "https://www.inchcalculator.com/tv-height-calculator/#idx_how_high_should_you_mount_your_tv",
+     "https://www.inchcalculator.com/tv-height-calculator/#idx_what_is_the_best_tv_height",
+     "https://www.inchcalculator.com/tv-height-calculator/#idx_how_high_is_too_high_to_mount_a_tv",
+     "https://www.inchcalculator.com/tv-height-calculator/#idx_additional_considerations_for_tv_height",
+     "https://www.inchcalculator.com/tv-height-calculator/#idx_how_to_find_the_tv_height_sweet_spot",
+     "https://www.inchcalculator.com/tv-height-calculator/#idx_what_can_you_do_to_make_a_higher_tv_position_more_comfortable",
+     "https://www.inchcalculator.com/tv-height-calculator/#idx_reference_list",
+     "https://www.inchcalculator.com/author/joe-sexton/",
+     "https://www.inchcalculator.com/author/pateakia-heath/",
+     "https://www.inchcalculator.com/tv-height-calculator/",
+     "https://www.inchcalculator.com/how-much-does-tv-install-cost/",
+     "https://www.inchcalculator.com/recommended/favorite-tv-mount-32-70",
+     "https://www.inchcalculator.com/terms-of-use/#idx_affiliate_disclosure",
+     "https://www.inchcalculator.com/tv-size-viewing-distance-calculator/",
+     "https://www.inchcalculator.com/aspect-ratio-calculator/",
+     "https://www.inchcalculator.com/tv-size-distance-ranges/",
+     "https://www.inchcalculator.com/169-tv-dimensions/",
+     "https://www.inchcalculator.com/tv-video-calculators/"
+    ],
+    "externalSample": [
+     "https://www.facebook.com/share.php?u=https%3A%2F%2Fwww.inchcalculator.com%2Ftv-height-calculator%2F",
+     "https://twitter.com/share?url=https%3A%2F%2Fwww.inchcalculator.com%2Ftv-height-calculator%2F",
+     "https://www.pinterest.com/pin/create/bookmarklet/?url=https%3A%2F%2Fwww.inchcalculator.com%2Ftv-height-calculator%2F",
+     "https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.inchcalculator.com%2Ftv-height-calculator%2F",
+     "https://twitter.com/share?url=https%3A%2F%2Fwww.inchcalculator.com%2Ftv-height-calculator%2F&text=TV+Height+Calculator",
+     "https://www.pinterest.com/pin/create/bookmarklet/?url=https%3A%2F%2Fwww.inchcalculator.com%2Ftv-height-calculator%2F&text=TV+Height+Calculator",
+     "https://www.google.com/preferences/source?q=inchcalculator.com",
+     "https://www.nydailynews.com/life-style/average-american-watches-5-hours-tv-day-article-1.1711954",
+     "https://www.tomsguide.com/us/how-to-mount-tv,news-24719.html",
+     "https://ieeexplore.ieee.org/document/7513358",
+     "https://myhometheater.homestead.com/Verticalviewing.html"
+    ]
+   },
+   "pageType": "tool + guide",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://miniwebtool.com/tv-mounting-height-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://us.kef.com/blogs/news/calculate-the-ideal-tv-height": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

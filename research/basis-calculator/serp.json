@@ -1,0 +1,180 @@
+{
+ "keywords": {
+  "basis calculator": {
+   "fetchedAt": "2026-11-29T09:54:15.723Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 1300,
+   "fileKd": 13,
+   "fileIntent": "I",
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://wolterskluwer.com/en/solutions/corporate-actions-taxability-management/basispro",
+     "domain": "wolterskluwer.com",
+     "title": "Cost basis and wash sale calculator",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://www.omnicalculator.com/finance/basis-point",
+     "domain": "www.omnicalculator.com",
+     "title": "Basis point calculator",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://www.primecalcpro.com/de/advanced-finance-business/commodity-trading/basis-trading-calc",
+     "domain": "www.primecalcpro.com",
+     "title": "basis trading calc",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://hrbcomlnp.hrblock.com/tax-center/income/investments/cost-basis/",
+     "domain": "hrbcomlnp.hrblock.com",
+     "title": "cost basis",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://northwesternmutual.com/life-and-money/what-is-cost-basis-and-how-do-you-calculate-it",
+     "domain": "northwesternmutual.com",
+     "title": "what is cost basis and how do you calculate it",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://ustax.tools/cost-basis-calculator/",
+     "domain": "ustax.tools",
+     "title": "Cost Basis Calculator",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://loris.tools/tools/futures-basis-calculator",
+     "domain": "loris.tools",
+     "title": "futures basis calculator",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://www.feescalculator.info/?p=1383",
+     "domain": "www.feescalculator.info",
+     "title": "Step-Up in Basis Calculator",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://gainskeeper.com/us/CostBasisCalculator.aspx",
+     "domain": "gainskeeper.com",
+     "title": "Cost Basis Calculator",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://calculator.academy/cost-basis-calculator/",
+     "domain": "calculator.academy",
+     "title": "Cost Basis Calculator",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "basis-calculator",
+ "page": "basis-calculator",
+ "category": "finance",
+ "name": "Basis Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T09:54:15.724Z",
+ "topCompetitors": [
+  {
+   "domain": "wolterskluwer.com",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://wolterskluwer.com/en/solutions/corporate-actions-taxability-management/basispro"
+   ]
+  },
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://www.omnicalculator.com/finance/basis-point"
+   ]
+  },
+  {
+   "domain": "primecalcpro.com",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://www.primecalcpro.com/de/advanced-finance-business/commodity-trading/basis-trading-calc"
+   ]
+  },
+  {
+   "domain": "hrblock.com",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://hrbcomlnp.hrblock.com/tax-center/income/investments/cost-basis/"
+   ]
+  },
+  {
+   "domain": "northwesternmutual.com",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://northwesternmutual.com/life-and-money/what-is-cost-basis-and-how-do-you-calculate-it"
+   ]
+  },
+  {
+   "domain": "ustax.tools",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://ustax.tools/cost-basis-calculator/"
+   ]
+  },
+  {
+   "domain": "loris.tools",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://loris.tools/tools/futures-basis-calculator"
+   ]
+  },
+  {
+   "domain": "feescalculator.info",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://www.feescalculator.info/?p=1383"
+   ]
+  },
+  {
+   "domain": "gainskeeper.com",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://gainskeeper.com/us/CostBasisCalculator.aspx"
+   ]
+  },
+  {
+   "domain": "calculator.academy",
+   "bestRank": 10,
+   "keywords": 1,
+   "urls": [
+    "https://calculator.academy/cost-basis-calculator/"
+   ]
+  }
+ ]
+}

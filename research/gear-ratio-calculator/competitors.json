@@ -1,0 +1,602 @@
+{
+ "pages": {
+  "https://www.inchcalculator.com/transmission-gear-ratio-calculator/": {
+   "url": "https://www.inchcalculator.com/transmission-gear-ratio-calculator/",
+   "finalUrl": "https://www.inchcalculator.com/transmission-gear-ratio-calculator/",
+   "mode": "offline-parse",
+   "domain": "www.inchcalculator.com",
+   "fetchedAt": "2026-11-29T09:55:00.098Z",
+   "title": "Transmission Gear Ratio and RPM Calculator - Inch Calculator",
+   "metaDescription": "Use our transmission gear ratio calculator below to calculate a ring and pinion gear ratio, engine RPM, tire size, or vehicle speed.",
+   "canonical": "https://www.inchcalculator.com/transmission-gear-ratio-calculator/",
+   "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "lang": "en",
+   "h1": [
+    "Transmission Gear Ratio and RPM Calculator"
+   ],
+   "h2": [
+    "Tell Us What You Think",
+    "Results: Ring & Pinion Gear Ratio",
+    "Share This Result",
+    "Cite This Page",
+    "How to Calculate the Ring & Pinion Gear Ratio",
+    "Similar Automotive Calculators",
+    "Tell Us What You Think!",
+    "About"
+   ],
+   "h3": [
+    "Gear Ratio Formula"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Transmission Gear Ratio and RPM Calculator"
+    },
+    {
+     "level": 2,
+     "text": "Tell Us What You Think"
+    },
+    {
+     "level": 2,
+     "text": "Results: Ring & Pinion Gear Ratio"
+    },
+    {
+     "level": 2,
+     "text": "Share This Result"
+    },
+    {
+     "level": 2,
+     "text": "Cite This Page"
+    },
+    {
+     "level": 2,
+     "text": "How to Calculate the Ring & Pinion Gear Ratio"
+    },
+    {
+     "level": 3,
+     "text": "Gear Ratio Formula"
+    },
+    {
+     "level": 2,
+     "text": "Similar Automotive Calculators"
+    }
+   ],
+   "wordCount": 406,
+   "avgSentenceWords": 34,
+   "faqs": [],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "gear ratio",
+     "weight": 30
+    },
+    {
+     "term": "gear",
+     "weight": 27
+    },
+    {
+     "term": "ratio",
+     "weight": 24
+    },
+    {
+     "term": "pinion gear",
+     "weight": 23
+    },
+    {
+     "term": "pinion",
+     "weight": 16
+    },
+    {
+     "term": "ring",
+     "weight": 15
+    },
+    {
+     "term": "engine rpm",
+     "weight": 11
+    },
+    {
+     "term": "ring pinion",
+     "weight": 11
+    },
+    {
+     "term": "rpm",
+     "weight": 10
+    },
+    {
+     "term": "calculator",
+     "weight": 10
+    },
+    {
+     "term": "engine",
+     "weight": 8
+    },
+    {
+     "term": "share",
+     "weight": 8
+    },
+    {
+     "term": "teeth",
+     "weight": 7
+    },
+    {
+     "term": "speed",
+     "weight": 6
+    },
+    {
+     "term": "tire diameter",
+     "weight": 6
+    },
+    {
+     "term": "results",
+     "weight": 6
+    },
+    {
+     "term": "gear teeth",
+     "weight": 6
+    },
+    {
+     "term": "tire",
+     "weight": 5
+    },
+    {
+     "term": "number",
+     "weight": 5
+    },
+    {
+     "term": "transmission gear",
+     "weight": 5
+    },
+    {
+     "term": "rpm calculator",
+     "weight": 5
+    },
+    {
+     "term": "ratio engine",
+     "weight": 5
+    },
+    {
+     "term": "rpm tire",
+     "weight": 5
+    },
+    {
+     "term": "speed ring",
+     "weight": 5
+    },
+    {
+     "term": "ratio calculator",
+     "weight": 5
+    },
+    {
+     "term": "ring gear",
+     "weight": 5
+    },
+    {
+     "term": "calculate",
+     "weight": 4
+    },
+    {
+     "term": "diameter",
+     "weight": 4
+    },
+    {
+     "term": "transmission",
+     "weight": 3
+    },
+    {
+     "term": "diameter speed",
+     "weight": 3
+    }
+   ],
+   "claims": [],
+   "schemaTypes": [
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 0,
+   "lists": 1,
+   "images": 1,
+   "videos": 0,
+   "calculatorInputs": [
+    "Engine RPM",
+    "Tire Diameter",
+    "Tire Diameter Units",
+    "Speed",
+    "Speed Units",
+    "Ring & Pinion Gear Ratio",
+    "Tire Diameter",
+    "Tire Diameter Units",
+    "Speed",
+    "Speed Units",
+    "Ring & Pinion Gear Ratio",
+    "Engine RPM",
+    "Speed",
+    "Speed Units",
+    "Ring & Pinion Gear Ratio",
+    "Engine RPM",
+    "Tire Diameter",
+    "Tire Diameter Units",
+    "Result Unit",
+    "Result Unit"
+   ],
+   "selectOptionsSample": "in cm mph km/h in cm mph km/h mph km/h in cm in cm mph km/h",
+   "unitToggle": true,
+   "wordsBeforeTool": 34,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": true,
+    "reset": false
+   },
+   "content": {
+    "formula": true,
+    "examples": false,
+    "stepByStep": false,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": false,
+    "tips": false
+   },
+   "eeat": {
+    "author": "Joe Sexton",
+    "published": "2026-06-25",
+    "modified": "2026-06-25",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 120,
+    "adNetworks": [
+     "gpt",
+     "adthrive"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": true
+   },
+   "links": {
+    "internal": 36,
+    "external": 13,
+    "contentInternal": 12,
+    "contentExternal": 7,
+    "internalAnchors": [
+     "below",
+     "Full bio",
+     "Transmission Gear Ratio and RPM Calculator",
+     "fuel economy",
+     "engine RPM",
+     "torque multiplication",
+     "acceleration",
+     "calculate the ring and pinion gear ratio",
+     "gear ratio formula",
+     "Gear Ratio Calculator",
+     "Engine RPM Calculator",
+     "Ring & Pinion Gear Ratio Calculator",
+     "Convert lb/hr to cc/min & cc/min to lb/hr",
+     "Carburetor CFM Calculator",
+     "See All"
+    ],
+    "internalSample": [
+     "https://www.inchcalculator.com/transmission-gear-ratio-calculator/#idx_how_calculator_works",
+     "https://www.inchcalculator.com/author/joe-sexton/",
+     "https://www.inchcalculator.com/transmission-gear-ratio-calculator/",
+     "https://www.inchcalculator.com/gas-mileage-calculator/",
+     "https://www.inchcalculator.com/engine-rpm-calculator/",
+     "https://www.inchcalculator.com/engine-torque-calculator/",
+     "https://www.inchcalculator.com/acceleration-calculator/",
+     "https://www.inchcalculator.com/ring-pinion-gear-ratio-calculator/",
+     "https://www.inchcalculator.com/gear-ratio-calculator/",
+     "https://www.inchcalculator.com/fuel-flow-rate-conversion-calculator/",
+     "https://www.inchcalculator.com/carburetor-size-calculator/",
+     "https://www.inchcalculator.com/engine-transmission-calculators/"
+    ],
+    "externalSample": [
+     "https://www.facebook.com/share.php?u=https%3A%2F%2Fwww.inchcalculator.com%2Ftransmission-gear-ratio-calculator%2F",
+     "https://twitter.com/share?url=https%3A%2F%2Fwww.inchcalculator.com%2Ftransmission-gear-ratio-calculator%2F",
+     "https://www.pinterest.com/pin/create/bookmarklet/?url=https%3A%2F%2Fwww.inchcalculator.com%2Ftransmission-gear-ratio-calculator%2F",
+     "https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.inchcalculator.com%2Ftransmission-gear-ratio-calculator%2F",
+     "https://twitter.com/share?url=https%3A%2F%2Fwww.inchcalculator.com%2Ftransmission-gear-ratio-calculator%2F&text=Transmission+Gear+Ratio+and+RPM+Calculator",
+     "https://www.pinterest.com/pin/create/bookmarklet/?url=https%3A%2F%2Fwww.inchcalculator.com%2Ftransmission-gear-ratio-calculator%2F&text=Transmission+Gear+Ratio+and+RPM+Calculator",
+     "https://www.google.com/preferences/source?q=inchcalculator.com"
+    ]
+   },
+   "pageType": "tool",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  },
+  "https://www.omnicalculator.com/physics/transmission": {
+   "url": "https://www.omnicalculator.com/physics/transmission",
+   "finalUrl": "https://www.omnicalculator.com/physics/transmission",
+   "mode": "offline-parse",
+   "domain": "www.omnicalculator.com",
+   "fetchedAt": "2026-11-29T09:55:03.166Z",
+   "title": "Transmission Calculator",
+   "metaDescription": "The transmission calculator helps you quickly determine vehicle speed, RPM, and the right transmission and differential gear ratios.",
+   "canonical": "https://www.omnicalculator.com/physics/transmission",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Transmission Calculator"
+   ],
+   "h2": [
+    "What are transmission gear ratio and differential gear ratio?",
+    "How do I calculate transmission gear ratios",
+    "How to use transmission gear ratio calculator",
+    "FAQs"
+   ],
+   "h3": [
+    "How do I calculate RPM?",
+    "What's the tire diameter for standard passenger car?",
+    "What tire diameter to achieve a speed of 120 km/h at 5000 RPM?",
+    "What is the vehicle speed with 6000 RPM and 1.5 transmission ratio?"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Transmission Calculator"
+    },
+    {
+     "level": 2,
+     "text": "What are transmission gear ratio and differential gear ratio?"
+    },
+    {
+     "level": 2,
+     "text": "How do I calculate transmission gear ratios"
+    },
+    {
+     "level": 2,
+     "text": "How to use transmission gear ratio calculator"
+    },
+    {
+     "level": 2,
+     "text": "FAQs"
+    },
+    {
+     "level": 3,
+     "text": "How do I calculate RPM?"
+    },
+    {
+     "level": 3,
+     "text": "What's the tire diameter for standard passenger car?"
+    },
+    {
+     "level": 3,
+     "text": "What tire diameter to achieve a speed of 120 km/h at 5000 RPM?"
+    },
+    {
+     "level": 3,
+     "text": "What is the vehicle speed with 6000 RPM and 1.5 transmission ratio?"
+    }
+   ],
+   "wordCount": 894,
+   "avgSentenceWords": 18,
+   "faqs": [
+    "How do I calculate RPM?",
+    "What's the tire diameter for standard passenger car?",
+    "What tire diameter to achieve a speed of 120 km/h at 5000 RPM?",
+    "What is the vehicle speed with 6000 RPM and 1.5 transmission ratio?",
+    "What are transmission gear ratio and differential gear ratio?",
+    "Ever wondered how your car moves?",
+    "So, what do these terms even mean?",
+    "Alright, so how do I calculate transmission gear ratios?",
+    "What tire diameter to achieve a speed of 120 km/h at 5000 RPM?"
+   ],
+   "faqSchemaCount": 4,
+   "topics": [
+    {
+     "term": "gear ratio",
+     "weight": 33
+    },
+    {
+     "term": "gear",
+     "weight": 31
+    },
+    {
+     "term": "ratio",
+     "weight": 30
+    },
+    {
+     "term": "transmission",
+     "weight": 23
+    },
+    {
+     "term": "transmission gear",
+     "weight": 23
+    },
+    {
+     "term": "rpm",
+     "weight": 17
+    },
+    {
+     "term": "calculator",
+     "weight": 16
+    },
+    {
+     "term": "engine",
+     "weight": 15
+    },
+    {
+     "term": "speed",
+     "weight": 15
+    },
+    {
+     "term": "differential gear",
+     "weight": 14
+    },
+    {
+     "term": "tire diameter",
+     "weight": 12
+    },
+    {
+     "term": "tire",
+     "weight": 11
+    },
+    {
+     "term": "differential",
+     "weight": 10
+    },
+    {
+     "term": "car",
+     "weight": 10
+    },
+    {
+     "term": "diameter",
+     "weight": 9
+    },
+    {
+     "term": "engine rpm",
+     "weight": 9
+    },
+    {
+     "term": "calculate",
+     "weight": 9
+    },
+    {
+     "term": "gear ratios",
+     "weight": 8
+    },
+    {
+     "term": "ratios",
+     "weight": 6
+    },
+    {
+     "term": "transmission ratio",
+     "weight": 6
+    },
+    {
+     "term": "calculate rpm",
+     "weight": 6
+    },
+    {
+     "term": "vehicle",
+     "weight": 6
+    },
+    {
+     "term": "ratio calculator",
+     "weight": 6
+    },
+    {
+     "term": "transmission calculator",
+     "weight": 5
+    },
+    {
+     "term": "ratio differential",
+     "weight": 5
+    },
+    {
+     "term": "calculate transmission",
+     "weight": 5
+    },
+    {
+     "term": "vehicle speed",
+     "weight": 5
+    },
+    {
+     "term": "right",
+     "weight": 4
+    },
+    {
+     "term": "input",
+     "weight": 4
+    },
+    {
+     "term": "size",
+     "weight": 4
+    }
+   ],
+   "claims": [
+    "To achieve a speed of 120 km/h at 5000 RPM, with a transmission gear ratio of 1 and a differential gear ratio of 3, you would need approximately a 15-inch tire.",
+    "With a tire diameter of 26 inches, a differential gear ratio of 3, and an engine RPM of 6000 with a transmission ratio of 1.5, the vehicle speed would be approximately 103 mph."
+   ],
+   "schemaTypes": [
+    "Article",
+    "FAQPage"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 0,
+   "lists": 3,
+   "images": 0,
+   "videos": 0,
+   "calculatorInputs": [],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": null,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": true,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": true,
+    "tips": false
+   },
+   "eeat": {
+    "author": "Dawid Siuda",
+    "published": "2024-08-15T08:06:48.726Z",
+    "modified": "2026-09-22T17:15:31.788Z",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 427,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": false
+   },
+   "links": {
+    "internal": 23,
+    "external": 1,
+    "contentInternal": 7,
+    "contentExternal": 1,
+    "internalAnchors": [
+     "engine size calculator",
+     "bike gear calculator",
+     "transmission gear ratio",
+     "maximum piston speed",
+     "gear ratio calculator",
+     "race predictor",
+     "turbo size calculator"
+    ],
+    "internalSample": [
+     "https://www.omnicalculator.com/physics/engine-displacement",
+     "https://www.omnicalculator.com/sports/bike-gear-calculator",
+     "https://www.omnicalculator.com/physics/crawl-ratio",
+     "https://www.omnicalculator.com/physics/piston-speed",
+     "https://www.omnicalculator.com/physics/gear-ratio",
+     "https://www.omnicalculator.com/sports/race-predictor",
+     "https://www.omnicalculator.com/everyday-life/turbo-size"
+    ],
+    "externalSample": [
+     "https://google.com/preferences/source?q=omnicalculator.com"
+    ]
+   },
+   "pageType": "tool (JS-rendered; inputs not parsed)",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://gearstar.com/rpm-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.engineersedge.com/mechanics_machines/transmission-gear-ratio-calculator.htm": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

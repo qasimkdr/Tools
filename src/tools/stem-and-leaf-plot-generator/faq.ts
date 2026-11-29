@@ -1,0 +1,9 @@
+export const faq = [
+  { q: "How do you make a stem-and-leaf plot?", a: "Sort the data. Choose the leaf unit (usually the last digit). Write each stem once in a column, from smallest to largest, and put each value's leaf to its right in order. Add a key such as 2|4 = 24 so readers know the place value." },
+  { q: "How do you read a stem-and-leaf plot?", a: "Join each stem with each of its leaves using the key. With key 3|5 = 35, the row 3 | 1 3 5 means 31, 33 and 35. The longest rows show where most values are, and you can read the median by counting to the middle value." },
+  { q: "What is a split stem-and-leaf plot?", a: "When too many leaves crowd a few stems, each stem is split into two rows: leaves 0–4 on the first and 5–9 on the second (or five rows of two leaves each). It stretches the plot so the shape of the distribution is easier to see." },
+  { q: "How do you make a stem-and-leaf plot with decimals?", a: "Use a leaf unit of 0.1 (or 0.01): 3.7 has stem 3 and leaf 7, with the key 3|7 = 3.7. Values with more decimals are rounded to the leaf unit. The calculator picks a sensible unit automatically, or you can choose one." },
+  { q: "What is a back-to-back stem-and-leaf plot?", a: "Two data sets share the same stems in the middle: one set's leaves go to the right, the other's to the left, reading outward. It's a quick way to compare two groups, such as test scores for two classes." },
+  { q: "How are negative numbers shown?", a: "Negative values get negative stems, and there's a separate −0 stem for numbers between −10 and 0 (with a leaf unit of 1). So −12 is −1|2 and −5 is −0|5." },
+  { q: "How do I find the median and mode from a stem-and-leaf plot?", a: "Count the leaves to the middle position: with 13 values the median is the 7th. The mode is the leaf that repeats most within one stem. The calculator also gives the mean, range and quartiles." },
+];

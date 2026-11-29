@@ -1,0 +1,173 @@
+{
+ "keywords": {
+  "tv mounting height calculator": {
+   "fetchedAt": "2026-11-29T09:54:15.667Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 1000,
+   "fileKd": 11,
+   "fileIntent": "I",
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://www.omnicalculator.com/other/tv-mounting-height",
+     "domain": "www.omnicalculator.com",
+     "title": "Watching parameters",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://www.inchcalculator.com/tv-height-calculator/",
+     "domain": "www.inchcalculator.com",
+     "title": "TV Height Calculator",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://www.inchcalculator.com/how-high-should-you-mount-tv/",
+     "domain": "www.inchcalculator.com",
+     "title": "TV Height Calculator",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://miniwebtool.com/tv-mounting-height-calculator/",
+     "domain": "miniwebtool.com",
+     "title": "tv mounting height calculator",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://www.slashgear.com/1615062/tv-mount-height-guide/",
+     "domain": "www.slashgear.com",
+     "title": "How To Find The Right Height To Mount Your TV",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://www.bobvila.com/articles/how-high-to-mount-tv/",
+     "domain": "www.bobvila.com",
+     "title": "how high to mount tv",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://us.kef.com/blogs/news/calculate-the-ideal-tv-height",
+     "domain": "us.kef.com",
+     "title": "How to calculate the ideal height of a TV on a wall",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://blog.bestbuy.ca/tv-audio-home-theatre/how-high-to-mount-tv",
+     "domain": "blog.bestbuy.ca",
+     "title": "how high to mount tv",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://tvsbook.com/tv-mounting-height-calculator",
+     "domain": "tvsbook.com",
+     "title": "tv mounting height calculator",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://blog.sanus.com/tv-mounting-height-where-to-put-your-tv-on-the-wall-video",
+     "domain": "blog.sanus.com",
+     "title": "TV mounting height",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "tv-mounting-height-calculator",
+ "page": "tv-mounting-height-calculator",
+ "category": "health",
+ "name": "Tv Mounting Height Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T09:54:15.668Z",
+ "topCompetitors": [
+  {
+   "domain": "inchcalculator.com",
+   "bestRank": 2,
+   "keywords": 2,
+   "urls": [
+    "https://www.inchcalculator.com/tv-height-calculator/",
+    "https://www.inchcalculator.com/how-high-should-you-mount-tv/"
+   ]
+  },
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://www.omnicalculator.com/other/tv-mounting-height"
+   ]
+  },
+  {
+   "domain": "miniwebtool.com",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://miniwebtool.com/tv-mounting-height-calculator/"
+   ]
+  },
+  {
+   "domain": "slashgear.com",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://www.slashgear.com/1615062/tv-mount-height-guide/"
+   ]
+  },
+  {
+   "domain": "bobvila.com",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://www.bobvila.com/articles/how-high-to-mount-tv/"
+   ]
+  },
+  {
+   "domain": "kef.com",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://us.kef.com/blogs/news/calculate-the-ideal-tv-height"
+   ]
+  },
+  {
+   "domain": "bestbuy.ca",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://blog.bestbuy.ca/tv-audio-home-theatre/how-high-to-mount-tv"
+   ]
+  },
+  {
+   "domain": "tvsbook.com",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://tvsbook.com/tv-mounting-height-calculator"
+   ]
+  },
+  {
+   "domain": "sanus.com",
+   "bestRank": 10,
+   "keywords": 1,
+   "urls": [
+    "https://blog.sanus.com/tv-mounting-height-where-to-put-your-tv-on-the-wall-video"
+   ]
+  }
+ ]
+}

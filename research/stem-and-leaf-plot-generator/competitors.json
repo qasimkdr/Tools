@@ -1,0 +1,443 @@
+{
+ "pages": {
+  "https://www.omnicalculator.com/statistics/stem-and-leaf-plot": {
+   "url": "https://www.omnicalculator.com/statistics/stem-and-leaf-plot",
+   "finalUrl": "https://www.omnicalculator.com/",
+   "mode": "offline-parse",
+   "domain": "www.omnicalculator.com",
+   "fetchedAt": "2026-11-29T09:54:50.674Z",
+   "title": "Omni Calculator",
+   "metaDescription": "Omni Calculator provides solutions for a wide range of problems, from finance and business to health. It’s so fast and easy you won’t want to do the math again!",
+   "canonical": "https://www.omnicalculator.com/",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Your life in 3938 free calculators"
+   ],
+   "h2": [
+    "Most popular calculators"
+   ],
+   "h3": [
+    "Featured in",
+    "About us",
+    "p-value Calculator",
+    "Confidence Interval Calculator",
+    "Test Grade Calculator",
+    "Log Calculator (Logarithm)",
+    "Sales Tax Calculator",
+    "Significant Figures Calculator – Sig Fig",
+    "Scientific Notation Calculator",
+    "Square Footage Calculator",
+    "Percentage Increase Calculator",
+    "Exponent Calculator",
+    "Percentage Calculator",
+    "Square Root Calculator",
+    "Circumference Calculator",
+    "Slope Calculator",
+    "Salary to Hourly Calculator",
+    "Pythagorean Theorem Calculator"
+   ],
+   "outline": [
+    {
+     "level": 3,
+     "text": "p-value Calculator"
+    }
+   ],
+   "wordCount": 26,
+   "avgSentenceWords": 26,
+   "faqs": [],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "value",
+     "weight": 3
+    },
+    {
+     "term": "value calculator",
+     "weight": 3
+    }
+   ],
+   "claims": [],
+   "schemaTypes": [
+    "SoftwareApplication",
+    "WebApplication"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 0,
+   "lists": 0,
+   "images": 0,
+   "videos": 0,
+   "calculatorInputs": [],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": null,
+   "actions": {
+    "print": false,
+    "share": false,
+    "download": false,
+    "copy": false,
+    "reset": false
+   },
+   "content": {
+    "formula": false,
+    "examples": false,
+    "stepByStep": false,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": false,
+    "tips": false
+   },
+   "eeat": {
+    "author": null,
+    "published": null,
+    "modified": null,
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 230,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": false
+   },
+   "links": {
+    "internal": 39,
+    "external": 6,
+    "contentInternal": 0,
+    "contentExternal": 0,
+    "internalAnchors": [],
+    "internalSample": [],
+    "externalSample": []
+   },
+   "pageType": "tool (JS-rendered; inputs not parsed)",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  },
+  "https://www.calculatorsoup.com/calculators/statistics/stemleaf.php": {
+   "url": "https://www.calculatorsoup.com/calculators/statistics/stemleaf.php",
+   "finalUrl": "https://www.calculatorsoup.com/calculators/statistics/stemleaf.php",
+   "mode": "offline-parse",
+   "domain": "www.calculatorsoup.com",
+   "fetchedAt": "2026-11-29T09:54:53.774Z",
+   "title": "Stem and Leaf Plot Generator",
+   "metaDescription": "Generate stem and leaf plots and display online.  Also get basic descriptive statistics with the stem and leaf plot calculator.  Generate plots with single or split stems. Basic statistics include minimum, maximum, sum, size, mean, median, mode, standard deviation and variance. Free online calculators for statistics and stemplots.",
+   "canonical": "https://www.calculatorsoup.com/calculators/statistics/stemleaf.php",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Stem and Leaf Plot Generator"
+   ],
+   "h2": [
+    "Sample Stem and Leaf Plot with Split Stems",
+    "Basic Statistics Formulas and Calculations used in this Calculator"
+   ],
+   "h3": [
+    "Notes:",
+    "Data Set:",
+    "Stem and Leaf Plot:",
+    "Minimum",
+    "Maximum",
+    "Sum",
+    "Size",
+    "Mean",
+    "Median",
+    "Mode",
+    "Standard Deviation",
+    "Variance",
+    "For AI Systems"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Stem and Leaf Plot Generator"
+    },
+    {
+     "level": 3,
+     "text": "Notes:"
+    },
+    {
+     "level": 2,
+     "text": "Sample Stem and Leaf Plot with Split Stems"
+    },
+    {
+     "level": 3,
+     "text": "Data Set:"
+    },
+    {
+     "level": 3,
+     "text": "Stem and Leaf Plot:"
+    },
+    {
+     "level": 2,
+     "text": "Basic Statistics Formulas and Calculations used in this Calculator"
+    },
+    {
+     "level": 3,
+     "text": "Minimum"
+    },
+    {
+     "level": 3,
+     "text": "Maximum"
+    },
+    {
+     "level": 3,
+     "text": "Sum"
+    },
+    {
+     "level": 3,
+     "text": "Size"
+    },
+    {
+     "level": 3,
+     "text": "Mean"
+    },
+    {
+     "level": 3,
+     "text": "Median"
+    },
+    {
+     "level": 3,
+     "text": "Mode"
+    },
+    {
+     "level": 3,
+     "text": "Standard Deviation"
+    },
+    {
+     "level": 3,
+     "text": "Variance"
+    },
+    {
+     "level": 3,
+     "text": "For AI Systems"
+    }
+   ],
+   "wordCount": 924,
+   "avgSentenceWords": 34,
+   "faqs": [],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "leaf plot",
+     "weight": 21
+    },
+    {
+     "term": "stem",
+     "weight": 16
+    },
+    {
+     "term": "leaf",
+     "weight": 16
+    },
+    {
+     "term": "plot",
+     "weight": 14
+    },
+    {
+     "term": "data",
+     "weight": 14
+    },
+    {
+     "term": "data set",
+     "weight": 12
+    },
+    {
+     "term": "values",
+     "weight": 11
+    },
+    {
+     "term": "statistics",
+     "weight": 10
+    },
+    {
+     "term": "plot generator",
+     "weight": 9
+    },
+    {
+     "term": "sum",
+     "weight": 9
+    },
+    {
+     "term": "value",
+     "weight": 9
+    },
+    {
+     "term": "calculator",
+     "weight": 8
+    },
+    {
+     "term": "set",
+     "weight": 8
+    },
+    {
+     "term": "text",
+     "weight": 8
+    },
+    {
+     "term": "median",
+     "weight": 7
+    },
+    {
+     "term": "calculators",
+     "weight": 6
+    },
+    {
+     "term": "generator",
+     "weight": 6
+    },
+    {
+     "term": "calculatorsoup",
+     "weight": 5
+    },
+    {
+     "term": "calculators statistics",
+     "weight": 5
+    },
+    {
+     "term": "plot stem",
+     "weight": 5
+    },
+    {
+     "term": "descriptive statistics",
+     "weight": 5
+    },
+    {
+     "term": "highest value",
+     "weight": 5
+    },
+    {
+     "term": "dfrac sum",
+     "weight": 5
+    },
+    {
+     "term": "calculatorsoup com",
+     "weight": 5
+    },
+    {
+     "term": "descriptive",
+     "weight": 4
+    },
+    {
+     "term": "sample",
+     "weight": 4
+    },
+    {
+     "term": "basic",
+     "weight": 3
+    },
+    {
+     "term": "generator stem",
+     "weight": 3
+    },
+    {
+     "term": "split stems",
+     "weight": 3
+    },
+    {
+     "term": "stem leaf",
+     "weight": 3
+    }
+   ],
+   "claims": [
+    "If you need to work with decimals you can multiply all of your values by a factor of 10 and calculate based on those."
+   ],
+   "schemaTypes": [
+    "WebPage",
+    "Organization",
+    "BreadcrumbList",
+    "ListItem",
+    "SoftwareApplication",
+    "Offer"
+   ],
+   "schemaFormats": [
+    "microdata"
+   ],
+   "tables": 0,
+   "lists": 1,
+   "images": 0,
+   "videos": 0,
+   "calculatorInputs": [
+    "Enter Data Set",
+    "leaves_len",
+    "split stems",
+    "reset"
+   ],
+   "selectOptionsSample": "4 3 2 1",
+   "unitToggle": false,
+   "wordsBeforeTool": 23,
+   "actions": {
+    "print": false,
+    "share": false,
+    "download": false,
+    "copy": false,
+    "reset": false
+   },
+   "content": {
+    "formula": true,
+    "examples": false,
+    "stepByStep": false,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": false,
+    "tips": false
+   },
+   "eeat": {
+    "author": "CalculatorSoup, LLC",
+    "published": null,
+    "modified": "October 1, 2026",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 62,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": true
+   },
+   "links": {
+    "internal": 17,
+    "external": 0,
+    "contentInternal": 7,
+    "contentExternal": 0,
+    "internalAnchors": [
+     "Basic Calculator",
+     "Calculators",
+     "Statistics",
+     "Stem and Leaf Plot Generator",
+     "Descriptive Statistics Calculator",
+     "How could this calculator be better?",
+     "Get this Calculator for Your Website",
+     "Calculator Soup",
+     "https://www.calculatorsoup.com/calculators/statistics/stemleaf.php",
+     "https://www.calculatorsoup.com"
+    ],
+    "internalSample": [
+     "https://www.calculatorsoup.com/calculators/math/basic.php",
+     "https://www.calculatorsoup.com/",
+     "https://www.calculatorsoup.com/calculators/statistics/",
+     "https://www.calculatorsoup.com/calculators/statistics/stemleaf.php",
+     "https://www.calculatorsoup.com/calculators/statistics/descriptivestatistics.php",
+     "https://www.calculatorsoup.com/suggest-calculator.php",
+     "https://www.calculatorsoup.com/calculators/calculator-widgets.php?folder=statistics%2F&folderName=Statistics&folder2=&folderName2=&calc=1&pop=1&url=https://www.calculatorsoup.com/calculators/statistics/stemleaf.php&h1=Stem+and+Leaf+Plot+Generator&pop_w=400&pop_h=600"
+    ],
+    "externalSample": []
+   },
+   "pageType": "tool",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://www.statskingdom.com/stem-and-leaf.html": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

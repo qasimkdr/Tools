@@ -1,0 +1,9 @@
+export const faq = [
+  { q: "What is the order of operations?", a: "Parentheses (brackets), Exponents, Multiplication and Division (left to right), Addition and Subtraction (left to right), remembered as PEMDAS ('Please Excuse My Dear Aunt Sally') or BODMAS/BIDMAS in the UK. Multiplication doesn't come before division, and addition doesn't come before subtraction: within each pair you work left to right." },
+  { q: "What is 8 ÷ 2(2 + 2)?", a: "Following standard order of operations, brackets first gives 8 ÷ 2 × 4, then left to right: 4 × 4 = 16. Some people read 2(2 + 2) as a single term and get 1, which is why the expression is famously ambiguous; write 8 ÷ (2 × 4) or (8 ÷ 2) × 4 to be clear." },
+  { q: "Why is −3² equal to −9?", a: "The exponent applies only to the 3, then the minus sign is applied: −(3²) = −9. To square negative three, use brackets: (−3)² = 9." },
+  { q: "How do I add fractions in an expression?", a: "Type them with a slash, like 1/2 + 2/3 × 3/4. Each fraction is a division, so the calculator keeps exact values: 2/3 × 3/4 = 1/2, then 1/2 + 1/2 = 1." },
+  { q: "What is a numerical expression?", a: "A combination of numbers and operation signs (+, −, ×, ÷, powers, roots) with no variables and no equals sign, such as 5 × (6 − 2). Evaluating it means simplifying to a single number. An algebraic expression contains variables, like 5x + 2." },
+  { q: "What do brackets [ ] and braces { } mean?", a: "They're just grouping symbols, like parentheses, used to make nested groups easier to read: [12 − (4 + 2)] ÷ 3 works from the innermost group out: 4 + 2 = 6, 12 − 6 = 6, 6 ÷ 3 = 2." },
+  { q: "Why does the calculator give a fraction instead of a decimal?", a: "With whole numbers and fractions, the answer is kept exact (5/6 rather than 0.8333…). Both forms are shown. If your expression contains decimals, results are shown as decimals." },
+];

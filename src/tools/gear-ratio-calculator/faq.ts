@@ -1,0 +1,10 @@
+export const faq = [
+  { q: "How do you calculate a gear ratio?", a: "Divide the number of teeth on the driven (output) gear by the number on the driver (input) gear. A 10-tooth driver turning a 40-tooth driven gear is 40 ÷ 10 = 4:1: the output turns once for every 4 input turns." },
+  { q: "How do you calculate a compound gear ratio?", a: "Multiply the ratios of each stage. A 12→36 stage (3:1) followed by a 10→40 stage (4:1) gives 3 × 4 = 12:1. Idler gears in between don't change the ratio, only the direction." },
+  { q: "How does gear ratio affect speed and torque?", a: "Output speed = input speed ÷ ratio and output torque ≈ input torque × ratio (minus friction losses). A 3:1 reduction turns 1,500 RPM into 500 RPM and roughly triples the torque." },
+  { q: "How do I calculate engine RPM from speed?", a: "RPM = mph × axle ratio × transmission ratio × 336.13 ÷ tire diameter in inches. At 70 mph with 3.73 gears, a 0.67 overdrive and 28-inch tires: 70 × 3.73 × 0.67 × 336.13 ÷ 28 ≈ 2,100 RPM." },
+  { q: "What axle ratio do I need for bigger tires?", a: "Bigger tires lower engine RPM at a given speed, which can make a vehicle feel sluggish. To restore the original RPM, multiply the old axle ratio by new tire diameter ÷ old diameter: going from 30-inch to 33-inch tires with 3.73 gears needs about 3.73 × 33 ÷ 30 = 4.10." },
+  { q: "What tire size gives a certain speed at a given RPM?", a: "Tire diameter = mph × axle × gear × 336.13 ÷ RPM. For 75 mph at 2,000 RPM with a 3.73 axle and 0.67 overdrive, you need 75 × 3.73 × 0.67 × 336.13 ÷ 2,000 ≈ 31.5 inches. Choose Tire diameter in the calculator." },
+  { q: "Where does the 336 in the formula come from?", a: "It converts units: 63,360 inches in a mile divided by 60 minutes in an hour and by π (to turn tire diameter into circumference) is 336.13." },
+  { q: "Why is my real RPM different from the calculator?", a: "Automatic transmissions slip a little through the torque converter unless it's locked, tires grow slightly at speed and actual tire diameter under load is a bit less than the nominal size. Treat the result as a close estimate." },
+];

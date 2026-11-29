@@ -14008,7 +14008,8 @@
    ],
    "competitors": [],
    "category": "health",
-   "status": "todo",
+   "status": "scheduled",
+   "note": "scheduled: publishes 2026-12-14 17:50 PKT (batch 38)",
    "order": 190,
    "batch": 19
   },
@@ -14037,7 +14038,8 @@
    ],
    "competitors": [],
    "category": "finance",
-   "status": "todo",
+   "status": "scheduled",
+   "note": "scheduled: publishes 2026-12-14 17:50 PKT (batch 38)",
    "order": 191,
    "batch": 20
   },
@@ -14098,37 +14100,9 @@
    ],
    "competitors": [],
    "category": "math",
-   "status": "todo",
+   "status": "scheduled",
+   "note": "scheduled: publishes 2026-12-14 17:50 PKT (batch 38)",
    "order": 193,
-   "batch": 20
-  },
-  {
-   "slug": "wire-length-calculator",
-   "name": "Wire Length Calculator",
-   "rank": 313,
-   "tier": "P3",
-   "primaryKw": "wire length calculator",
-   "primaryVol": 1300,
-   "primaryKd": 14,
-   "clusterVol": 1300,
-   "weightedKd": 14,
-   "mergedFrom": [
-    "Wire Length Calculator"
-   ],
-   "keywords": [
-    {
-     "kw": "wire length calculator",
-     "vol": 1300,
-     "kd": 14,
-     "intent": "I",
-     "compPos": null,
-     "compUrl": null
-    }
-   ],
-   "competitors": [],
-   "category": "science",
-   "status": "todo",
-   "order": 194,
    "batch": 20
   },
   {
@@ -14156,8 +14130,9 @@
    ],
    "competitors": [],
    "category": "math",
-   "status": "todo",
-   "order": 195,
+   "status": "scheduled",
+   "note": "scheduled: publishes 2026-12-15 10:46 PKT (batch 38)",
+   "order": 194,
    "batch": 20
   },
   {
@@ -14203,8 +14178,9 @@
     "www.omnicalculator.com/physics/gear-ratio"
    ],
    "category": "science",
-   "status": "todo",
-   "order": 196,
+   "status": "scheduled",
+   "note": "scheduled: publishes 2026-12-15 10:46 PKT (batch 38)",
+   "order": 195,
    "batch": 20
   },
   {
@@ -14233,36 +14209,7 @@
    "competitors": [],
    "category": "science",
    "status": "todo",
-   "order": 197,
-   "batch": 20
-  },
-  {
-   "slug": "battery-run-time-calculator",
-   "name": "Battery Run Time Calculator",
-   "rank": 317,
-   "tier": "P3",
-   "primaryKw": "battery run time calculator",
-   "primaryVol": 1000,
-   "primaryKd": 13,
-   "clusterVol": 1000,
-   "weightedKd": 13,
-   "mergedFrom": [
-    "Battery Run Time Calculator"
-   ],
-   "keywords": [
-    {
-     "kw": "battery run time calculator",
-     "vol": 1000,
-     "kd": 13,
-     "intent": "I",
-     "compPos": null,
-     "compUrl": null
-    }
-   ],
-   "competitors": [],
-   "category": "science",
-   "status": "todo",
-   "order": 198,
+   "order": 196,
    "batch": 20
   },
   {
@@ -14429,7 +14376,7 @@
    ],
    "category": "health",
    "status": "todo",
-   "order": 199,
+   "order": 197,
    "batch": 20
   },
   {
@@ -14458,7 +14405,7 @@
    "competitors": [],
    "category": "everyday",
    "status": "todo",
-   "order": 200,
+   "order": 198,
    "batch": 20
   },
   {
@@ -14487,8 +14434,8 @@
    "competitors": [],
    "category": "education",
    "status": "todo",
-   "order": 201,
-   "batch": 21
+   "order": 199,
+   "batch": 20
   },
   {
    "slug": "binomial-distribution-calculator",
@@ -14519,8 +14466,8 @@
    "category": "math",
    "status": "scheduled",
    "note": "scheduled 2026-12-06 20:38 PKT",
-   "order": 202,
-   "batch": 21
+   "order": 200,
+   "batch": 20
   },
   {
    "slug": "missouri-child-support-calculator",
@@ -14548,7 +14495,7 @@
    "competitors": [],
    "category": "everyday",
    "status": "todo",
-   "order": 203,
+   "order": 201,
    "batch": 21
   },
   {
@@ -14577,36 +14524,7 @@
    "competitors": [],
    "category": "math",
    "status": "todo",
-   "order": 204,
-   "batch": 21
-  },
-  {
-   "slug": "winrate-calculator",
-   "name": "Winrate Calculator",
-   "rank": 327,
-   "tier": "P3",
-   "primaryKw": "winrate calculator",
-   "primaryVol": 1300,
-   "primaryKd": 14,
-   "clusterVol": 1300,
-   "weightedKd": 14,
-   "mergedFrom": [
-    "Winrate Calculator"
-   ],
-   "keywords": [
-    {
-     "kw": "winrate calculator",
-     "vol": 1300,
-     "kd": 14,
-     "intent": "C",
-     "compPos": null,
-     "compUrl": null
-    }
-   ],
-   "competitors": [],
-   "category": "education",
-   "status": "todo",
-   "order": 205,
+   "order": 202,
    "batch": 21
   },
   {
@@ -14685,7 +14603,7 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 206,
+   "order": 203,
    "batch": 21
   },
   {
@@ -14716,7 +14634,7 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 207,
+   "order": 204,
    "batch": 21
   },
   {
@@ -14745,7 +14663,7 @@
    "competitors": [],
    "category": "construction",
    "status": "todo",
-   "order": 208,
+   "order": 205,
    "batch": 21
   },
   {
@@ -14774,7 +14692,7 @@
    "competitors": [],
    "category": "math",
    "status": "todo",
-   "order": 209,
+   "order": 206,
    "batch": 21
   },
   {
@@ -14803,7 +14721,7 @@
    "competitors": [],
    "category": "health",
    "status": "todo",
-   "order": 210,
+   "order": 207,
    "batch": 21
   },
   {
@@ -14890,8 +14808,8 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 211,
-   "batch": 22
+   "order": 208,
+   "batch": 21
   },
   {
    "slug": "roman-numeral-converter",
@@ -14962,8 +14880,8 @@
    "category": "conversion",
    "status": "scheduled",
    "note": "scheduled 2026-12-07 18:16 PKT",
-   "order": 212,
-   "batch": 22
+   "order": 209,
+   "batch": 21
   },
   {
    "slug": "prop-slip-calculator",
@@ -14991,8 +14909,8 @@
    "competitors": [],
    "category": "science",
    "status": "todo",
-   "order": 213,
-   "batch": 22
+   "order": 210,
+   "batch": 21
   },
   {
    "slug": "rc-filter-calculator",
@@ -15020,7 +14938,7 @@
    "competitors": [],
    "category": "science",
    "status": "todo",
-   "order": 214,
+   "order": 211,
    "batch": 22
   },
   {
@@ -15049,7 +14967,7 @@
    "competitors": [],
    "category": "health",
    "status": "todo",
-   "order": 215,
+   "order": 212,
    "batch": 22
   },
   {
@@ -15104,7 +15022,7 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 216,
+   "order": 213,
    "batch": 22
   },
   {
@@ -15184,7 +15102,7 @@
    "category": "health",
    "status": "scheduled",
    "note": "scheduled 2026-12-07 18:16 PKT",
-   "order": 217,
+   "order": 214,
    "batch": 22
   },
   {
@@ -15223,7 +15141,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 218,
+   "order": 215,
    "batch": 22
   },
   {
@@ -15254,7 +15172,7 @@
    ],
    "category": "science",
    "status": "todo",
-   "order": 219,
+   "order": 216,
    "batch": 22
   },
   {
@@ -15285,7 +15203,7 @@
    ],
    "category": "science",
    "status": "todo",
-   "order": 220,
+   "order": 217,
    "batch": 22
   },
   {
@@ -15316,8 +15234,8 @@
    ],
    "category": "construction",
    "status": "todo",
-   "order": 221,
-   "batch": 23
+   "order": 218,
+   "batch": 22
   },
   {
    "slug": "pond-calculator",
@@ -15345,8 +15263,8 @@
    "competitors": [],
    "category": "construction",
    "status": "todo",
-   "order": 222,
-   "batch": 23
+   "order": 219,
+   "batch": 22
   },
   {
    "slug": "difference-quotient-calculator",
@@ -15374,8 +15292,8 @@
    "competitors": [],
    "category": "math",
    "status": "todo",
-   "order": 223,
-   "batch": 23
+   "order": 220,
+   "batch": 22
   },
   {
    "slug": "odds-risk-calculator",
@@ -15403,7 +15321,7 @@
    "competitors": [],
    "category": "math",
    "status": "todo",
-   "order": 224,
+   "order": 221,
    "batch": 23
   },
   {
@@ -15432,7 +15350,7 @@
    "competitors": [],
    "category": "science",
    "status": "todo",
-   "order": 225,
+   "order": 222,
    "batch": 23
   },
   {
@@ -15470,7 +15388,7 @@
    "competitors": [],
    "category": "finance",
    "status": "todo",
-   "order": 226,
+   "order": 223,
    "batch": 23
   },
   {
@@ -15597,7 +15515,7 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 227,
+   "order": 224,
    "batch": 23
   },
   {
@@ -15660,7 +15578,7 @@
    ],
    "category": "time-date",
    "status": "todo",
-   "order": 228,
+   "order": 225,
    "batch": 23
   },
   {
@@ -15763,7 +15681,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 229,
+   "order": 226,
    "batch": 23
   },
   {
@@ -15794,7 +15712,7 @@
    ],
    "category": "construction",
    "status": "todo",
-   "order": 230,
+   "order": 227,
    "batch": 23
   },
   {
@@ -15823,8 +15741,8 @@
    "competitors": [],
    "category": "education",
    "status": "todo",
-   "order": 231,
-   "batch": 24
+   "order": 228,
+   "batch": 23
   },
   {
    "slug": "cardiac-output-calculator",
@@ -15852,8 +15770,8 @@
    "competitors": [],
    "category": "health",
    "status": "todo",
-   "order": 232,
-   "batch": 24
+   "order": 229,
+   "batch": 23
   },
   {
    "slug": "shelf-life-calculator",
@@ -15881,8 +15799,8 @@
    "competitors": [],
    "category": "everyday",
    "status": "todo",
-   "order": 233,
-   "batch": 24
+   "order": 230,
+   "batch": 23
   },
   {
    "slug": "snow-load-calculator",
@@ -15910,7 +15828,7 @@
    "competitors": [],
    "category": "construction",
    "status": "todo",
-   "order": 234,
+   "order": 231,
    "batch": 24
   },
   {
@@ -15941,7 +15859,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 235,
+   "order": 232,
    "batch": 24
   },
   {
@@ -15989,7 +15907,7 @@
    ],
    "category": "time-date",
    "status": "todo",
-   "order": 236,
+   "order": 233,
    "batch": 24
   },
   {
@@ -16020,7 +15938,7 @@
    ],
    "category": "science",
    "status": "todo",
-   "order": 237,
+   "order": 234,
    "batch": 24
   },
   {
@@ -16059,7 +15977,7 @@
    ],
    "category": "education",
    "status": "todo",
-   "order": 238,
+   "order": 235,
    "batch": 24
   },
   {
@@ -16138,7 +16056,7 @@
    ],
    "category": "education",
    "status": "todo",
-   "order": 239,
+   "order": 236,
    "batch": 24
   },
   {
@@ -16185,7 +16103,7 @@
    ],
    "category": "time-date",
    "status": "todo",
-   "order": 240,
+   "order": 237,
    "batch": 24
   },
   {
@@ -16214,8 +16132,8 @@
    "competitors": [],
    "category": "finance",
    "status": "todo",
-   "order": 241,
-   "batch": 25
+   "order": 238,
+   "batch": 24
   },
   {
    "slug": "ira-calculator",
@@ -16293,8 +16211,8 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 242,
-   "batch": 25
+   "order": 239,
+   "batch": 24
   },
   {
    "slug": "first-lien-heloc-calculator",
@@ -16322,8 +16240,8 @@
    "competitors": [],
    "category": "finance",
    "status": "todo",
-   "order": 243,
-   "batch": 25
+   "order": 240,
+   "batch": 24
   },
   {
    "slug": "annuity-calculator",
@@ -16419,7 +16337,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 244,
+   "order": 241,
    "batch": 25
   },
   {
@@ -16458,7 +16376,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 245,
+   "order": 242,
    "batch": 25
   },
   {
@@ -16497,7 +16415,7 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 246,
+   "order": 243,
    "batch": 25
   },
   {
@@ -16544,7 +16462,7 @@
    ],
    "category": "health",
    "status": "todo",
-   "order": 247,
+   "order": 244,
    "batch": 25
   },
   {
@@ -16631,7 +16549,7 @@
    ],
    "category": "health",
    "status": "todo",
-   "order": 248,
+   "order": 245,
    "batch": 25
   },
   {
@@ -16902,7 +16820,7 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 249,
+   "order": 246,
    "batch": 25
   },
   {
@@ -16967,7 +16885,7 @@
    ],
    "category": "conversion",
    "status": "todo",
-   "order": 250,
+   "order": 247,
    "batch": 25
   },
   {
@@ -16998,8 +16916,8 @@
    ],
    "category": "everyday",
    "status": "todo",
-   "order": 251,
-   "batch": 26
+   "order": 248,
+   "batch": 25
   },
   {
    "slug": "conversion-calculator",
@@ -17117,8 +17035,8 @@
    ],
    "category": "conversion",
    "status": "todo",
-   "order": 252,
-   "batch": 26
+   "order": 249,
+   "batch": 25
   },
   {
    "slug": "electricity-calculator",
@@ -17284,8 +17202,8 @@
    ],
    "category": "science",
    "status": "todo",
-   "order": 253,
-   "batch": 26
+   "order": 250,
+   "batch": 25
   },
   {
    "slug": "eigenvalue-eigenvector-calculator",
@@ -17315,7 +17233,7 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 254,
+   "order": 251,
    "batch": 26
   },
   {
@@ -17386,7 +17304,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 255,
+   "order": 252,
    "batch": 26
   },
   {
@@ -17489,7 +17407,7 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 256,
+   "order": 253,
    "batch": 26
   },
   {
@@ -17520,7 +17438,7 @@
    ],
    "category": "construction",
    "status": "todo",
-   "order": 257,
+   "order": 254,
    "batch": 26
   },
   {
@@ -17551,7 +17469,7 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 258,
+   "order": 255,
    "batch": 26
   },
   {
@@ -17582,7 +17500,7 @@
    ],
    "category": "health",
    "status": "todo",
-   "order": 259,
+   "order": 256,
    "batch": 26
   },
   {
@@ -17611,7 +17529,7 @@
    "competitors": [],
    "category": "finance",
    "status": "todo",
-   "order": 260,
+   "order": 257,
    "batch": 26
   },
   {
@@ -17658,8 +17576,8 @@
    ],
    "category": "science",
    "status": "todo",
-   "order": 261,
-   "batch": 27
+   "order": 258,
+   "batch": 26
   },
   {
    "slug": "golf-handicap-calculator",
@@ -17713,8 +17631,8 @@
    ],
    "category": "education",
    "status": "todo",
-   "order": 262,
-   "batch": 27
+   "order": 259,
+   "batch": 26
   },
   {
    "slug": "steps-to-calories-calculator",
@@ -17744,8 +17662,8 @@
    ],
    "category": "health",
    "status": "todo",
-   "order": 263,
-   "batch": 27
+   "order": 260,
+   "batch": 26
   },
   {
    "slug": "lottery-annuity-calculator",
@@ -17775,7 +17693,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 264,
+   "order": 261,
    "batch": 27
   },
   {
@@ -17804,7 +17722,7 @@
    "competitors": [],
    "category": "everyday",
    "status": "todo",
-   "order": 265,
+   "order": 262,
    "batch": 27
   },
   {
@@ -17835,7 +17753,7 @@
    ],
    "category": "health",
    "status": "todo",
-   "order": 266,
+   "order": 263,
    "batch": 27
   },
   {
@@ -18042,7 +17960,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 267,
+   "order": 264,
    "batch": 27
   },
   {
@@ -18097,7 +18015,7 @@
    ],
    "category": "conversion",
    "status": "todo",
-   "order": 268,
+   "order": 265,
    "batch": 27
   },
   {
@@ -18176,7 +18094,7 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 269,
+   "order": 266,
    "batch": 27
   },
   {
@@ -18239,7 +18157,7 @@
    ],
    "category": "conversion",
    "status": "todo",
-   "order": 270,
+   "order": 267,
    "batch": 27
   },
   {
@@ -18294,8 +18212,8 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 271,
-   "batch": 28
+   "order": 268,
+   "batch": 27
   },
   {
    "slug": "sig-fig-calculator",
@@ -18325,8 +18243,8 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 272,
-   "batch": 28
+   "order": 269,
+   "batch": 27
   },
   {
    "slug": "log-calculator",
@@ -18404,8 +18322,8 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 273,
-   "batch": 28
+   "order": 270,
+   "batch": 27
   },
   {
    "slug": "fuel-cost-calculator",
@@ -18619,7 +18537,7 @@
    ],
    "category": "science",
    "status": "todo",
-   "order": 274,
+   "order": 271,
    "batch": 28
   },
   {
@@ -18715,7 +18633,7 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 275,
+   "order": 272,
    "batch": 28
   },
   {
@@ -18890,7 +18808,7 @@
    ],
    "category": "time-date",
    "status": "todo",
-   "order": 276,
+   "order": 273,
    "batch": 28
   },
   {
@@ -18945,7 +18863,7 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 277,
+   "order": 274,
    "batch": 28
   },
   {
@@ -18976,7 +18894,7 @@
    ],
    "category": "conversion",
    "status": "todo",
-   "order": 278,
+   "order": 275,
    "batch": 28
   },
   {
@@ -19127,7 +19045,7 @@
    ],
    "category": "finance",
    "status": "live",
-   "order": 279,
+   "order": 276,
    "batch": 28
   },
   {
@@ -19230,7 +19148,7 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 280,
+   "order": 277,
    "batch": 28
   },
   {
@@ -19261,8 +19179,8 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 281,
-   "batch": 29
+   "order": 278,
+   "batch": 28
   },
   {
    "slug": "love-calculator",
@@ -19340,8 +19258,8 @@
    ],
    "category": "everyday",
    "status": "todo",
-   "order": 282,
-   "batch": 29
+   "order": 279,
+   "batch": 28
   },
   {
    "slug": "slope-calculator",
@@ -19395,8 +19313,8 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 283,
-   "batch": 29
+   "order": 280,
+   "batch": 28
   },
   {
    "slug": "simple-interest-calculator",
@@ -19450,7 +19368,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 284,
+   "order": 281,
    "batch": 29
   },
   {
@@ -19529,7 +19447,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 285,
+   "order": 282,
    "batch": 29
   },
   {
@@ -19584,7 +19502,7 @@
    ],
    "category": "science",
    "status": "todo",
-   "order": 286,
+   "order": 283,
    "batch": 29
   },
   {
@@ -19655,7 +19573,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 287,
+   "order": 284,
    "batch": 29
   },
   {
@@ -19686,7 +19604,7 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 288,
+   "order": 285,
    "batch": 29
   },
   {
@@ -19765,7 +19683,7 @@
    ],
    "category": "science",
    "status": "todo",
-   "order": 289,
+   "order": 286,
    "batch": 29
   },
   {
@@ -19796,7 +19714,7 @@
    ],
    "category": "health",
    "status": "todo",
-   "order": 290,
+   "order": 287,
    "batch": 29
   },
   {
@@ -19859,8 +19777,8 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 291,
-   "batch": 30
+   "order": 288,
+   "batch": 29
   },
   {
    "slug": "weight-watchers-points-calculator",
@@ -19922,8 +19840,8 @@
    ],
    "category": "health",
    "status": "todo",
-   "order": 292,
-   "batch": 30
+   "order": 289,
+   "batch": 29
   },
   {
    "slug": "paint-calculator",
@@ -19953,8 +19871,8 @@
    ],
    "category": "construction",
    "status": "todo",
-   "order": 293,
-   "batch": 30
+   "order": 290,
+   "batch": 29
   },
   {
    "slug": "dice-roller-calculator",
@@ -19984,7 +19902,7 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 294,
+   "order": 291,
    "batch": 30
   },
   {
@@ -20015,7 +19933,7 @@
    ],
    "category": "health",
    "status": "todo",
-   "order": 295,
+   "order": 292,
    "batch": 30
   },
   {
@@ -20046,7 +19964,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 296,
+   "order": 293,
    "batch": 30
   },
   {
@@ -20077,7 +19995,7 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 297,
+   "order": 294,
    "batch": 30
   },
   {
@@ -20108,7 +20026,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 298,
+   "order": 295,
    "batch": 30
   },
   {
@@ -20147,7 +20065,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 299,
+   "order": 296,
    "batch": 30
   },
   {
@@ -20226,7 +20144,7 @@
    ],
    "category": "health",
    "status": "live",
-   "order": 300,
+   "order": 297,
    "batch": 30
   },
   {
@@ -20257,8 +20175,8 @@
    ],
    "category": "text",
    "status": "todo",
-   "order": 301,
-   "batch": 31
+   "order": 298,
+   "batch": 30
   },
   {
    "slug": "pregnancy-calculator",
@@ -20288,8 +20206,8 @@
    ],
    "category": "health",
    "status": "todo",
-   "order": 302,
-   "batch": 31
+   "order": 299,
+   "batch": 30
   },
   {
    "slug": "conception-calculator",
@@ -20343,8 +20261,8 @@
    ],
    "category": "health",
    "status": "todo",
-   "order": 303,
-   "batch": 31
+   "order": 300,
+   "batch": 30
   },
   {
    "slug": "correlation-calculator",
@@ -20374,7 +20292,7 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 304,
+   "order": 301,
    "batch": 31
   },
   {
@@ -20421,7 +20339,7 @@
    ],
    "category": "health",
    "status": "todo",
-   "order": 305,
+   "order": 302,
    "batch": 31
   },
   {
@@ -20500,7 +20418,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 306,
+   "order": 303,
    "batch": 31
   },
   {
@@ -20539,7 +20457,7 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 307,
+   "order": 304,
    "batch": 31
   },
   {
@@ -20594,7 +20512,7 @@
    ],
    "category": "health",
    "status": "todo",
-   "order": 308,
+   "order": 305,
    "batch": 31
   },
   {
@@ -20633,7 +20551,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 309,
+   "order": 306,
    "batch": 31
   },
   {
@@ -20664,7 +20582,7 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 310,
+   "order": 307,
    "batch": 31
   },
   {
@@ -20703,8 +20621,8 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 311,
-   "batch": 32
+   "order": 308,
+   "batch": 31
   },
   {
    "slug": "protein-calculator",
@@ -20806,8 +20724,8 @@
    ],
    "category": "health",
    "status": "live",
-   "order": 312,
-   "batch": 32
+   "order": 309,
+   "batch": 31
   },
   {
    "slug": "rent-vs-buy-calculator",
@@ -20837,8 +20755,8 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 313,
-   "batch": 32
+   "order": 310,
+   "batch": 31
   },
   {
    "slug": "half-life-calculator",
@@ -20892,7 +20810,7 @@
    ],
    "category": "science",
    "status": "todo",
-   "order": 314,
+   "order": 311,
    "batch": 32
   },
   {
@@ -20923,7 +20841,7 @@
    ],
    "category": "construction",
    "status": "todo",
-   "order": 315,
+   "order": 312,
    "batch": 32
   },
   {
@@ -20962,7 +20880,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 316,
+   "order": 313,
    "batch": 32
   },
   {
@@ -20993,7 +20911,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 317,
+   "order": 314,
    "batch": 32
   },
   {
@@ -21048,7 +20966,7 @@
    ],
    "category": "science",
    "status": "todo",
-   "order": 318,
+   "order": 315,
    "batch": 32
   },
   {
@@ -21095,7 +21013,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 319,
+   "order": 316,
    "batch": 32
   },
   {
@@ -21158,7 +21076,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 320,
+   "order": 317,
    "batch": 32
   },
   {
@@ -21189,8 +21107,8 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 321,
-   "batch": 33
+   "order": 318,
+   "batch": 32
   },
   {
    "slug": "sales-tax-calculator",
@@ -21244,8 +21162,8 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 322,
-   "batch": 33
+   "order": 319,
+   "batch": 32
   },
   {
    "slug": "present-value-calculator",
@@ -21291,8 +21209,8 @@
    ],
    "category": "time-date",
    "status": "todo",
-   "order": 323,
-   "batch": 33
+   "order": 320,
+   "batch": 32
   },
   {
    "slug": "auto-loan-calculator",
@@ -21330,7 +21248,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 324,
+   "order": 321,
    "batch": 33
   },
   {
@@ -21361,7 +21279,7 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 325,
+   "order": 322,
    "batch": 33
   },
   {
@@ -21392,7 +21310,7 @@
    ],
    "category": "conversion",
    "status": "todo",
-   "order": 326,
+   "order": 323,
    "batch": 33
   },
   {
@@ -21439,7 +21357,7 @@
    ],
    "category": "everyday",
    "status": "todo",
-   "order": 327,
+   "order": 324,
    "batch": 33
   },
   {
@@ -21486,7 +21404,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 328,
+   "order": 325,
    "batch": 33
   },
   {
@@ -21525,7 +21443,7 @@
    ],
    "category": "science",
    "status": "todo",
-   "order": 329,
+   "order": 326,
    "batch": 33
   },
   {
@@ -21556,7 +21474,7 @@
    ],
    "category": "science",
    "status": "todo",
-   "order": 330,
+   "order": 327,
    "batch": 33
   },
   {
@@ -21587,8 +21505,8 @@
    ],
    "category": "science",
    "status": "todo",
-   "order": 331,
-   "batch": 34
+   "order": 328,
+   "batch": 33
   },
   {
    "slug": "mutual-fund-calculator",
@@ -21626,8 +21544,8 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 332,
-   "batch": 34
+   "order": 329,
+   "batch": 33
   },
   {
    "slug": "calorie-calculator",
@@ -21665,8 +21583,8 @@
    ],
    "category": "health",
    "status": "todo",
-   "order": 333,
-   "batch": 34
+   "order": 330,
+   "batch": 33
   },
   {
    "slug": "amortization-calculator",
@@ -21704,7 +21622,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 334,
+   "order": 331,
    "batch": 34
   },
   {
@@ -21735,7 +21653,7 @@
    ],
    "category": "science",
    "status": "todo",
-   "order": 335,
+   "order": 332,
    "batch": 34
   },
   {
@@ -21766,7 +21684,7 @@
    ],
    "category": "math",
    "status": "todo",
-   "order": 336,
+   "order": 333,
    "batch": 34
   },
   {
@@ -21797,7 +21715,7 @@
    ],
    "category": "science",
    "status": "todo",
-   "order": 337,
+   "order": 334,
    "batch": 34
   },
   {
@@ -21828,7 +21746,7 @@
    ],
    "category": "finance",
    "status": "todo",
-   "order": 338,
+   "order": 335,
    "batch": 34
   },
   {
@@ -22013,7 +21931,7 @@
    "category": "math",
    "status": "covered",
    "note": "covered by /right-triangle-calculator/ (primary kw 'right angle triangle calculator')",
-   "order": 339,
+   "order": 336,
    "batch": 34
   },
   {
@@ -22043,7 +21961,7 @@
    "category": "time-date",
    "status": "covered",
    "note": "covered by /age-calculator/ (years/months/days between a date and today or any date)",
-   "order": 340,
+   "order": 337,
    "batch": 34
   },
   {
@@ -22155,8 +22073,8 @@
    "category": "time-date",
    "status": "covered",
    "note": "covered by /days-from-today/ ('add days', 'date add' = custom start date + N days)",
-   "order": 341,
-   "batch": 35
+   "order": 338,
+   "batch": 34
   },
   {
    "slug": "weeks-calculator",
@@ -22185,8 +22103,8 @@
    "category": "time-date",
    "status": "covered",
    "note": "covered by /days-from-today/ (Weeks mode: add/subtract weeks, weeks+days span) and /age-calculator/ (total weeks between dates)",
-   "order": 342,
-   "batch": 35
+   "order": 339,
+   "batch": 34
   },
   {
    "slug": "hr-calculator",
@@ -22215,8 +22133,8 @@
    "category": "everyday",
    "status": "covered",
    "note": "covered by /hours-calculator/ (SERP for 'hr calculator' 2026-11-22 is dominated by hours/time-card calculators)",
-   "order": 343,
-   "batch": 35
+   "order": 340,
+   "batch": 34
   },
   {
    "slug": "time-to-decimal-calculator",
@@ -22256,7 +22174,7 @@
    "category": "time-date",
    "status": "covered",
    "note": "covered by /hours-calculator/ (decimal hours, table, FAQ)",
-   "order": 344,
+   "order": 341,
    "batch": 35
   },
   {
@@ -22286,7 +22204,7 @@
    "category": "health",
    "status": "hold",
    "note": "Owner 2026-11-22: leave it (sensitive health topic)",
-   "order": 345,
+   "order": 342,
    "batch": 35
   },
   {
@@ -22316,7 +22234,7 @@
    "category": "math",
    "status": "covered",
    "note": "covered by /fraction-calculator/ (SERP 2026-11-22 = general fraction add/subtract/multiply/divide tools)",
-   "order": 346,
+   "order": 343,
    "batch": 35
   },
   {
@@ -22420,7 +22338,7 @@
    "category": "science",
    "status": "covered",
    "note": "covered by /wire-size-calculator/ (voltage drop + voltage at load for every AWG, DC/1\u03c6/3\u03c6)",
-   "order": 347,
+   "order": 344,
    "batch": 35
   },
   {
@@ -22450,7 +22368,7 @@
    "category": "education",
    "status": "covered",
    "note": "covered by /grade-calculator/ (weighted-category mode = Schoology-style grade calculation)",
-   "order": 348,
+   "order": 345,
    "batch": 35
   },
   {
@@ -22517,7 +22435,7 @@
    "category": "construction",
    "status": "covered",
    "note": "covered by /cubic-yard-calculator/ (title: Yards for Soil, Mulch & Gravel; topsoil volume)",
-   "order": 349,
+   "order": 346,
    "batch": 35
   },
   {
@@ -22605,7 +22523,7 @@
    "category": "math",
    "status": "covered",
    "note": "covered by /binary-calculator/ (hex <-> decimal <-> binary conversion, any size)",
-   "order": 350,
+   "order": 347,
    "batch": 35
   },
   {
@@ -22757,8 +22675,8 @@
    "category": "health",
    "status": "covered",
    "note": "covered by /bench-press-max-calculator/ (top keywords are bench 1RM terms)",
-   "order": 351,
-   "batch": 36
+   "order": 348,
+   "batch": 35
   },
   {
    "slug": "river-rock-calculator",
@@ -22787,8 +22705,8 @@
    "category": "construction",
    "status": "covered",
    "note": "covered by /gravel-and-stone-calculator/ (river rock is a stone type; same tons/cubic-yards intent, targets \"rock calculator\")",
-   "order": 352,
-   "batch": 36
+   "order": 349,
+   "batch": 35
   },
   {
    "slug": "corrected-calcium-calculator",
@@ -22818,8 +22736,8 @@
    ],
    "category": "everyday",
    "status": "hold",
-   "order": 353,
-   "batch": 36
+   "order": 350,
+   "batch": 35
   },
   {
    "slug": "pt-141-dosage-calculator",
@@ -22847,7 +22765,7 @@
    "competitors": [],
    "category": "health",
    "status": "hold",
-   "order": 354,
+   "order": 351,
    "batch": 36
   },
   {
@@ -22877,7 +22795,7 @@
    "category": "everyday",
    "status": "covered",
    "note": "covered by /cd-calculator/ (fixed deposit = certificate of deposit; merged: INR currency + quarterly compounding)",
-   "order": 355,
+   "order": 352,
    "batch": 36
   },
   {
@@ -22908,7 +22826,7 @@
    ],
    "category": "everyday",
    "status": "hold",
-   "order": 356,
+   "order": 353,
    "batch": 36
   },
   {
@@ -22938,7 +22856,7 @@
    "category": "conversion",
    "status": "hold",
    "note": "hold 2026-11-23: no valid conversion between diopters and Snellen acuity (YMYL/misleading); owner decision needed",
-   "order": 357,
+   "order": 354,
    "batch": 36
   },
   {
@@ -22967,7 +22885,7 @@
    "competitors": [],
    "category": "everyday",
    "status": "hold",
-   "order": 358,
+   "order": 355,
    "batch": 36
   },
   {
@@ -22996,7 +22914,7 @@
    "competitors": [],
    "category": "everyday",
    "status": "hold",
-   "order": 359,
+   "order": 356,
    "batch": 36
   },
   {
@@ -23028,7 +22946,7 @@
    "category": "construction",
    "status": "covered",
    "note": "covered by /cubic-yard-calculator/ (mulch beds by depth, round beds, 2 cu ft bags already built in)",
-   "order": 360,
+   "order": 357,
    "batch": 36
   },
   {
@@ -23066,8 +22984,8 @@
    "competitors": [],
    "category": "time-date",
    "status": "hold",
-   "order": 361,
-   "batch": 37
+   "order": 358,
+   "batch": 36
   },
   {
    "slug": "anion-gap-calculator",
@@ -23104,8 +23022,8 @@
    "competitors": [],
    "category": "education",
    "status": "hold",
-   "order": 362,
-   "batch": 37
+   "order": 359,
+   "batch": 36
   },
   {
    "slug": "percentage-decrease-calculator",
@@ -23152,8 +23070,8 @@
    "category": "math",
    "status": "covered",
    "note": "covered by /percent-calculator/ (\"Increase / decrease by %\" and \"% change from A to B\" modes give percent decrease with steps)",
-   "order": 363,
-   "batch": 37
+   "order": 360,
+   "batch": 36
   },
   {
    "slug": "ovo-calculator",
@@ -23182,7 +23100,7 @@
    "category": "everyday",
    "status": "covered",
    "note": "covered by /period-calculator/ (SERP 2026-11-29: \"ovo calculator\" = ovulation calculator; period calculator already shows ovulation day and fertile window)",
-   "order": 364,
+   "order": 361,
    "batch": 37
   },
   {
@@ -23211,7 +23129,7 @@
    "competitors": [],
    "category": "everyday",
    "status": "hold",
-   "order": 365,
+   "order": 362,
    "batch": 37
   },
   {
@@ -23241,7 +23159,7 @@
    "category": "construction",
    "status": "covered",
    "note": "covered by /linear-feet-calculator/ (has a square feet to linear feet mode; same intent)",
-   "order": 366,
+   "order": 363,
    "batch": 37
   },
   {
@@ -23271,7 +23189,7 @@
    "category": "finance",
    "status": "covered",
    "note": "covered by /payment-calculator/ (same intent: loan payment, amortization and total interest; a credit union loan is the same math)",
-   "order": 367,
+   "order": 364,
    "batch": 37
   },
   {
@@ -23303,7 +23221,7 @@
    "category": "conversion",
    "status": "covered",
    "note": "covered by /cubic-yard-calculator/ (shows cubic feet)",
-   "order": 368,
+   "order": 365,
    "batch": 37
   },
   {
@@ -23333,7 +23251,7 @@
    "category": "finance",
    "status": "covered",
    "note": "covered by /401k-calculator/ (TSP is a defined-contribution plan with the same contribution limits and growth math)",
-   "order": 369,
+   "order": 366,
    "batch": 37
   },
   {
@@ -23365,7 +23283,7 @@
    "category": "health",
    "status": "covered",
    "note": "covered by /macro-calculator/ (daily fat grams are part of the macro split)",
-   "order": 370,
+   "order": 367,
    "batch": 37
   },
   {
@@ -23461,8 +23379,8 @@
    "category": "everyday",
    "status": "covered",
    "note": "covered by /interest-calculator/ (principal, rate, years and monthly contributions give the final balance, i.e. the future value)",
-   "order": 371,
-   "batch": 38
+   "order": 368,
+   "batch": 37
   },
   {
    "slug": "compound-interest-calculator",
@@ -23502,8 +23420,8 @@
    "category": "finance",
    "status": "covered",
    "note": "covered by /interest-calculator/ (simple, compound and continuous compounding are already there)",
-   "order": 372,
-   "batch": 38
+   "order": 369,
+   "batch": 37
   },
   {
    "slug": "deadline-calculator",
@@ -23543,8 +23461,8 @@
    "category": "time-date",
    "status": "covered",
    "note": "covered by /days-from-today/ (adding calendar or business days with holidays to a start date)",
-   "order": 373,
-   "batch": 38
+   "order": 370,
+   "batch": 37
   },
   {
    "slug": "apy-calculator",
@@ -23616,6 +23534,96 @@
    "category": "finance",
    "status": "covered",
    "note": "covered by /cd-calculator/ (CD interest & APY) and /money-market-calculator/ (APY on savings)",
+   "order": 371,
+   "batch": 38
+  },
+  {
+   "slug": "wire-length-calculator",
+   "name": "Wire Length Calculator",
+   "rank": 313,
+   "tier": "P3",
+   "primaryKw": "wire length calculator",
+   "primaryVol": 1300,
+   "primaryKd": 14,
+   "clusterVol": 1300,
+   "weightedKd": 14,
+   "mergedFrom": [
+    "Wire Length Calculator"
+   ],
+   "keywords": [
+    {
+     "kw": "wire length calculator",
+     "vol": 1300,
+     "kd": 14,
+     "intent": "I",
+     "compPos": null,
+     "compUrl": null
+    }
+   ],
+   "competitors": [],
+   "category": "science",
+   "status": "covered",
+   "note": "covered by /wire-size-calculator/ (SERP intent = maximum run length for a voltage drop, which the live tool already solves)",
+   "order": 372,
+   "batch": 38
+  },
+  {
+   "slug": "battery-run-time-calculator",
+   "name": "Battery Run Time Calculator",
+   "rank": 317,
+   "tier": "P3",
+   "primaryKw": "battery run time calculator",
+   "primaryVol": 1000,
+   "primaryKd": 13,
+   "clusterVol": 1000,
+   "weightedKd": 13,
+   "mergedFrom": [
+    "Battery Run Time Calculator"
+   ],
+   "keywords": [
+    {
+     "kw": "battery run time calculator",
+     "vol": 1000,
+     "kd": 13,
+     "intent": "I",
+     "compPos": null,
+     "compUrl": null
+    }
+   ],
+   "competitors": [],
+   "category": "science",
+   "status": "covered",
+   "note": "covered by /watt-hour-calculator/ (battery runtime from Wh/mAh and load is already there)",
+   "order": 373,
+   "batch": 38
+  },
+  {
+   "slug": "winrate-calculator",
+   "name": "Winrate Calculator",
+   "rank": 327,
+   "tier": "P3",
+   "primaryKw": "winrate calculator",
+   "primaryVol": 1300,
+   "primaryKd": 14,
+   "clusterVol": 1300,
+   "weightedKd": 14,
+   "mergedFrom": [
+    "Winrate Calculator"
+   ],
+   "keywords": [
+    {
+     "kw": "winrate calculator",
+     "vol": 1300,
+     "kd": 14,
+     "intent": "C",
+     "compPos": null,
+     "compUrl": null
+    }
+   ],
+   "competitors": [],
+   "category": "education",
+   "status": "covered",
+   "note": "covered by /kd-calculator/ (scheduled 2026-12-11; win rate and W/L ratio are built in)",
    "order": 374,
    "batch": 38
   },

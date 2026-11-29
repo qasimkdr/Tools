@@ -1,0 +1,14 @@
+{
+ "pages": {},
+ "failed": {
+  "https://mathcracker.com/numerical-expression": [
+   "unreachable (fetch failed)"
+  ],
+  "https://mathportal.org/calculators/numbers-calculators/evaluate-expressions.php": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.basic-mathematics.com/expression-solver-calculator.html": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

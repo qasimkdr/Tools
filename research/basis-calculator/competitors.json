@@ -1,0 +1,17 @@
+{
+ "pages": {},
+ "failed": {
+  "https://ustax.tools/cost-basis-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://gainskeeper.com/us/CostBasisCalculator.aspx": [
+   "unreachable (fetch failed)"
+  ],
+  "https://calculator.academy/cost-basis-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://northwesternmutual.com/life-and-money/what-is-cost-basis-and-how-do-you-calculate-it": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}
