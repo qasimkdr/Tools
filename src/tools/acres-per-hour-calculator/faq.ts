@@ -1,0 +1,9 @@
+export const faq = [
+  { q: "How do you calculate acres per hour?", a: "Multiply ground speed in mph by working width in feet and by field efficiency (as a decimal), then divide by 8.25. A 10-ft mower at 6 mph and 75% efficiency covers 6 × 10 × 0.75 ÷ 8.25 = 5.45 acres per hour." },
+  { q: "Where does the 8.25 come from?", a: "One acre is 43,560 square feet and one mile is 5,280 feet. Driving one mile with a 1-ft-wide implement covers 5,280 ft², so 43,560 ÷ 5,280 = 8.25 mile-feet make one acre." },
+  { q: "What is field efficiency?", a: "It's the share of time the machine is actually working at full width. Turning at the ends, overlapping passes, filling tanks or emptying hoppers all reduce it. ASABE D497 lists typical values, for example 70–90% (85% typical) for a moldboard plow or field cultivator, 60–75% for a corn picker sheller and 55–75% for a large round baler." },
+  { q: "How many acres per hour can a zero-turn mower cut?", a: "Use the formula with the deck width in inches ÷ 12. A 54-inch (4.5-ft) deck at 8 mph and 80% efficiency gives 8 × 4.5 × 0.8 ÷ 8.25 = 3.5 acres per hour; real yards with trees and beds often run at lower efficiency." },
+  { q: "How do I calculate hectares per hour?", a: "Hectares per hour = speed (km/h) × working width (m) × efficiency ÷ 10. A 4.5 m implement at 8 km/h and 80% efficiency covers 2.88 ha/h. To convert, 1 acre = 0.4047 hectares." },
+  { q: "How long will it take to do my field?", a: "Divide the field size by your effective acres per hour. At 7.27 acres per hour, 40 acres takes 5.5 hours. Add the cost per hour of machine and operator to estimate the job cost." },
+  { q: "What speed do I need to cover a set number of acres per hour?", a: "Speed (mph) = acres per hour × 8.25 ÷ (width × efficiency). To do 10 acres per hour with a 15-ft implement at 80% efficiency you need 10 × 8.25 ÷ 12 = 6.9 mph. Use the calculator's Speed needed mode." },
+];

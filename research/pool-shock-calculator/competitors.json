@@ -1,0 +1,314 @@
+{
+ "pages": {
+  "https://www.omnicalculator.com/everyday-life/pool-shock": {
+   "url": "https://www.omnicalculator.com/everyday-life/pool-shock",
+   "finalUrl": "https://www.omnicalculator.com/everyday-life/pool-shock",
+   "mode": "offline-parse",
+   "domain": "www.omnicalculator.com",
+   "fetchedAt": "2026-11-29T07:48:30.235Z",
+   "title": "Pool Shock Calculator",
+   "metaDescription": "Calculate the precise dosage for your pool with our pool shock calculator.",
+   "canonical": "https://www.omnicalculator.com/everyday-life/pool-shock",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Pool Shock Calculator"
+   ],
+   "h2": [
+    "What does pool shock do?",
+    "How to use the pool shock calculator",
+    "Formulas for shocking a pool",
+    "Why is my pool cloudy after shock?",
+    "How long after shocking a pool can you swim?",
+    "FAQs"
+   ],
+   "h3": [
+    "How do I shock a pool using calcium hypochlorite pool shock?",
+    "Why isn’t my pool shock treatment working?",
+    "How much liquid pool shock do I need for a 19 ppm adjustment?",
+    "Why does my pool remain green?",
+    "Can I perform two shock chlorinations in a row?"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Pool Shock Calculator"
+    },
+    {
+     "level": 2,
+     "text": "What does pool shock do?"
+    },
+    {
+     "level": 2,
+     "text": "How to use the pool shock calculator"
+    },
+    {
+     "level": 2,
+     "text": "Formulas for shocking a pool"
+    },
+    {
+     "level": 2,
+     "text": "Why is my pool cloudy after shock?"
+    },
+    {
+     "level": 2,
+     "text": "How long after shocking a pool can you swim?"
+    },
+    {
+     "level": 2,
+     "text": "FAQs"
+    },
+    {
+     "level": 3,
+     "text": "How do I shock a pool using calcium hypochlorite pool shock?"
+    },
+    {
+     "level": 3,
+     "text": "Why isn’t my pool shock treatment working?"
+    },
+    {
+     "level": 3,
+     "text": "How much liquid pool shock do I need for a 19 ppm adjustment?"
+    },
+    {
+     "level": 3,
+     "text": "Why does my pool remain green?"
+    },
+    {
+     "level": 3,
+     "text": "Can I perform two shock chlorinations in a row?"
+    }
+   ],
+   "wordCount": 1078,
+   "avgSentenceWords": 20,
+   "faqs": [
+    "How do I shock a pool using calcium hypochlorite pool shock?",
+    "Why isn’t my pool shock treatment working?",
+    "How much liquid pool shock do I need for a 19 ppm adjustment?",
+    "Why does my pool remain green?",
+    "Can I perform two shock chlorinations in a row?",
+    "What does pool shock do?",
+    "Why is my pool cloudy after shock?",
+    "How long after shocking a pool can you swim?"
+   ],
+   "faqSchemaCount": 5,
+   "topics": [
+    {
+     "term": "pool",
+     "weight": 58
+    },
+    {
+     "term": "pool shock",
+     "weight": 47
+    },
+    {
+     "term": "shock",
+     "weight": 40
+    },
+    {
+     "term": "calculator",
+     "weight": 16
+    },
+    {
+     "term": "shock calculator",
+     "weight": 15
+    },
+    {
+     "term": "chlorine",
+     "weight": 14
+    },
+    {
+     "term": "water",
+     "weight": 11
+    },
+    {
+     "term": "shock treatment",
+     "weight": 11
+    },
+    {
+     "term": "adjustment level",
+     "weight": 11
+    },
+    {
+     "term": "volume",
+     "weight": 10
+    },
+    {
+     "term": "calcium hypochlorite",
+     "weight": 9
+    },
+    {
+     "term": "after",
+     "weight": 9
+    },
+    {
+     "term": "adjustment",
+     "weight": 9
+    },
+    {
+     "term": "hypochlorite",
+     "weight": 8
+    },
+    {
+     "term": "treatment",
+     "weight": 8
+    },
+    {
+     "term": "level",
+     "weight": 8
+    },
+    {
+     "term": "ppm",
+     "weight": 8
+    },
+    {
+     "term": "liquid pool",
+     "weight": 8
+    },
+    {
+     "term": "cloudy after",
+     "weight": 8
+    },
+    {
+     "term": "fac",
+     "weight": 7
+    },
+    {
+     "term": "shocking",
+     "weight": 7
+    },
+    {
+     "term": "amount",
+     "weight": 7
+    },
+    {
+     "term": "pool volume",
+     "weight": 6
+    },
+    {
+     "term": "tac",
+     "weight": 6
+    },
+    {
+     "term": "calcium",
+     "weight": 6
+    },
+    {
+     "term": "liquid",
+     "weight": 6
+    },
+    {
+     "term": "hypochlorite pool",
+     "weight": 6
+    },
+    {
+     "term": "between",
+     "weight": 5
+    },
+    {
+     "term": "cac",
+     "weight": 5
+    },
+    {
+     "term": "cloudy",
+     "weight": 5
+    }
+   ],
+   "claims": [
+    "Chlorine works best at a pH between 7.2 and 7.4; otherwise, you might find the pool cloudy after a shock treatment.",
+    "If you are wondering how long after shocking a pool you can swim, it is recommended to wait at least 8 hours to avoid irritating your skin.",
+    "Fill a bucket 3/4 full with warm water, add the calcium hypochlorite pool shock one pound at a time, and stir until dissolved.",
+    "4.76 US gallons for a 30,000 US gal pool.",
+    "To find the amount of 12.5% liquid pool shock needed: Divide your volume by the standard 10,000-gallon unit (30,000/10,000 = 3 units).",
+    "Then, apply the accurate formula: 10.7 oz × 3 units × 19 ppm adjustment = 609.9 fl oz This is approximately 4.76 US gallons of 12.5% liquid pool shock.",
+    "Check your pH (should be between 7.2 and 7.4) and perform another pool shock treatment with an adjusted dosage.",
+    "Before proceeding with a second round of shocking a pool, verify that the water’s pH is optimal (7.2-7.4)."
+   ],
+   "schemaTypes": [
+    "Article",
+    "FAQPage"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 0,
+   "lists": 6,
+   "images": 0,
+   "videos": 0,
+   "calculatorInputs": [],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": null,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": true,
+    "costEstimate": true,
+    "chart": false,
+    "definitions": false,
+    "tips": true
+   },
+   "eeat": {
+    "author": "Claudia Herambourg",
+    "published": "2026-04-23T11:44:07.459Z",
+    "modified": "2026-05-01T12:19:54.826Z",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 543,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": false
+   },
+   "links": {
+    "internal": 20,
+    "external": 1,
+    "contentInternal": 4,
+    "contentExternal": 1,
+    "internalAnchors": [
+     "pool volume calculator",
+     "sunscreen calculator",
+     "pool salt calculator",
+     "swimming calorie calculator"
+    ],
+    "internalSample": [
+     "https://www.omnicalculator.com/construction/pool",
+     "https://www.omnicalculator.com/everyday-life/sunscreen-amount",
+     "https://www.omnicalculator.com/everyday-life/pool-salt",
+     "https://www.omnicalculator.com/sports/swimming-calorie"
+    ],
+    "externalSample": [
+     "https://google.com/preferences/source?q=omnicalculator.com"
+    ]
+   },
+   "pageType": "tool (JS-rendered; inputs not parsed)",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://www.angi.com/articles/pool-shock-calculator.htm": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.thepoolnerd.com/pool-shock-calculator": [
+   "unreachable (fetch failed)"
+  ],
+  "https://aiper.com/blogs/pool-shock-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://best-calculators.com/everyday-life/pool-shock-calculator/": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

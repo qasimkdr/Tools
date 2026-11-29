@@ -1,0 +1,9 @@
+export const faq = [
+  { q: "How long is a cow pregnant?", a: "About 283 days on average, a little over 9 months. Breed averages run from about 281 days (Holstein) and 282 (Angus) to 289–291 for Simmental, Charolais and Limousin and about 293 for Brahman. Individual cows commonly calve several days either side." },
+  { q: "How do I calculate a cow's due date?", a: "Add the gestation length to the breeding date: 283 days after May 1 is February 8 of the next year. For a known breed, use its average (for example 290 days for Charolais) or your herd's own records." },
+  { q: "When should I breed my cow to calve on a certain date?", a: "Count back the gestation length from the target date. To calve on March 1 with a 283-day gestation, breed around May 22 of the previous year. Use the calculator's Breeding date mode." },
+  { q: "How long is the calving season from my bull dates?", a: "Calving starts one gestation length after the bull goes in and ends one gestation length after he comes out. A 63-day breeding season (three 21-day heat cycles) gives a calving season of about 63 days." },
+  { q: "How soon can a cow be rebred after calving?", a: "To keep one calf per cow per year (a 365-day calving interval), a cow needs to conceive within about 82 days of calving (365 − 283). Cows need time to recover first, so body condition and nutrition after calving matter." },
+  { q: "How soon can I tell if a cow is pregnant?", a: "Watch for a return to heat about 21 days after breeding. A vet can usually confirm pregnancy from about a month after breeding by ultrasound or a blood test, or a little later by palpation." },
+  { q: "Why are some calves born late?", a: "Breed, the sire, calf sex and the cow herself all affect gestation length; bull calves are often carried a day or two longer. Sire EPDs for gestation length can help predict it in AI programs." },
+];

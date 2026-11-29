@@ -1,0 +1,606 @@
+{
+ "pages": {
+  "https://www.omnicalculator.com/biology/acres-per-hour": {
+   "url": "https://www.omnicalculator.com/biology/acres-per-hour",
+   "finalUrl": "https://www.omnicalculator.com/biology/acres-per-hour",
+   "mode": "offline-parse",
+   "domain": "www.omnicalculator.com",
+   "fetchedAt": "2026-11-29T07:48:59.251Z",
+   "title": "Acres Per Hour Calculator",
+   "metaDescription": "Calculate how many acres per hour you can mow and how fast you can complete work on your field.",
+   "canonical": "https://www.omnicalculator.com/biology/acres-per-hour",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Acres Per Hour Calculator"
+   ],
+   "h2": [
+    "How to use acres per hour calculator",
+    "Formulas behind mowing time calculator",
+    "Other useful tools for agriculture and gardening"
+   ],
+   "h3": [],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Acres Per Hour Calculator"
+    },
+    {
+     "level": 2,
+     "text": "How to use acres per hour calculator"
+    },
+    {
+     "level": 2,
+     "text": "Formulas behind mowing time calculator"
+    },
+    {
+     "level": 2,
+     "text": "Other useful tools for agriculture and gardening"
+    },
+    {
+     "level": 3,
+     "text": "Related calculators"
+    }
+   ],
+   "wordCount": 560,
+   "avgSentenceWords": 21,
+   "faqs": [],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "calculator",
+     "weight": 16
+    },
+    {
+     "term": "area",
+     "weight": 10
+    },
+    {
+     "term": "hour",
+     "weight": 8
+    },
+    {
+     "term": "acres",
+     "weight": 7
+    },
+    {
+     "term": "work",
+     "weight": 7
+    },
+    {
+     "term": "hour calculator",
+     "weight": 6
+    },
+    {
+     "term": "width",
+     "weight": 6
+    },
+    {
+     "term": "calculate",
+     "weight": 6
+    },
+    {
+     "term": "speed",
+     "weight": 5
+    },
+    {
+     "term": "plot",
+     "weight": 5
+    },
+    {
+     "term": "aps",
+     "weight": 5
+    },
+    {
+     "term": "plot area",
+     "weight": 5
+    },
+    {
+     "term": "effective width",
+     "weight": 5
+    },
+    {
+     "term": "tool's",
+     "weight": 4
+    },
+    {
+     "term": "gardening",
+     "weight": 4
+    },
+    {
+     "term": "tool",
+     "weight": 4
+    },
+    {
+     "term": "agricultural",
+     "weight": 4
+    },
+    {
+     "term": "mowing",
+     "weight": 4
+    },
+    {
+     "term": "field",
+     "weight": 4
+    },
+    {
+     "term": "overlap",
+     "weight": 4
+    },
+    {
+     "term": "tool's width",
+     "weight": 3
+    },
+    {
+     "term": "complete",
+     "weight": 3
+    },
+    {
+     "term": "calculators",
+     "weight": 3
+    },
+    {
+     "term": "garden",
+     "weight": 3
+    },
+    {
+     "term": "lawn",
+     "weight": 3
+    },
+    {
+     "term": "lawn mowing",
+     "weight": 3
+    },
+    {
+     "term": "formulas",
+     "weight": 3
+    },
+    {
+     "term": "formulas behind",
+     "weight": 3
+    },
+    {
+     "term": "help",
+     "weight": 3
+    },
+    {
+     "term": "many",
+     "weight": 3
+    }
+   ],
+   "claims": [
+    "The first is used to calculate how much area you can work per hour: a p s = t w × t s × ( 1 − o ) aps=tw×ts×(1−o) where: aps aps — Area per second; tw tw — Your tool's width (e.g.",
+    "The acres per hour calculator uses 10% as a default value for overlap."
+   ],
+   "schemaTypes": [
+    "Article"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 0,
+   "lists": 6,
+   "images": 0,
+   "videos": 0,
+   "calculatorInputs": [],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": null,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": true,
+    "examples": false,
+    "stepByStep": false,
+    "costEstimate": true,
+    "chart": false,
+    "definitions": false,
+    "tips": false
+   },
+   "eeat": {
+    "author": "Tomasz Suwaj",
+    "published": "2023-04-18T10:41:02.082Z",
+    "modified": "2026-08-12T13:42:23.855Z",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 528,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": false
+   },
+   "links": {
+    "internal": 23,
+    "external": 1,
+    "contentInternal": 7,
+    "contentExternal": 1,
+    "internalAnchors": [
+     "corn yield calculator",
+     "Grass seed calculator",
+     "Vegetable seed calculator",
+     "Vegetable yield calculator",
+     "Soil calculator",
+     "VPD Calculator (Vapor Pressure Deficit)",
+     "Sod Calculator"
+    ],
+    "internalSample": [
+     "https://www.omnicalculator.com/biology/corn-yield",
+     "https://www.omnicalculator.com/biology/grass-seed",
+     "https://www.omnicalculator.com/biology/vegetable-seed",
+     "https://www.omnicalculator.com/biology/vegetable-yield",
+     "https://www.omnicalculator.com/biology/soil",
+     "https://www.omnicalculator.com/biology/vapor-pressure-deficit",
+     "https://www.omnicalculator.com/biology/sod"
+    ],
+    "externalSample": [
+     "https://google.com/preferences/source?q=omnicalculator.com"
+    ]
+   },
+   "pageType": "tool (JS-rendered; inputs not parsed)",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  },
+  "https://www.inchcalculator.com/lawn-mowing-calculator": {
+   "url": "https://www.inchcalculator.com/lawn-mowing-calculator",
+   "finalUrl": "https://www.inchcalculator.com/lawn-mowing-calculator/",
+   "mode": "offline-parse",
+   "domain": "www.inchcalculator.com",
+   "fetchedAt": "2026-11-29T07:49:10.395Z",
+   "title": "Mowing Time Calculator - How Long to Mow - Inch Calculator",
+   "metaDescription": "Find how long it takes to mow a lawn and how many acres you can mow per hour with a lawn mower. Get the speed and pace for common lawn mowers.",
+   "canonical": "https://www.inchcalculator.com/lawn-mowing-calculator/",
+   "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "lang": "en",
+   "h1": [
+    "Lawn Mowing Calculator"
+   ],
+   "h2": [
+    "Tell Us What You Think",
+    "Results: Mowing Pace",
+    "Share This Result",
+    "On this page:",
+    "Cite This Page",
+    "How to Estimate the Time to Mow a Lawn",
+    "Average Lawn Mowing Time",
+    "Average Lawn Mowing Pace",
+    "Similar Landscaping Calculators",
+    "Tell Us What You Think!",
+    "About"
+   ],
+   "h3": [
+    "Size of the Lawn",
+    "Size of the Mower",
+    "How Fast Can You Mow",
+    "Lawn Conditions"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Lawn Mowing Calculator"
+    },
+    {
+     "level": 2,
+     "text": "Tell Us What You Think"
+    },
+    {
+     "level": 2,
+     "text": "Results: Mowing Pace"
+    },
+    {
+     "level": 2,
+     "text": "Share This Result"
+    },
+    {
+     "level": 2,
+     "text": "On this page:"
+    },
+    {
+     "level": 2,
+     "text": "Cite This Page"
+    },
+    {
+     "level": 2,
+     "text": "How to Estimate the Time to Mow a Lawn"
+    },
+    {
+     "level": 3,
+     "text": "Size of the Lawn"
+    },
+    {
+     "level": 3,
+     "text": "Size of the Mower"
+    },
+    {
+     "level": 3,
+     "text": "How Fast Can You Mow"
+    },
+    {
+     "level": 4,
+     "text": "Average Lawn Mower Speeds"
+    },
+    {
+     "level": 3,
+     "text": "Lawn Conditions"
+    },
+    {
+     "level": 2,
+     "text": "Average Lawn Mowing Time"
+    },
+    {
+     "level": 2,
+     "text": "Average Lawn Mowing Pace"
+    },
+    {
+     "level": 2,
+     "text": "Similar Landscaping Calculators"
+    }
+   ],
+   "wordCount": 841,
+   "avgSentenceWords": 38,
+   "faqs": [],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "lawn",
+     "weight": 41
+    },
+    {
+     "term": "inch",
+     "weight": 24
+    },
+    {
+     "term": "mower",
+     "weight": 21
+    },
+    {
+     "term": "zero turn",
+     "weight": 18
+    },
+    {
+     "term": "acres",
+     "weight": 15
+    },
+    {
+     "term": "hour",
+     "weight": 15
+    },
+    {
+     "term": "inch zero",
+     "weight": 15
+    },
+    {
+     "term": "lawn tractor",
+     "weight": 14
+    },
+    {
+     "term": "mowing",
+     "weight": 13
+    },
+    {
+     "term": "calculator",
+     "weight": 13
+    },
+    {
+     "term": "mow",
+     "weight": 13
+    },
+    {
+     "term": "lawn mowing",
+     "weight": 12
+    },
+    {
+     "term": "zero",
+     "weight": 12
+    },
+    {
+     "term": "turn",
+     "weight": 12
+    },
+    {
+     "term": "inch lawn",
+     "weight": 12
+    },
+    {
+     "term": "size",
+     "weight": 11
+    },
+    {
+     "term": "minutes",
+     "weight": 11
+    },
+    {
+     "term": "tractor",
+     "weight": 9
+    },
+    {
+     "term": "share",
+     "weight": 8
+    },
+    {
+     "term": "average lawn",
+     "weight": 8
+    },
+    {
+     "term": "push mower",
+     "weight": 8
+    },
+    {
+     "term": "long",
+     "weight": 7
+    },
+    {
+     "term": "take",
+     "weight": 7
+    },
+    {
+     "term": "mowing calculator",
+     "weight": 6
+    },
+    {
+     "term": "lawn size",
+     "weight": 6
+    },
+    {
+     "term": "pace",
+     "weight": 6
+    },
+    {
+     "term": "average",
+     "weight": 6
+    },
+    {
+     "term": "push",
+     "weight": 6
+    },
+    {
+     "term": "inch push",
+     "weight": 6
+    },
+    {
+     "term": "estimate",
+     "weight": 5
+    }
+   ],
+   "claims": [],
+   "schemaTypes": [
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 4,
+   "lists": 2,
+   "images": 2,
+   "videos": 0,
+   "calculatorInputs": [
+    "Mower Width",
+    "Mowing Speed",
+    "Acres (optional)",
+    "Mower Width",
+    "Mowing Speed",
+    "Hectares (optional)"
+   ],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": 34,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": true,
+    "reset": false
+   },
+   "content": {
+    "formula": false,
+    "examples": false,
+    "stepByStep": false,
+    "costEstimate": true,
+    "chart": false,
+    "definitions": false,
+    "tips": true
+   },
+   "eeat": {
+    "author": "Joe Sexton",
+    "published": "2018-04-06",
+    "modified": "2023-02-12T18:39:45+00:00",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 119,
+    "adNetworks": [
+     "gpt",
+     "adthrive"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": true
+   },
+   "links": {
+    "internal": 45,
+    "external": 13,
+    "contentInternal": 21,
+    "contentExternal": 7,
+    "internalAnchors": [
+     "calculate acreage",
+     "below",
+     "Add This to Your Site",
+     "Lawn Mowing Calculator",
+     "How to Estimate the Time to Mow a Lawn",
+     "Size of the Lawn",
+     "Size of the Mower",
+     "How Fast Can You Mow",
+     "Lawn Conditions",
+     "Average Lawn Mowing Time",
+     "Average Lawn Mowing Pace",
+     "Full bio",
+     "Find how large your lawn is in acres",
+     "grass seed calculator",
+     "sod calculator",
+     "Gravel Calculator",
+     "Gravel Driveway Calculator",
+     "Soil Calculator",
+     "Mulch Calculator",
+     "Paver Calculator and Price Estimator"
+    ],
+    "internalSample": [
+     "https://www.inchcalculator.com/acreage-calculator/",
+     "https://www.inchcalculator.com/lawn-mowing-calculator/#idx_how_calculator_works",
+     "https://www.inchcalculator.com/widgets/w/mowing/",
+     "https://www.inchcalculator.com/lawn-mowing-calculator/#idx_page_heading",
+     "https://www.inchcalculator.com/lawn-mowing-calculator/#idx_how_to_estimate_the_time_to_mow_a_lawn",
+     "https://www.inchcalculator.com/lawn-mowing-calculator/#idx_size_of_the_lawn",
+     "https://www.inchcalculator.com/lawn-mowing-calculator/#idx_size_of_the_mower",
+     "https://www.inchcalculator.com/lawn-mowing-calculator/#idx_how_fast_can_you_mow",
+     "https://www.inchcalculator.com/lawn-mowing-calculator/#idx_lawn_conditions",
+     "https://www.inchcalculator.com/lawn-mowing-calculator/#idx_average_lawn_mowing_time",
+     "https://www.inchcalculator.com/lawn-mowing-calculator/#idx_average_lawn_mowing_pace",
+     "https://www.inchcalculator.com/author/joe-sexton/",
+     "https://www.inchcalculator.com/lawn-mowing-calculator/",
+     "https://www.inchcalculator.com/grass-seed-calculator/",
+     "https://www.inchcalculator.com/sod-calculator/",
+     "https://www.inchcalculator.com/gravel-calculator/",
+     "https://www.inchcalculator.com/gravel-driveway-calculator/",
+     "https://www.inchcalculator.com/soil-calculator/",
+     "https://www.inchcalculator.com/mulch-calculator/",
+     "https://www.inchcalculator.com/paver-calculator/",
+     "https://www.inchcalculator.com/lawn-landscaping-calculators/"
+    ],
+    "externalSample": [
+     "https://www.facebook.com/share.php?u=https%3A%2F%2Fwww.inchcalculator.com%2Flawn-mowing-calculator%2F",
+     "https://twitter.com/share?url=https%3A%2F%2Fwww.inchcalculator.com%2Flawn-mowing-calculator%2F",
+     "https://www.pinterest.com/pin/create/bookmarklet/?url=https%3A%2F%2Fwww.inchcalculator.com%2Flawn-mowing-calculator%2F",
+     "https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.inchcalculator.com%2Flawn-mowing-calculator%2F",
+     "https://twitter.com/share?url=https%3A%2F%2Fwww.inchcalculator.com%2Flawn-mowing-calculator%2F&text=Lawn+Mowing+Calculator",
+     "https://www.pinterest.com/pin/create/bookmarklet/?url=https%3A%2F%2Fwww.inchcalculator.com%2Flawn-mowing-calculator%2F&text=Lawn+Mowing+Calculator",
+     "https://www.google.com/preferences/source?q=inchcalculator.com"
+    ]
+   },
+   "pageType": "tool",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://www.calculate.co.nz/acres-per-hour-calculator.php": [
+   "unreachable (fetch failed)"
+  ],
+  "https://sprayers101.com/productivity-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://calculator.academy/acres-per-hour-mowing-calculator/": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

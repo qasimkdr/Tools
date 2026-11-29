@@ -1,0 +1,165 @@
+{
+ "keywords": {
+  "subwoofer case calculator": {
+   "fetchedAt": "2026-11-29T07:48:28.341Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 1300,
+   "fileKd": 13,
+   "fileIntent": "I",
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://www.mtx.com/library-subwoofer-box-calculator",
+     "domain": "www.mtx.com",
+     "title": "Subwoofer Box Volume Calculator | MTX Audio",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://www.cmuse.org/?p=71553",
+     "domain": "www.cmuse.org",
+     "title": "Subwoofer Box Dimensions Calculator",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://omnicalculator.com/other/speaker-box",
+     "domain": "omnicalculator.com",
+     "title": "Speaker box calculator",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://www.ajdesigner.com/subwoofer/",
+     "domain": "www.ajdesigner.com",
+     "title": "Subwoofer Box Enclosure Comparison Calculator",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://www.vcalc.com/wiki/subwoofer-enclosure-volume",
+     "domain": "www.vcalc.com",
+     "title": "subwoofer enclosure volume",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://audiointensity.com/blogs/car-subwoofer-enclosures/how-to-use-a-subwoofer-box-calculator-for-perfect-enclosure-design",
+     "domain": "audiointensity.com",
+     "title": "What Size Box Does My Subwoofer Need?",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://americanbassusa.com/pages/subwoofer-box-calculator",
+     "domain": "americanbassusa.com",
+     "title": "subwoofer box calculator",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://www.the12volt.com/caraudio/boxcalcs.asp",
+     "domain": "www.the12volt.com",
+     "title": "the12volt.com box calcs",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://audiointensity.com/pages/subwoofer-box-suite",
+     "domain": "audiointensity.com",
+     "title": "Audio Intensity Free Enclosure Tools",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://carscounsel.com/calculators/subwoofer-enclosure-volume-calculator/",
+     "domain": "carscounsel.com",
+     "title": "subwoofer enclosure volume calculator",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "subwoofer-case-calculator",
+ "page": "subwoofer-case-calculator",
+ "category": "science",
+ "name": "Subwoofer Case Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T07:48:28.341Z",
+ "topCompetitors": [
+  {
+   "domain": "audiointensity.com",
+   "bestRank": 6,
+   "keywords": 2,
+   "urls": [
+    "https://audiointensity.com/blogs/car-subwoofer-enclosures/how-to-use-a-subwoofer-box-calculator-for-perfect-enclosure-design",
+    "https://audiointensity.com/pages/subwoofer-box-suite"
+   ]
+  },
+  {
+   "domain": "cmuse.org",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://www.cmuse.org/?p=71553"
+   ]
+  },
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://omnicalculator.com/other/speaker-box"
+   ]
+  },
+  {
+   "domain": "ajdesigner.com",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://www.ajdesigner.com/subwoofer/"
+   ]
+  },
+  {
+   "domain": "vcalc.com",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://www.vcalc.com/wiki/subwoofer-enclosure-volume"
+   ]
+  },
+  {
+   "domain": "americanbassusa.com",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://americanbassusa.com/pages/subwoofer-box-calculator"
+   ]
+  },
+  {
+   "domain": "the12volt.com",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://www.the12volt.com/caraudio/boxcalcs.asp"
+   ]
+  },
+  {
+   "domain": "carscounsel.com",
+   "bestRank": 10,
+   "keywords": 1,
+   "urls": [
+    "https://carscounsel.com/calculators/subwoofer-enclosure-volume-calculator/"
+   ]
+  }
+ ]
+}

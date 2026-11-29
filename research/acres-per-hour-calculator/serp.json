@@ -1,0 +1,173 @@
+{
+ "keywords": {
+  "acres per hour calculator": {
+   "fetchedAt": "2026-11-29T07:48:28.380Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 1000,
+   "fileKd": 9,
+   "fileIntent": "I",
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://www.omnicalculator.com/biology/acres-per-hour",
+     "domain": "www.omnicalculator.com",
+     "title": "acres per hour",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://www.calculate.co.nz/acres-per-hour-calculator.php",
+     "domain": "www.calculate.co.nz",
+     "title": "Acres per Hour Calculator",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://acresperhour.gitbook.io/acresperhour-docs",
+     "domain": "acresperhour.gitbook.io",
+     "title": "Acres Per hour calculator",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://www.calculator.uk.com/agriculture-farming/acres-per-hour-calculator",
+     "domain": "www.calculator.uk.com",
+     "title": "Agriculture & Farming",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://sprayers101.com/productivity-calculator/",
+     "domain": "sprayers101.com",
+     "title": "Productivity Calculator",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://totalcalchub.com/us/home-improvement/acres-per-hour-calculator",
+     "domain": "totalcalchub.com",
+     "title": "Acres Per Hour Calculator",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://calculator.academy/acres-per-hour-mowing-calculator/",
+     "domain": "calculator.academy",
+     "title": "acres per hour mowing calculator",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://www.inchcalculator.com/lawn-mowing-calculator",
+     "domain": "www.inchcalculator.com",
+     "title": "Lawn Mowing Calculator",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://sourcetable.com/calculate/how-to-calculate-acres-per-hour",
+     "domain": "sourcetable.com",
+     "title": "how to calculate acres per hour",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://calculator.academy/bush-hog-acres-per-hour-calculator/",
+     "domain": "calculator.academy",
+     "title": "bush hog acres per hour calculator",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "acres-per-hour-calculator",
+ "page": "acres-per-hour-calculator",
+ "category": "construction",
+ "name": "Acres Per Hour Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T07:48:28.381Z",
+ "topCompetitors": [
+  {
+   "domain": "calculator.academy",
+   "bestRank": 7,
+   "keywords": 2,
+   "urls": [
+    "https://calculator.academy/acres-per-hour-mowing-calculator/",
+    "https://calculator.academy/bush-hog-acres-per-hour-calculator/"
+   ]
+  },
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://www.omnicalculator.com/biology/acres-per-hour"
+   ]
+  },
+  {
+   "domain": "calculate.co.nz",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://www.calculate.co.nz/acres-per-hour-calculator.php"
+   ]
+  },
+  {
+   "domain": "gitbook.io",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://acresperhour.gitbook.io/acresperhour-docs"
+   ]
+  },
+  {
+   "domain": "uk.com",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://www.calculator.uk.com/agriculture-farming/acres-per-hour-calculator"
+   ]
+  },
+  {
+   "domain": "sprayers101.com",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://sprayers101.com/productivity-calculator/"
+   ]
+  },
+  {
+   "domain": "totalcalchub.com",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://totalcalchub.com/us/home-improvement/acres-per-hour-calculator"
+   ]
+  },
+  {
+   "domain": "inchcalculator.com",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://www.inchcalculator.com/lawn-mowing-calculator"
+   ]
+  },
+  {
+   "domain": "sourcetable.com",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://sourcetable.com/calculate/how-to-calculate-acres-per-hour"
+   ]
+  }
+ ]
+}

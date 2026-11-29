@@ -1,0 +1,20 @@
+{
+ "pages": {},
+ "failed": {
+  "https://www.mtx.com/library-subwoofer-box-calculator": [
+   "unreachable (fetch failed)"
+  ],
+  "https://omnicalculator.com/other/speaker-box": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.ajdesigner.com/subwoofer/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://carscounsel.com/calculators/subwoofer-enclosure-volume-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.the12volt.com/caraudio/boxcalcs.asp": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

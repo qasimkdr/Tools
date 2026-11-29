@@ -1,0 +1,20 @@
+{
+ "pages": {},
+ "failed": {
+  "https://omnicalculator.com/other/kd": [
+   "unreachable (fetch failed)"
+  ],
+  "https://calculator.academy/kd-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://miniwebtool.com/k-d-ratio-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://best-calculators.com/tools/kd-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://mathcheck.net/calculators/kd-ratio-calculator": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

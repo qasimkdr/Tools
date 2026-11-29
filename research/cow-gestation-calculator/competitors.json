@@ -1,0 +1,20 @@
+{
+ "pages": {},
+ "failed": {
+  "https://omnicalculator.com/biology/cow-gestation": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.farmbrite.com/post/cow-gestation-calculator": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.calculate.co.nz/cow-gestation-calculator.php": [
+   "unreachable (fetch failed)"
+  ],
+  "https://calculator.academy/cow-gestation-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://best-calculators.com/education-academic/cow-gestation-calculator/": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

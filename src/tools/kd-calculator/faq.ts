@@ -1,0 +1,9 @@
+export const faq = [
+  { q: "How do you calculate K/D ratio?", a: "Divide your total kills by your total deaths. 150 kills and 120 deaths is 150 ÷ 120 = 1.25. A K/D above 1 means you get more kills than you die; below 1 means you die more often than you get kills." },
+  { q: "What is KDA and how is it different from K/D?", a: "KDA adds assists: (kills + assists) ÷ deaths. It's common in MOBAs and team shooters where helping a teammate get a kill matters. Some games count an assist as half a kill, (kills + assists ÷ 2) ÷ deaths; the calculator offers both." },
+  { q: "What is a good K/D ratio?", a: "A K/D of 1.0 means you're trading evenly. Above 1 means you win more fights than you lose. What counts as good depends heavily on the game, mode and skill-based matchmaking, so compare yourself with players in the same mode." },
+  { q: "How many kills do I need to raise my K/D?", a: "Without dying, you need target × deaths − kills more kills. With 40 kills and 20 deaths, reaching 2.5 takes 2.5 × 20 − 40 = 10 more kills in a row. If you average 15 kills and 5 deaths per match (a 3.0 match K/D), it takes ceil((2.5 × 20 − 40) ÷ (15 − 2.5 × 5)) = 4 matches." },
+  { q: "What is my K/D if I have zero deaths?", a: "Mathematically it's undefined (you can't divide by zero). Games show it differently: some display your kill count, some show 'perfect' or N/A. Once you die once, the ratio becomes your kills ÷ 1." },
+  { q: "Why does my K/D barely move?", a: "The more games you've played, the more kills and deaths are in the totals, so one great match changes the ratio very little. Your recent per-match K/D tells you more about current form." },
+  { q: "Does K/D matter?", a: "It's a quick measure of fighting efficiency, but it ignores objectives, healing, support and teamwork, which win many modes. Win rate and objective stats give a fuller picture." },
+];

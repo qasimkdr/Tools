@@ -1,0 +1,183 @@
+{
+ "keywords": {
+  "cattle gestation calculator": {
+   "fetchedAt": "2026-11-29T07:48:28.475Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 6600,
+   "fileKd": 23,
+   "fileIntent": "I",
+   "semrushCompetitor": {
+    "position": 20,
+    "url": "www.omnicalculator.com/biology/cow-gestation"
+   },
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://omnicalculator.com/biology/cow-gestation",
+     "domain": "omnicalculator.com",
+     "title": "Cow gestation calculator",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://www.calculatorsoup.com/calculators/health/gestation-calculator.php",
+     "domain": "www.calculatorsoup.com",
+     "title": "gestation calculator",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://www.farmbrite.com/post/cow-gestation-calculator",
+     "domain": "www.farmbrite.com",
+     "title": "cow gestation calculator",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://www.calculate.co.nz/cow-gestation-calculator.php",
+     "domain": "www.calculate.co.nz",
+     "title": "Cow Gestation Calculator NZ",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://cattlerange.com/pages/help/gestation-calculator",
+     "domain": "cattlerange.com",
+     "title": "Gestation Calculator",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://herdwatch.com/en-ie/?p=7972",
+     "domain": "herdwatch.com",
+     "title": "Cow Gestation and Calving Calculator",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://calculator.academy/cow-gestation-calculator/",
+     "domain": "calculator.academy",
+     "title": "cow gestation calculator",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://thefreerangelife.com/cattle-gestation-calculator/",
+     "domain": "thefreerangelife.com",
+     "title": "cattle gestation calculator",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://best-calculators.com/education-academic/cow-gestation-calculator/",
+     "domain": "best-calculators.com",
+     "title": "Cow Gestation Calculator - Calving Date by Breed",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://calculators.sg/cow-gestation-calculator",
+     "domain": "calculators.sg",
+     "title": "Cow Gestation Calculator",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "cow-gestation-calculator",
+ "page": "cow-gestation-calculator",
+ "category": "everyday",
+ "name": "Cow Gestation Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T07:48:28.476Z",
+ "topCompetitors": [
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://omnicalculator.com/biology/cow-gestation"
+   ]
+  },
+  {
+   "domain": "calculatorsoup.com",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://www.calculatorsoup.com/calculators/health/gestation-calculator.php"
+   ]
+  },
+  {
+   "domain": "farmbrite.com",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://www.farmbrite.com/post/cow-gestation-calculator"
+   ]
+  },
+  {
+   "domain": "calculate.co.nz",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://www.calculate.co.nz/cow-gestation-calculator.php"
+   ]
+  },
+  {
+   "domain": "cattlerange.com",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://cattlerange.com/pages/help/gestation-calculator"
+   ]
+  },
+  {
+   "domain": "herdwatch.com",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://herdwatch.com/en-ie/?p=7972"
+   ]
+  },
+  {
+   "domain": "calculator.academy",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://calculator.academy/cow-gestation-calculator/"
+   ]
+  },
+  {
+   "domain": "thefreerangelife.com",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://thefreerangelife.com/cattle-gestation-calculator/"
+   ]
+  },
+  {
+   "domain": "best-calculators.com",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://best-calculators.com/education-academic/cow-gestation-calculator/"
+   ]
+  },
+  {
+   "domain": "calculators.sg",
+   "bestRank": 10,
+   "keywords": 1,
+   "urls": [
+    "https://calculators.sg/cow-gestation-calculator"
+   ]
+  }
+ ]
+}

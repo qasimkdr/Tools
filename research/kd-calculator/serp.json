@@ -1,0 +1,173 @@
+{
+ "keywords": {
+  "kd calculator": {
+   "fetchedAt": "2026-11-29T07:48:28.424Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 1600,
+   "fileKd": 13,
+   "fileIntent": "C",
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://calculator.academy/kd-calculator/",
+     "domain": "calculator.academy",
+     "title": "kd calculator",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://totalcalchub.com/us/gaming-osrs/kd-calculator",
+     "domain": "totalcalchub.com",
+     "title": "kd calculator",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://miniwebtool.com/k-d-ratio-calculator/",
+     "domain": "miniwebtool.com",
+     "title": "k d ratio calculator",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://omnicalculator.com/other/kd",
+     "domain": "omnicalculator.com",
+     "title": "KD calculator",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://best-calculators.com/tools/kd-calculator/",
+     "domain": "best-calculators.com",
+     "title": "Kd Calculator - Kills, Deaths, and KDA",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://www.thetechedvocate.org/how-to-calculate-kd/",
+     "domain": "www.thetechedvocate.org",
+     "title": "How to calculate KD",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://mathcheck.net/calculators/kd-ratio-calculator",
+     "domain": "mathcheck.net",
+     "title": "kd ratio calculator",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://everycalculators.com/kd-calculator.html",
+     "domain": "everycalculators.com",
+     "title": "K/D Calculator",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://everycalculators.com/kd-calculator-r6.html",
+     "domain": "everycalculators.com",
+     "title": "R6 KD Calculator",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://tool.teamzlab.com/gaming/kd-ratio-calculator/",
+     "domain": "tool.teamzlab.com",
+     "title": "KD Ratio Calculator",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "kd-calculator",
+ "page": "kd-calculator",
+ "category": "everyday",
+ "name": "Kd Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T07:48:28.424Z",
+ "topCompetitors": [
+  {
+   "domain": "everycalculators.com",
+   "bestRank": 8,
+   "keywords": 2,
+   "urls": [
+    "https://everycalculators.com/kd-calculator.html",
+    "https://everycalculators.com/kd-calculator-r6.html"
+   ]
+  },
+  {
+   "domain": "calculator.academy",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://calculator.academy/kd-calculator/"
+   ]
+  },
+  {
+   "domain": "totalcalchub.com",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://totalcalchub.com/us/gaming-osrs/kd-calculator"
+   ]
+  },
+  {
+   "domain": "miniwebtool.com",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://miniwebtool.com/k-d-ratio-calculator/"
+   ]
+  },
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://omnicalculator.com/other/kd"
+   ]
+  },
+  {
+   "domain": "best-calculators.com",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://best-calculators.com/tools/kd-calculator/"
+   ]
+  },
+  {
+   "domain": "thetechedvocate.org",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://www.thetechedvocate.org/how-to-calculate-kd/"
+   ]
+  },
+  {
+   "domain": "mathcheck.net",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://mathcheck.net/calculators/kd-ratio-calculator"
+   ]
+  },
+  {
+   "domain": "teamzlab.com",
+   "bestRank": 10,
+   "keywords": 1,
+   "urls": [
+    "https://tool.teamzlab.com/gaming/kd-ratio-calculator/"
+   ]
+  }
+ ]
+}
