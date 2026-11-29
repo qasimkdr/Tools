@@ -6,6 +6,7 @@
     "dev": "next dev",
     "prebuild": "node scripts/publish-scheduled.mjs && node scripts/check-schedule.mjs",
     "build": "next build",
+    "postbuild": "node scripts/publish-sitemap-copy.mjs",
     "start": "npx serve out",
     "lint": "node scripts/publish-scheduled.mjs && rm -rf .next/types && tsc --noEmit",
     "schedule": "node scripts/schedule.mjs",

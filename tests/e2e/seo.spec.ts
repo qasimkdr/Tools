@@ -73,3 +73,13 @@ test("all internal links resolve (no 404s)", async ({ page, request }) => {
   }
   for (const href of seen) expect((await request.get(href)).status(), href).toBe(200);
 });
+
+test("sitemap-v2.xml is served, identical to sitemap.xml, and both are in robots.txt", async ({ request }) => {
+  const a = await request.get("/sitemap.xml"), b = await request.get("/sitemap-v2.xml"), r = await request.get("/robots.txt");
+  expect(a.status()).toBe(200);
+  expect(b.status()).toBe(200);
+  expect(await b.text()).toBe(await a.text());
+  const robots = await r.text();
+  expect(robots).toContain("Sitemap: https://mathico.xyz/sitemap.xml");
+  expect(robots).toContain("Sitemap: https://mathico.xyz/sitemap-v2.xml");
+});
