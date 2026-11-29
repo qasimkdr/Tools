@@ -9,7 +9,7 @@ Generated 2026-11-29 by scripts/seo/gaps.mjs from 1 inspected competitor page(s)
 | Share / copy link | omnicalculator.com | ✓ |
 | Step-by-step | omnicalculator.com | ✓ |
 | Cost estimate | omnicalculator.com | ✓ |
-| Calculator inputs | most: 0 | 11 ✓ |
+| Calculator inputs | most: 0 | 15 ✓ |
 
 ## Content sections (H2/H3)
 
@@ -18,7 +18,7 @@ Generated 2026-11-29 by scripts/seo/gaps.mjs from 1 inspected competitor page(s)
 - ✓ Cake pricing calculator _(www.omnicalculator.com)_
 - ✓ How much does a cake cost? _(www.omnicalculator.com)_
 - ✓ How to price cakes? _(www.omnicalculator.com)_
-- ✗ How to develop pricing strategy for cakes? _(www.omnicalculator.com)_
+- ✓ How to develop pricing strategy for cakes? _(www.omnicalculator.com)_
 - ✓ How to price a wedding cake? _(www.omnicalculator.com)_
 - ✓ How much does it cost to bake a cheesecake? _(www.omnicalculator.com)_
 
@@ -26,7 +26,7 @@ Generated 2026-11-29 by scripts/seo/gaps.mjs from 1 inspected competitor page(s)
 
 - ✓ How much does a cake cost? _(www.omnicalculator.com)_
 - ✓ How to price cakes? _(www.omnicalculator.com)_
-- ✗ How to develop pricing strategy for cakes? _(www.omnicalculator.com)_
+- ✓ How to develop pricing strategy for cakes? _(www.omnicalculator.com)_
 - ✓ How to price a wedding cake? _(www.omnicalculator.com)_
 - ✓ How much does it cost to bake a cheesecake? _(www.omnicalculator.com)_
 - ✓ So, how much does a cake cost in total and what to include in the price? _(www.omnicalculator.com)_

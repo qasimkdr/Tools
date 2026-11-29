@@ -32,7 +32,9 @@ live tool get `status: "covered"` + note (non-negotiable 9). Example: `future-va
 npm run roadmap:overlap -- slug-a slug-b slug-c slug-d slug-e
 # 1. SERP: WebSearch each primary keyword (standard mode), write results in order to a text file, then:
 npm run seo:record-text -- <file.txt>          # format: "## slug|keyword" then "title|url" lines (scripts/seo/record-text.mjs)
-# 2. Competitors (run in background; many hosts are blocked here, note which):
+# 2. Competitors (run in background; many hosts are blocked here, note which). For every blocked page, run extended
+#    WebSearch on that tool's/similar calculators' inputs and outputs; the feature matrix must list ALL competitor features
+#    and the tool must build them (skips only with a written reason). Owner, 2026-11-29.
 npm run seo:scrape -- --slug <slug> --urls u1,u2,u3,u4   # then: npm run seo:report -- --slug <slug>
 # 3. Verify every formula/figure from primary sources (IRS, CDC, NIST, manufacturer docs). irs.gov is reachable with curl.
 #    Write pure libs in src/lib/, test them with `npx -y tsx -e '...'` against hand-computed values.

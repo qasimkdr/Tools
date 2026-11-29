@@ -6,9 +6,9 @@ export default function Content() {
     <>
       <h2 id="how-to-use">How to use the cake pricing calculator</h2>
       <ol>
-        <li>Enter what this cake costs you in materials: ingredients, decorations and the box or board.</li>
-        <li>Add overhead as a percentage of materials, your hours and hourly wage, and any delivery charge.</li>
-        <li>Choose markup or margin and your profit percentage, then pick the pan size to see servings and the price per slice.</li>
+        <li>Enter your ingredient cost as a total, or itemize it: package price, package size and the amount the recipe uses for each ingredient.</li>
+        <li>Add decorations, packaging, overhead, your hours and hourly wage, and delivery (base fee, miles × your rate) plus any setup fee.</li>
+        <li>Choose markup or margin and your profit percentage, then pick the pan size, or list tier sizes for a tiered cake, to see servings and the price per slice.</li>
       </ol>
 
       <h2 id="formula">Cake pricing formula</h2>

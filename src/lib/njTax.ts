@@ -49,3 +49,15 @@ export function njIncomeTax(i: NjIn) {
   const tax = belowThreshold ? 0 : t.tax;
   return { ex, propPaid, propDed, taxable, belowThreshold, tax, rows: t.rows, marginal: belowThreshold ? 0 : t.marginal, effective: i.income > 0 ? tax / i.income : 0 };
 }
+
+/** Employee payroll contributions, 2026: TDI 0.19% + FLI 0.23% on wages up to $171,100; UI/WF/SWF 0.425% up to $44,800. */
+export const PAYROLL_2026 = { tdi: 0.0019, fli: 0.0023, diBase: 171100, ui: 0.00425, uiBase: 44800 } as const;
+export function njPayroll(wages: number) {
+  const w = Math.max(0, wages), P = PAYROLL_2026;
+  const tdi = Math.min(w, P.diBase) * P.tdi, fli = Math.min(w, P.diBase) * P.fli, ui = Math.min(w, P.uiBase) * P.ui;
+  return { tdi, fli, ui, total: tdi + fli + ui };
+}
+/** NJ Earned Income Tax Credit = 40% of the federal EITC (tax year 2025, NJ Division of Taxation). */
+export const NJ_EITC_RATE = 0.4;
+/** NJ gross income from wages: only 401(k) elective deferrals are excluded; 403(b) and 457 deferrals stay taxable in NJ. */
+export const njGrossFromWages = (wages: number, k401: number, other: number) => Math.max(0, wages - Math.max(0, k401)) + Math.max(0, other);

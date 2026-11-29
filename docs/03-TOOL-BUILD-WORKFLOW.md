@@ -43,10 +43,13 @@ You get: primary keyword, volume, KD, all merged keywords (≤40), competitor UR
 
    Include calculator modes (e.g. "solve for X"), extra inputs (gates, openings, slopes), unit systems, result extras
    (cost, materials, schedules, charts), actions (copy, share, print, download), and content topics/sections.
+   **Blocked competitor pages (common here):** don't stop at SERP snippets. Run extended WebSearch queries such as
+   "<keyword> calculator inputs <competitor>" and "<keyword> calculator features pace/terrain/…" to read the inputs, modes and
+   outputs of the blocked tools and of 5+ other ranking calculators, and add every feature found to the matrix (owner, 2026-11-29).
 2. **Build all relevant items.** Skip only with a written reason: irrelevant to the intent, generic filler essay
    ("why you need a fence"), data we can't verify from a primary source (never invent numbers to match a feature),
    or unsafe advice.
-3. **Then add extras** nobody has that searchers want: answers to PAA/related questions, edge cases, reverse modes,
+3. **Then add extras only where they help searchers** (owner: "only if required, so we perform better"), not for padding: answers to PAA/related questions, edge cases, reverse modes,
    comparison tables, planning timelines, worked examples with the tool's own numbers, printable charts.
 4. After building: `SHOW_SCHEDULED=1 npm run build && npm run seo:gaps -- --slugs <slugs>` writes
    `research/<slug>/gaps.md` (competitor features/sections/FAQs vs our built page). The text matching is heuristic:

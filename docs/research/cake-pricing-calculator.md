@@ -21,6 +21,17 @@
 | Cheesecake cost FAQ | omni | skip: no verifiable price data |
 | Extras | — | markup vs margin explainer, markup table with margins, servings-by-pan table, per-tier advice, cottage-food note |
 
+## Gap pass 2026-11-29 (owner: cover every competitor feature)
+Extra research: extended WebSearch over more competitor calculators (blocked hosts' features read from search results).
+
+| Feature | Who has it | Ours |
+|---|---|---|
+| Itemized ingredients from package prices | menubly, bakeprofit, omni ("ingredient calculator") | built (up to 15 rows, URL-saved) |
+| Delivery by mileage | omni, calcugo | built: base fee + miles × user's rate (no dated IRS rate) |
+| Setup fee for tiered cakes | menucostcalculator guide | built |
+| Tiered cakes | some | built: tier sizes → total servings |
+| Complexity / rush multipliers | one tool | skip: arbitrary multipliers with no basis; labor hours capture complexity |
+
 ## Test cases
 | Input | Expected |
 |---|---|

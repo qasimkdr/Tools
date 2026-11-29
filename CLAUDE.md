@@ -89,7 +89,9 @@ Rows with status `hold` are policy-sensitive: never build without the owner's OK
    `docs/research/<slug>.md`. The tool must cover ALL relevant competitor features, then add extra ones that searchers
    want (more detail than any competitor). Verify with `npm run seo:gaps -- --slugs <slugs>` after building; every ✗ is
    built or logged as skipped with a reason (irrelevant, filler essay, unverifiable data, unsafe). Never copy their text,
-   never invent data to match a feature. Word count is NOT a target (owner, 2026-11-26): fewer words than competitors is
+   never invent data to match a feature. When the crawler can't open a competitor (blocked host), use extended WebSearch
+   to list that tool's and 5+ similar calculators' inputs/outputs, and build those too (owner, 2026-11-29: "cover all the
+   features our competitors have; add extra ones only if required to perform better"). Word count is NOT a target (owner, 2026-11-26): fewer words than competitors is
    fine; match their features and topics, never pad. Details: `docs/03-TOOL-BUILD-WORKFLOW.md` Step 2.5.
 13. Environment (owner, 2026-11): the owner DECLINED allowlisting `mathico.xyz` and `pacompendium.com`: don't ask again; ask the
    owner for screenshots of live pages/Search Console instead. Never print or commit the Netlify build-hook URL (secret).

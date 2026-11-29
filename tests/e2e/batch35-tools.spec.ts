@@ -69,3 +69,35 @@ test("Substitution: 2x+3y=12, x−y=1 → (3, 2); 3×3 → (1, 2, 3); no solutio
   await page.goto("/substitution-calculator/" + q({ e1: "2x + 3y" }));
   await expect(page.getByTestId("result")).toContainText("exactly one = sign");
 });
+
+// Feature-parity additions (2026-11-29)
+test("Rucking extras: pace 20:00 = 3 mph; elevation 400 ft over 4 mi = 1.9% → 538 kcal; weekly plan", async ({ page }) => {
+  await page.goto("/rucking-calorie-calculator/?pace=20:00&sp=9");
+  await expect(page.getByTestId("kcal")).toHaveText("331 kcal");
+  await page.goto("/rucking-calorie-calculator/?by=dist&d=4&gm=elev&el=400");
+  await expect(page.getByTestId("kcal")).toHaveText("538 kcal");
+  await expect(page.getByTestId("result")).toContainText("1.9%");
+  await page.goto("/rucking-calorie-calculator/");
+  await expect(page.getByTestId("weekly")).toContainText("992 kcal a week");
+});
+
+test("NJ extras: 401(k) excluded, 403(b) taxed, payroll $505.40, EITC 40%, per paycheck", async ({ page }) => {
+  await page.goto("/new-jersey-tax-calculator/?inc=90000&k4=10000");
+  await expect(page.getByTestId("steps")).toContainText("$2,906.05");
+  await page.goto("/new-jersey-tax-calculator/?inc=90000&k3=10000");
+  await expect(page.getByTestId("steps")).toContainText("$3,543.05");
+  await page.goto("/new-jersey-tax-calculator/");
+  await expect(page.getByTestId("payroll")).toHaveText("$505.40");
+  await expect(page.getByTestId("paycheck")).toContainText("Take-home pay");
+  await page.goto("/new-jersey-tax-calculator/?inc=20000&eitc=2000");
+  await expect(page.getByTestId("eitc")).toHaveText("−$800");
+});
+
+test("Cake extras: itemized ingredients $11.70; tiers 6-8-10 = 51 party servings; mileage delivery", async ({ page }) => {
+  await page.goto("/cake-pricing-calculator/?im=items");
+  await expect(page.getByTestId("itemtotal")).toHaveText("$11.70");
+  await page.goto("/cake-pricing-calculator/?tiers=6,8,10");
+  await expect(page.getByTestId("steps")).toContainText("≈ 51");
+  await page.goto("/cake-pricing-calculator/?mi=20&mr=0.5&setup=10");
+  await expect(page.getByTestId("cost")).toHaveText("$133.00");
+});

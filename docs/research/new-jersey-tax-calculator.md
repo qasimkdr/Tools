@@ -30,6 +30,19 @@
 | NJ payroll UI/DI/FLI | timetrex, smartasset | skip: 2026 rates not verifiable here |
 | Extras | — | filing-threshold logic, step-by-step bracket math, both bracket tables side by side, "what's left out" list |
 
+## Gap pass 2026-11-29 (owner: cover every competitor feature)
+Extra research: extended WebSearch over more competitor calculators (blocked hosts' features read from search results).
+
+| Feature | Who has it | Ours |
+|---|---|---|
+| Pay frequency + per-paycheck breakdown | SmartAsset, paycheck clones | built (weekly/biweekly/semimonthly/monthly table) |
+| Pre-tax 401(k) | SmartAsset-style tools | built: excluded from NJ and federal (nj.gov njit5) |
+| 403(b)/457 | — | extra: federal-only exclusion, still NJ-taxable (nj.gov njit5) |
+| NJ TDI / FLI / UI deductions | SmartAsset, timetrex, paycheck tools | built: 0.19% + 0.23% to $171,100; 0.425% to $44,800 (2026, ≥2 sources) |
+| NJ EITC | — | built: 40% of entered federal EITC (nj.gov howmucheitc) |
+| Health premiums / HSA pre-tax | paycheck clones | skip: NJ treatment of Section 125 premiums not verified |
+| NJ Child Tax Credit, pension exclusion | — | skip: amounts not verified here; stated on page |
+
 ## Test cases
 | Input | Expected |
 |---|---|

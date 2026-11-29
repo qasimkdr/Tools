@@ -6,9 +6,9 @@ export default function Content() {
     <>
       <h2 id="how-to-use">How to use the New Jersey tax calculator</h2>
       <ol>
-        <li>Pick your filing status and enter your yearly New Jersey gross income. For wages, start from W-2 box 16 (state wages), then add other NJ-taxable income such as interest or business profit.</li>
+        <li>Pick your filing status and enter your yearly gross wages, any other NJ-taxable income (interest, business, rental), and your 401(k) and 403(b)/457 contributions. Only 401(k) deferrals are excluded from NJ income.</li>
         <li>Add your exemptions: people 65 or older, blind or disabled, veterans, dependents and dependents in college.</li>
-        <li>Enter property tax paid on your home, or the rent you paid if you rent. Then read your NJ tax, the bracket-by-bracket working and, if you like, federal tax, FICA and take-home pay.</li>
+        <li>Enter property tax paid on your home, or the rent you paid if you rent, and your federal EITC if you get one. Then read your NJ tax, the bracket-by-bracket working, NJ payroll deductions and, if you like, federal tax, FICA and take-home pay per paycheck.</li>
       </ol>
 
       <h2 id="formula">How New Jersey income tax is calculated</h2>
@@ -46,10 +46,20 @@ export default function Content() {
         <li><strong>Property tax:</strong> up to $15,000 of property tax on your main home, or 18% of rent for tenants.</li>
       </ul>
 
+      <h2 id="payroll">New Jersey payroll deductions (2026)</h2>
+      <table>
+        <thead><tr><th>Deduction</th><th>Employee rate</th><th>On wages up to</th></tr></thead>
+        <tbody>
+          <tr><td>Temporary Disability Insurance (TDI)</td><td>0.19%</td><td>$171,100 (max $325.09)</td></tr>
+          <tr><td>Family Leave Insurance (FLI)</td><td>0.23%</td><td>$171,100 (max $393.53)</td></tr>
+          <tr><td>Unemployment + workforce funds</td><td>0.425%</td><td>$44,800 (max $190.40)</td></tr>
+        </tbody>
+      </table>
+
       <h2 id="not-included">What this estimate leaves out</h2>
       <ul>
-        <li>Credits that reduce tax after it is calculated, such as New Jersey&apos;s Earned Income Tax Credit, Child Tax Credit and credit for taxes paid to other states (common for people who work in New York or Pennsylvania).</li>
-        <li>Retirement income exclusions for older residents, and the employee payroll contributions for unemployment, disability and family leave insurance.</li>
+        <li>The NJ Child Tax Credit and the credit for taxes paid to other states (common for people who work in New York or Pennsylvania). The NJ Earned Income Tax Credit is included if you enter your federal EITC.</li>
+        <li>Retirement income exclusions for older residents, and pre-tax health premiums.</li>
         <li>The federal part assumes wages only and the 2026 standard deduction. For withholding per paycheck, use the <Link href="/paycheck-calculator/">paycheck calculator</Link>.</li>
       </ul>
       <p>See your full federal picture with the <Link href="/income-tax-calculator/">federal income tax calculator</Link>, check eligibility limits with the <Link href="/modified-adjusted-gross-income-calculator/">MAGI calculator</Link>, plan business taxes with the <Link href="/llc-tax-calculator/">LLC tax calculator</Link>, or price extra hours with the <Link href="/overtime-calculator/">overtime calculator</Link>. More <Link href="/category/finance/">finance calculators</Link>.</p>

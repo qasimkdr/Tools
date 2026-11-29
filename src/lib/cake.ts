@@ -21,3 +21,16 @@ export function servings(shape: Shape, a: number, b: number, heightIn = 4) {
   const area = topArea(shape, a, b), h = heightIn / 4;
   return { area, wedding: Math.floor((area / WEDDING_SQIN) * h), party: Math.floor((area / PARTY_SQIN) * h) };
 }
+
+/** Ingredient line cost from a package: price × (amount used ÷ package size), same unit for both. */
+export const lineCost = (pkgPrice: number, pkgSize: number, used: number) => (pkgSize > 0 ? pkgPrice * (used / pkgSize) : 0);
+export type Line = { name: string; price: number; size: number; used: number };
+/** URL-safe list: "name~price~size~used" rows joined by "|". */
+export function parseLines(s: string): Line[] {
+  return s.split("|").filter(Boolean).slice(0, 15).map((r) => { const [name = "", p = "", z = "", u = ""] = r.split("~"); return { name, price: Number(p) || 0, size: Number(z) || 0, used: Number(u) || 0 }; });
+}
+export const serializeLines = (l: Line[]) => l.map((x) => [x.name.replace(/[~|]/g, " "), x.price || "", x.size || "", x.used || ""].join("~")).join("|");
+/** Servings of a tiered cake: sum over tiers (all the same shape and height). */
+export function tierServings(shape: Shape, sizes: number[], heightIn = 4) {
+  return sizes.reduce((a, d) => { const s = servings(shape, d, d, heightIn); return { wedding: a.wedding + s.wedding, party: a.party + s.party }; }, { wedding: 0, party: 0 });
+}

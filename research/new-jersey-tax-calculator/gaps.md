@@ -8,7 +8,7 @@ No competitor page could be inspected. Use SERP snippets and the brief; note tha
 
 | Feature | Competitors with it | Ours |
 |---|---|---|
-| Calculator inputs | most: 0 | 11 ✓ |
+| Calculator inputs | most: 0 | 16 ✓ |
 
 ## Decision log (fill in)
 

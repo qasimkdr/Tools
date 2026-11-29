@@ -7,8 +7,9 @@ export default function Content() {
       <h2 id="how-to-use">How to use the rucking calorie calculator</h2>
       <ol>
         <li>Choose Imperial or Metric units, then enter your body weight and the weight of your pack (water, plates and the bag itself).</li>
-        <li>Enter your walking speed and the uphill grade (0% for flat ground, or your treadmill incline).</li>
-        <li>Pick the terrain, then enter how long or how far you&apos;ll ruck. The result shows total calories, calories per hour and per mile, and how much extra the pack adds.</li>
+        <li>Enter your walking speed, or your pace in minutes per mile (km), and the uphill grade (0% for flat ground, or your treadmill incline).</li>
+        <li>Pick the terrain, then enter how long or how far you&apos;ll ruck. In distance mode you can enter the route&apos;s elevation gain instead of a grade: 400 ft over 4 miles is an average grade of 1.9%.</li>
+        <li>Read total calories, calories per hour and per mile, how much extra the pack adds, and a weekly total for your planned number of rucks.</li>
       </ol>
 
       <h2 id="formula">The Pandolf equation</h2>

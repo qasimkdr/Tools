@@ -31,6 +31,19 @@ downhill term (Santee correction not verified → downhill not modeled, grade li
 1. Full working of the three Pandolf terms with the user's numbers. 2. Pack-weight × grade table and speed chart.
 3. Unloaded comparison so the pack's real effect is visible. 4. Honest limits (underprediction, no downhill). 5. Units toggle that converts values; shareable URL.
 
+## Gap pass 2026-11-29 (owner: cover every competitor feature)
+Extra research: extended WebSearch over more competitor calculators (blocked hosts' features read from search results).
+
+| Feature | Who has it | Ours |
+|---|---|---|
+| Pace (min/mile) input | several (traincalc, getrucky, calculator-online) | built (overrides speed) |
+| Elevation gain/loss | one tool | built: elevation gain → average grade (distance mode); loss skipped (no verified downhill term) |
+| Terrain list incl. gravel/grass/snow | traincalc, others | partly: only the 5 published Pandolf factors; gravel/grass/snow multipliers seen are non-standard → skipped |
+| Age, sex, heart rate inputs | some | skip: the Pandolf equation doesn't use them; HR/MET methods need unverified coefficients |
+| MET / HR comparison | one tool | skip: Compendium MET values not reachable/verifiable |
+| Break time, hydration estimate | some | skip: no primary source for hydration figures; break time = shorter duration |
+| Weekly totals | — | extra: rucks per week → weekly kcal, extra vs walking, distance |
+
 ## Test cases (hand-verified with tsx)
 | Input | Expected |
 |---|---|
