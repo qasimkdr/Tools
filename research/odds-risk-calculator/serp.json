@@ -1,0 +1,166 @@
+{
+ "keywords": {
+  "odds risk calculator": {
+   "fetchedAt": "2026-11-29T17:06:57.242Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 1000,
+   "fileKd": 13,
+   "fileIntent": "I",
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://www.mathstat.dal.ca/~hcwang/Teaching/Phar2012/RR.OR.pdf",
+     "domain": "www.mathstat.dal.ca",
+     "title": "Relative risk and odds ratio",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://condor.depaul.edu/dallbrit/extra/psy422/psy422-2002spring/myjs/odds.html",
+     "domain": "condor.depaul.edu",
+     "title": "Odds Ratio and log Odds Ratio",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK431098/",
+     "domain": "www.ncbi.nlm.nih.gov",
+     "title": "Odds ratio (StatPearls)",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://www-users.york.ac.uk/~mb55/msc/applbio/week8/relodds_text.pdf",
+     "domain": "www-users.york.ac.uk",
+     "title": "relative odds",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://sites.pitt.edu/~weeks/odds_ratio.html",
+     "domain": "sites.pitt.edu",
+     "title": "Odds Ratios and Relative Risks",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://www.medcalc.org/en/calc/relative_risk.php",
+     "domain": "www.medcalc.org",
+     "title": "Relative risk calculator",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://www.medcalc.org/en/calc/odds_ratio.php",
+     "domain": "www.medcalc.org",
+     "title": "Odds ratio calculator",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://support.sas.com/documentation/cdl/en/statug/63962/HTML/default/statug_freq_a0000000565.htm",
+     "domain": "support.sas.com",
+     "title": "Odds Ratio and Relative Risks for 2 x 2 Tables",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://www.omnicalculator.com/statistics/odds-ratio",
+     "domain": "www.omnicalculator.com",
+     "title": "Odds ratio calculator",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://www.omnicalculator.com/statistics/relative-risk",
+     "domain": "www.omnicalculator.com",
+     "title": "Relative risk calculator",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "odds-risk-calculator",
+ "page": "odds-risk-calculator",
+ "category": "math",
+ "name": "Odds Risk Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T17:06:57.243Z",
+ "topCompetitors": [
+  {
+   "domain": "medcalc.org",
+   "bestRank": 6,
+   "keywords": 2,
+   "urls": [
+    "https://www.medcalc.org/en/calc/relative_risk.php",
+    "https://www.medcalc.org/en/calc/odds_ratio.php"
+   ]
+  },
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 9,
+   "keywords": 2,
+   "urls": [
+    "https://www.omnicalculator.com/statistics/odds-ratio",
+    "https://www.omnicalculator.com/statistics/relative-risk"
+   ]
+  },
+  {
+   "domain": "dal.ca",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://www.mathstat.dal.ca/~hcwang/Teaching/Phar2012/RR.OR.pdf"
+   ]
+  },
+  {
+   "domain": "depaul.edu",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://condor.depaul.edu/dallbrit/extra/psy422/psy422-2002spring/myjs/odds.html"
+   ]
+  },
+  {
+   "domain": "nih.gov",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK431098/"
+   ]
+  },
+  {
+   "domain": "york.ac.uk",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://www-users.york.ac.uk/~mb55/msc/applbio/week8/relodds_text.pdf"
+   ]
+  },
+  {
+   "domain": "pitt.edu",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://sites.pitt.edu/~weeks/odds_ratio.html"
+   ]
+  },
+  {
+   "domain": "sas.com",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://support.sas.com/documentation/cdl/en/statug/63962/HTML/default/statug_freq_a0000000565.htm"
+   ]
+  }
+ ]
+}

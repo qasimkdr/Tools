@@ -1,0 +1,17 @@
+{
+ "pages": {},
+ "failed": {
+  "https://www.medcalc.org/en/calc/relative_risk.php": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.medcalc.org/en/calc/odds_ratio.php": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.omnicalculator.com/statistics/odds-ratio": [
+   "HTTP 404"
+  ],
+  "https://sites.pitt.edu/~weeks/odds_ratio.html": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

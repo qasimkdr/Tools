@@ -1,0 +1,180 @@
+{
+ "keywords": {
+  "pond calculator": {
+   "fetchedAt": "2026-11-29T17:06:57.179Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 1000,
+   "fileKd": 13,
+   "fileIntent": "I",
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://www.allpondsolutions.co.uk/pages/pond-liner-size-calculator",
+     "domain": "www.allpondsolutions.co.uk",
+     "title": "Pond Liner Size Calculator",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://webbsonline.com/Article/how-to-measure-pond-liner",
+     "domain": "webbsonline.com",
+     "title": "how to measure pond liner",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://www.homedit.com/calculators/pond-calculator",
+     "domain": "www.homedit.com",
+     "title": "Calculator: How Much Pond Liner You Need",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://www.omnicalculator.com/construction/pond",
+     "domain": "www.omnicalculator.com",
+     "title": "Pond calculator",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://www.angi.com/articles/pond-liner-calculator.htm",
+     "domain": "www.angi.com",
+     "title": "Pond Liner Calculator",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://miniwebtool.com/pond-volume-liner-calculator/",
+     "domain": "miniwebtool.com",
+     "title": "pond volume liner calculator",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://www.thinkfish.co.uk/calculators/pondlinercalc",
+     "domain": "www.thinkfish.co.uk",
+     "title": "Pond Liner Size Calculator",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://thepondguy.com/learning-center/pond-liner-calculator-guide",
+     "domain": "thepondguy.com",
+     "title": "pond liner calculator guide",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://support.aquascapeinc.com/hc/en-us/articles/48506883591444-Liner-Size-required-for-a-pond",
+     "domain": "support.aquascapeinc.com",
+     "title": "Liner Size required for a pond",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://totalcalchub.com/us/home-improvement/pond-liner-calculator",
+     "domain": "totalcalchub.com",
+     "title": "pond liner calculator",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "pond-calculator",
+ "page": "pond-calculator",
+ "category": "construction",
+ "name": "Pond Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T17:06:57.180Z",
+ "topCompetitors": [
+  {
+   "domain": "allpondsolutions.co.uk",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://www.allpondsolutions.co.uk/pages/pond-liner-size-calculator"
+   ]
+  },
+  {
+   "domain": "webbsonline.com",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://webbsonline.com/Article/how-to-measure-pond-liner"
+   ]
+  },
+  {
+   "domain": "homedit.com",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://www.homedit.com/calculators/pond-calculator"
+   ]
+  },
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://www.omnicalculator.com/construction/pond"
+   ]
+  },
+  {
+   "domain": "angi.com",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://www.angi.com/articles/pond-liner-calculator.htm"
+   ]
+  },
+  {
+   "domain": "miniwebtool.com",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://miniwebtool.com/pond-volume-liner-calculator/"
+   ]
+  },
+  {
+   "domain": "thinkfish.co.uk",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://www.thinkfish.co.uk/calculators/pondlinercalc"
+   ]
+  },
+  {
+   "domain": "thepondguy.com",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://thepondguy.com/learning-center/pond-liner-calculator-guide"
+   ]
+  },
+  {
+   "domain": "aquascapeinc.com",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://support.aquascapeinc.com/hc/en-us/articles/48506883591444-Liner-Size-required-for-a-pond"
+   ]
+  },
+  {
+   "domain": "totalcalchub.com",
+   "bestRank": 10,
+   "keywords": 1,
+   "urls": [
+    "https://totalcalchub.com/us/home-improvement/pond-liner-calculator"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+export const faq = [
+  { q: "How do I calculate pond volume in gallons?", a: "Multiply length × width × average depth in feet to get cubic feet, then × 7.48 for US gallons. For a round pond use π/4 × diameter² × depth; for an oval, π/4 × length × width × depth. A 10 × 8 × 3 ft pond holds 240 cu ft, about 1,795 gallons." },
+  { q: "What size pond liner do I need?", a: "Liner length = pond length + 2 × maximum depth + 2 × overlap, and the same for width. For a 10 × 8 ft pond, 3 ft deep, with 2 ft overlap: 10 + 6 + 4 = 20 ft by 8 + 6 + 4 = 18 ft. Round up to the next size sold." },
+  { q: "How much liner overlap do I need?", a: "Enough to anchor the edge under stones or soil; many guides use about 1 to 2 feet (30–60 cm) per side. Some calculations leave overlap out, so add it yourself if a chart doesn't." },
+  { q: "Why use average depth for volume but maximum depth for the liner?", a: "Shelves and sloping sides hold less water than a box, so average depth gives a more realistic volume. The liner must still reach the deepest point and come back up, so it's sized from the maximum depth." },
+  { q: "What size pump do I need for my pond?", a: "Divide the volume by how often you want all the water to pass through the pump and filter. Turning a 1,800-gallon pond over every 2 hours needs about 900 gallons per hour at the height you'll lift the water. Fish ponds and filters may need faster turnover; follow your filter maker's advice." },
+  { q: "How much does pond water weigh?", a: "About 8.34 lb per US gallon (1 kg per liter), so 1,800 gallons weighs roughly 15,000 lb. That matters for raised ponds and liners on slopes." },
+  { q: "How do I measure an irregular pond?", a: "Use the box method: measure the longest length and the widest width as if the pond were a rectangle, plus the maximum depth. Use the oval option for a closer volume estimate, and the box measurements for the liner." },
+];

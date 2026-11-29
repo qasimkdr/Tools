@@ -1,0 +1,338 @@
+{
+ "pages": {
+  "https://www.omnicalculator.com/construction/pond": {
+   "url": "https://www.omnicalculator.com/construction/pond",
+   "finalUrl": "https://www.omnicalculator.com/construction/pond",
+   "mode": "offline-parse",
+   "domain": "www.omnicalculator.com",
+   "fetchedAt": "2026-11-29T17:07:22.932Z",
+   "title": "Pond Calculator",
+   "metaDescription": "Need to estimate how much water you'll need to fill a pond and what size of pond liner to get for your pond? Try our pond calculator now to answer those questions.",
+   "canonical": "https://www.omnicalculator.com/construction/pond",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Pond Calculator"
+   ],
+   "h2": [
+    "Building a backyard fish pond",
+    "How to use our pond calculator for your pond size calculations?",
+    "How do I build a pond with a liner and pond liner underlay?",
+    "How to install a pond liner?",
+    "How do I calculate how much pond liner I need?",
+    "How do I calculate pond volume?",
+    "FAQs"
+   ],
+   "h3": [
+    "How do I calculate pond size in liters?",
+    "How do I calculate gallons in a pond that is 2 meters in diameter?",
+    "How do I hide the pond liner?",
+    "What pond liner should I use?",
+    "How do I build a pond with a pre-formed liner?",
+    "How long will a pond liner last?"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Pond Calculator"
+    },
+    {
+     "level": 2,
+     "text": "Building a backyard fish pond"
+    },
+    {
+     "level": 2,
+     "text": "How to use our pond calculator for your pond size calculations?"
+    },
+    {
+     "level": 2,
+     "text": "How do I build a pond with a liner and pond liner underlay?"
+    },
+    {
+     "level": 2,
+     "text": "How to install a pond liner?"
+    },
+    {
+     "level": 2,
+     "text": "How do I calculate how much pond liner I need?"
+    },
+    {
+     "level": 2,
+     "text": "How do I calculate pond volume?"
+    },
+    {
+     "level": 2,
+     "text": "FAQs"
+    },
+    {
+     "level": 3,
+     "text": "How do I calculate pond size in liters?"
+    },
+    {
+     "level": 3,
+     "text": "How do I calculate gallons in a pond that is 2 meters in diameter?"
+    },
+    {
+     "level": 3,
+     "text": "How do I hide the pond liner?"
+    },
+    {
+     "level": 3,
+     "text": "What pond liner should I use?"
+    },
+    {
+     "level": 3,
+     "text": "How do I build a pond with a pre-formed liner?"
+    },
+    {
+     "level": 3,
+     "text": "How long will a pond liner last?"
+    },
+    {
+     "level": 3,
+     "text": "Related calculators"
+    }
+   ],
+   "wordCount": 2151,
+   "avgSentenceWords": 20,
+   "faqs": [
+    "How do I calculate pond size in liters?",
+    "How do I calculate gallons in a pond that is 2 meters in diameter?",
+    "How do I hide the pond liner?",
+    "What pond liner should I use?",
+    "How do I build a pond with a pre-formed liner?",
+    "How long will a pond liner last?",
+    "How to use our pond calculator for your pond size calculations?",
+    "How do I build a pond with a liner and pond liner underlay?",
+    "How to install a pond liner?",
+    "How do I calculate how much pond liner I need?",
+    "How do I calculate pond volume?"
+   ],
+   "faqSchemaCount": 6,
+   "topics": [
+    {
+     "term": "pond",
+     "weight": 147
+    },
+    {
+     "term": "liner",
+     "weight": 69
+    },
+    {
+     "term": "pond liner",
+     "weight": 62
+    },
+    {
+     "term": "calculator",
+     "weight": 26
+    },
+    {
+     "term": "volume",
+     "weight": 20
+    },
+    {
+     "term": "area",
+     "weight": 18
+    },
+    {
+     "term": "water",
+     "weight": 18
+    },
+    {
+     "term": "calculate",
+     "weight": 18
+    },
+    {
+     "term": "need",
+     "weight": 17
+    },
+    {
+     "term": "size",
+     "weight": 16
+    },
+    {
+     "term": "width",
+     "weight": 15
+    },
+    {
+     "term": "pond size",
+     "weight": 15
+    },
+    {
+     "term": "depth",
+     "weight": 14
+    },
+    {
+     "term": "gallons",
+     "weight": 12
+    },
+    {
+     "term": "fish",
+     "weight": 11
+    },
+    {
+     "term": "rocks",
+     "weight": 11
+    },
+    {
+     "term": "length",
+     "weight": 10
+    },
+    {
+     "term": "pond calculator",
+     "weight": 9
+    },
+    {
+     "term": "pond volume",
+     "weight": 9
+    },
+    {
+     "term": "underlayment",
+     "weight": 9
+    },
+    {
+     "term": "liner underlay",
+     "weight": 9
+    },
+    {
+     "term": "underlay",
+     "weight": 9
+    },
+    {
+     "term": "pond liners",
+     "weight": 9
+    },
+    {
+     "term": "pre formed",
+     "weight": 9
+    },
+    {
+     "term": "overlap",
+     "weight": 8
+    },
+    {
+     "term": "material",
+     "weight": 8
+    },
+    {
+     "term": "have",
+     "weight": 8
+    },
+    {
+     "term": "bottom",
+     "weight": 8
+    },
+    {
+     "term": "underlayment material",
+     "weight": 8
+    },
+    {
+     "term": "fish pond",
+     "weight": 8
+    }
+   ],
+   "claims": [
+    "You need your pond to be at least around 2 feet (60 cm) deep, especially if you want to keep fish in them.",
+    "Excavate to a depth of around 3 inches (8 cm) deeper than your intended depth to accommodate the thickness of the pond liner underlayment and lining materials.",
+    "If you measured your pond dimensions in meters, you can calculate the gallons in your pond by multiplying your calculated volume by 264.172 gallons per cubic meter.",
+    "Finally, multiply this volume by 1000 to determine the pond size in liters.",
+    "To calculate how many gallons your 0.6-meter deep 2-meter round pond can hold: Take the area covered by your pond (area = π × (2 m)² / 4 = 3.141 m²).",
+    "Multiply this by your pond's depth to obtain its volume (volume = 3.141 m² × 0.6 m = 1.884 m³).",
+    "Measure the depth of your pre-formed liner and excavate to that depth plus 2-3 more inches to accommodate its overlap around the perimeter of the pond.",
+    "Pond liners last a long time, even longer than 20 years."
+   ],
+   "schemaTypes": [
+    "Article",
+    "FAQPage"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 0,
+   "lists": 6,
+   "images": 4,
+   "videos": 0,
+   "calculatorInputs": [
+    "Pond shape"
+   ],
+   "selectOptionsSample": "select rectangle oval round triangle",
+   "unitToggle": false,
+   "wordsBeforeTool": 4,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": true,
+    "examples": false,
+    "stepByStep": true,
+    "costEstimate": true,
+    "chart": false,
+    "definitions": false,
+    "tips": true
+   },
+   "eeat": {
+    "author": "Kenneth Alambra",
+    "published": "2021-05-23T12:53:33.883Z",
+    "modified": "2026-07-28T01:08:40.246Z",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 1076,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": false
+   },
+   "links": {
+    "internal": 24,
+    "external": 1,
+    "contentInternal": 8,
+    "contentExternal": 1,
+    "internalAnchors": [
+     "pool calculator",
+     "gallons-per-minute calculator",
+     "aquarium calculator",
+     "aquarium glass thickness calculator",
+     "sand calculator",
+     "water soluble fertilizer calculator",
+     "Stone Weight Calculator",
+     "Board and Batten Calculator"
+    ],
+    "internalSample": [
+     "https://www.omnicalculator.com/construction/pool",
+     "https://www.omnicalculator.com/construction/gallons-per-minute",
+     "https://www.omnicalculator.com/other/aquarium-volume",
+     "https://www.omnicalculator.com/other/aquarium-glass-thickness",
+     "https://www.omnicalculator.com/construction/sand",
+     "https://www.omnicalculator.com/biology/water-soluble-fertilizer",
+     "https://www.omnicalculator.com/construction/stone",
+     "https://www.omnicalculator.com/construction/board-and-batten"
+    ],
+    "externalSample": [
+     "https://google.com/preferences/source?q=omnicalculator.com"
+    ]
+   },
+   "pageType": "tool (JS-rendered; inputs not parsed)",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://www.homedit.com/calculators/pond-calculator": [
+   "unreachable (fetch failed)"
+  ],
+  "https://miniwebtool.com/pond-volume-liner-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://thepondguy.com/learning-center/pond-liner-calculator-guide": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

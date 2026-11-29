@@ -1,0 +1,309 @@
+{
+ "pages": {
+  "https://www.omnicalculator.com/construction/insulation": {
+   "url": "https://www.omnicalculator.com/construction/insulation",
+   "finalUrl": "https://www.omnicalculator.com/construction/insulation",
+   "mode": "offline-parse",
+   "domain": "www.omnicalculator.com",
+   "fetchedAt": "2026-11-29T17:07:00.105Z",
+   "title": "Insulation Calculator",
+   "metaDescription": "This insulation calculator will help you determine the R-value of a selected material at a given thickness or the total R-Value of an entire barrier or wall made of different layers of materials at their respective thicknesses.",
+   "canonical": "https://www.omnicalculator.com/construction/insulation",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Insulation Calculator"
+   ],
+   "h2": [
+    "What is insulation and how much insulation do you need?",
+    "What is R-value?",
+    "How to calculate the R-Value of a barrier",
+    "Understanding insulation R-Values",
+    "FAQs"
+   ],
+   "h3": [
+    "How does insulation limits heat transfer?",
+    "What is the R-value in insulation?",
+    "What is the R-value of 6-inch dense-pack fiberglass insulation?",
+    "What affects the R-value of insulation?",
+    "How can I insulate a garage door?"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Insulation Calculator"
+    },
+    {
+     "level": 2,
+     "text": "What is insulation and how much insulation do you need?"
+    },
+    {
+     "level": 2,
+     "text": "What is R-value?"
+    },
+    {
+     "level": 2,
+     "text": "How to calculate the R-Value of a barrier"
+    },
+    {
+     "level": 2,
+     "text": "Understanding insulation R-Values"
+    },
+    {
+     "level": 2,
+     "text": "FAQs"
+    },
+    {
+     "level": 3,
+     "text": "How does insulation limits heat transfer?"
+    },
+    {
+     "level": 3,
+     "text": "What is the R-value in insulation?"
+    },
+    {
+     "level": 3,
+     "text": "What is the R-value of 6-inch dense-pack fiberglass insulation?"
+    },
+    {
+     "level": 3,
+     "text": "What affects the R-value of insulation?"
+    },
+    {
+     "level": 3,
+     "text": "How can I insulate a garage door?"
+    },
+    {
+     "level": 3,
+     "text": "Related calculators"
+    }
+   ],
+   "wordCount": 1772,
+   "avgSentenceWords": 24,
+   "faqs": [
+    "How does insulation limits heat transfer?",
+    "What is the R-value in insulation?",
+    "What is the R-value of 6-inch dense-pack fiberglass insulation?",
+    "What affects the R-value of insulation?",
+    "How can I insulate a garage door?",
+    "What is R-value?",
+    "What is the R-value of a given wall?",
+    "How much insulation do I need?",
+    "How to calculate the R-value (total R-Value) of any wall insulation material, attic insulation, or barrier?",
+    "What is insulation and how much insulation do you need?"
+   ],
+   "faqSchemaCount": 5,
+   "topics": [
+    {
+     "term": "value",
+     "weight": 54
+    },
+    {
+     "term": "insulation",
+     "weight": 43
+    },
+    {
+     "term": "material",
+     "weight": 19
+    },
+    {
+     "term": "total",
+     "weight": 16
+    },
+    {
+     "term": "heat",
+     "weight": 16
+    },
+    {
+     "term": "calculator",
+     "weight": 13
+    },
+    {
+     "term": "thickness",
+     "weight": 13
+    },
+    {
+     "term": "values",
+     "weight": 13
+    },
+    {
+     "term": "wall",
+     "weight": 12
+    },
+    {
+     "term": "materials",
+     "weight": 11
+    },
+    {
+     "term": "inch",
+     "weight": 10
+    },
+    {
+     "term": "barrier",
+     "weight": 9
+    },
+    {
+     "term": "board",
+     "weight": 9
+    },
+    {
+     "term": "foam",
+     "weight": 9
+    },
+    {
+     "term": "loose fill",
+     "weight": 9
+    },
+    {
+     "term": "fiberglass",
+     "weight": 8
+    },
+    {
+     "term": "insulation calculator",
+     "weight": 8
+    },
+    {
+     "term": "wall insulation",
+     "weight": 8
+    },
+    {
+     "term": "heat flow",
+     "weight": 8
+    },
+    {
+     "term": "layer",
+     "weight": 7
+    },
+    {
+     "term": "given",
+     "weight": 6
+    },
+    {
+     "term": "attic insulation",
+     "weight": 6
+    },
+    {
+     "term": "air",
+     "weight": 6
+    },
+    {
+     "term": "thermal",
+     "weight": 6
+    },
+    {
+     "term": "flow",
+     "weight": 6
+    },
+    {
+     "term": "house",
+     "weight": 6
+    },
+    {
+     "term": "heat transfer",
+     "weight": 6
+    },
+    {
+     "term": "btu",
+     "weight": 6
+    },
+    {
+     "term": "loose",
+     "weight": 6
+    },
+    {
+     "term": "fill",
+     "weight": 6
+    }
+   ],
+   "claims": [],
+   "schemaTypes": [
+    "Article",
+    "FAQPage"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 1,
+   "lists": 3,
+   "images": 2,
+   "videos": 0,
+   "calculatorInputs": [
+    "Layer material",
+    "Layer material"
+   ],
+   "selectOptionsSample": "select acoustic ceiling tile aerogel air space air-entrained concrete asbestos cement board brick (90 pcf) carpet and fibrous pad cedar logs cellulose (dense pack) cellulose (loose fill) cement board cement mortar ceramic tile cmu (concrete masonry unit hollow blocks) common brick (120 pcf) cork boa",
+   "unitToggle": true,
+   "wordsBeforeTool": 4,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": true,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": true,
+    "tips": true
+   },
+   "eeat": {
+    "author": "Kenneth Alambra",
+    "published": "2020-04-09T02:45:14.443Z",
+    "modified": "2026-07-29T12:35:55.523Z",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 695,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": false
+   },
+   "links": {
+    "internal": 23,
+    "external": 1,
+    "contentInternal": 7,
+    "contentExternal": 1,
+    "internalAnchors": [
+     "heat loss calculator",
+     "weight of snow on your roof",
+     "heat transfer coefficient calculator",
+     "air conditioner room size calculator",
+     "passive house savings calculator",
+     "Stone Weight Calculator",
+     "Board and Batten Calculator"
+    ],
+    "internalSample": [
+     "https://www.omnicalculator.com/construction/heat-loss",
+     "https://www.omnicalculator.com/construction/snow-load",
+     "https://www.omnicalculator.com/physics/heat-transfer-coefficient",
+     "https://www.omnicalculator.com/construction/air-conditioner-room-size",
+     "https://www.omnicalculator.com/ecology/passive-house",
+     "https://www.omnicalculator.com/construction/stone",
+     "https://www.omnicalculator.com/construction/board-and-batten"
+    ],
+    "externalSample": [
+     "https://google.com/preferences/source?q=omnicalculator.com"
+    ]
+   },
+   "pageType": "tool + guide",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://www.inchcalculator.com/blown-in-insulation-calculator/": [
+   "HTTP 404"
+  ],
+  "https://www.calculator.net/insulation-calculator.html": [
+   "HTTP 404"
+  ]
+ }
+}

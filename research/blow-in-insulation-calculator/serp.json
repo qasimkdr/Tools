@@ -1,0 +1,180 @@
+{
+ "keywords": {
+  "blow in insulation calculator": {
+   "fetchedAt": "2026-11-29T17:06:57.055Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 1000,
+   "fileKd": 14,
+   "fileIntent": "I",
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://www.omnicalculator.com/construction/insulation",
+     "domain": "www.omnicalculator.com",
+     "title": "Insulation calculator",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://www.inchcalculator.com/blown-in-insulation-calculator/",
+     "domain": "www.inchcalculator.com",
+     "title": "Blown-in insulation calculator",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://www.lowes.com/n/calculators/insulation-calculator",
+     "domain": "www.lowes.com",
+     "title": "Blown in insulation calculator",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://www.homedepot.com/c/insulation_calculator",
+     "domain": "www.homedepot.com",
+     "title": "Insulation calculator",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://www.calculator.net/insulation-calculator.html",
+     "domain": "www.calculator.net",
+     "title": "Attic insulation calculator",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://www.energystar.gov/saveathome/seal_insulate/identify-problems-you-want-fix/diy-checks-inspections/insulation-r-values",
+     "domain": "www.energystar.gov",
+     "title": "Insulation R-values",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://www.energy.gov/energysaver/insulation",
+     "domain": "www.energy.gov",
+     "title": "Insulation",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://web.ornl.gov/sci/buildings/tools/insulation/r-value/existing/",
+     "domain": "web.ornl.gov",
+     "title": "Adding insulation to an existing house",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://www.calculator.academy/blown-in-insulation-calculator/",
+     "domain": "www.calculator.academy",
+     "title": "Blown insulation calculator",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://www.angi.com/articles/blown-in-insulation-calculator.htm",
+     "domain": "www.angi.com",
+     "title": "Blow-in insulation",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "blow-in-insulation-calculator",
+ "page": "blow-in-insulation-calculator",
+ "category": "construction",
+ "name": "Blow In Insulation Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T17:06:57.055Z",
+ "topCompetitors": [
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://www.omnicalculator.com/construction/insulation"
+   ]
+  },
+  {
+   "domain": "inchcalculator.com",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://www.inchcalculator.com/blown-in-insulation-calculator/"
+   ]
+  },
+  {
+   "domain": "lowes.com",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://www.lowes.com/n/calculators/insulation-calculator"
+   ]
+  },
+  {
+   "domain": "homedepot.com",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://www.homedepot.com/c/insulation_calculator"
+   ]
+  },
+  {
+   "domain": "calculator.net",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://www.calculator.net/insulation-calculator.html"
+   ]
+  },
+  {
+   "domain": "energystar.gov",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://www.energystar.gov/saveathome/seal_insulate/identify-problems-you-want-fix/diy-checks-inspections/insulation-r-values"
+   ]
+  },
+  {
+   "domain": "energy.gov",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://www.energy.gov/energysaver/insulation"
+   ]
+  },
+  {
+   "domain": "ornl.gov",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://web.ornl.gov/sci/buildings/tools/insulation/r-value/existing/"
+   ]
+  },
+  {
+   "domain": "calculator.academy",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://www.calculator.academy/blown-in-insulation-calculator/"
+   ]
+  },
+  {
+   "domain": "angi.com",
+   "bestRank": 10,
+   "keywords": 1,
+   "urls": [
+    "https://www.angi.com/articles/blown-in-insulation-calculator.htm"
+   ]
+  }
+ ]
+}

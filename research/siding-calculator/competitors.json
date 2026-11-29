@@ -1,0 +1,621 @@
+{
+ "pages": {
+  "https://www.omnicalculator.com/construction/siding": {
+   "url": "https://www.omnicalculator.com/construction/siding",
+   "finalUrl": "https://www.omnicalculator.com/construction/siding",
+   "mode": "offline-parse",
+   "domain": "www.omnicalculator.com",
+   "fetchedAt": "2026-11-29T17:07:10.610Z",
+   "title": "Siding Calculator",
+   "metaDescription": "This siding calculator finds the square footage and cost of siding for your house.",
+   "canonical": "https://www.omnicalculator.com/construction/siding",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Siding Calculator"
+   ],
+   "h2": [
+    "How to measure for siding?",
+    "How much siding do I need?",
+    "How much does siding cost?",
+    "Estimate the siding cost: an example",
+    "Types of siding"
+   ],
+   "h3": [],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Siding Calculator"
+    },
+    {
+     "level": 2,
+     "text": "How to measure for siding?"
+    },
+    {
+     "level": 2,
+     "text": "How much siding do I need?"
+    },
+    {
+     "level": 2,
+     "text": "How much does siding cost?"
+    },
+    {
+     "level": 2,
+     "text": "Estimate the siding cost: an example"
+    },
+    {
+     "level": 2,
+     "text": "Types of siding"
+    },
+    {
+     "level": 3,
+     "text": "Related calculators"
+    }
+   ],
+   "wordCount": 1412,
+   "avgSentenceWords": 20,
+   "faqs": [
+    "How to measure for siding?",
+    "How much siding do I need?",
+    "How much does siding cost?"
+   ],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "siding",
+     "weight": 47
+    },
+    {
+     "term": "calculator",
+     "weight": 16
+    },
+    {
+     "term": "area",
+     "weight": 16
+    },
+    {
+     "term": "price",
+     "weight": 14
+    },
+    {
+     "term": "siding calculator",
+     "weight": 14
+    },
+    {
+     "term": "need",
+     "weight": 11
+    },
+    {
+     "term": "unit price",
+     "weight": 11
+    },
+    {
+     "term": "total",
+     "weight": 10
+    },
+    {
+     "term": "cost",
+     "weight": 9
+    },
+    {
+     "term": "unit",
+     "weight": 8
+    },
+    {
+     "term": "height",
+     "weight": 7
+    },
+    {
+     "term": "width",
+     "weight": 7
+    },
+    {
+     "term": "door",
+     "weight": 7
+    },
+    {
+     "term": "windows",
+     "weight": 7
+    },
+    {
+     "term": "openings",
+     "weight": 7
+    },
+    {
+     "term": "material",
+     "weight": 7
+    },
+    {
+     "term": "number",
+     "weight": 6
+    },
+    {
+     "term": "waste",
+     "weight": 6
+    },
+    {
+     "term": "waste factor",
+     "weight": 6
+    },
+    {
+     "term": "vinyl",
+     "weight": 6
+    },
+    {
+     "term": "much",
+     "weight": 6
+    },
+    {
+     "term": "estimate",
+     "weight": 6
+    },
+    {
+     "term": "siding cost",
+     "weight": 6
+    },
+    {
+     "term": "it's",
+     "weight": 6
+    },
+    {
+     "term": "them",
+     "weight": 6
+    },
+    {
+     "term": "wall",
+     "weight": 6
+    },
+    {
+     "term": "total area",
+     "weight": 6
+    },
+    {
+     "term": "factor",
+     "weight": 5
+    },
+    {
+     "term": "you're",
+     "weight": 5
+    },
+    {
+     "term": "house",
+     "weight": 5
+    }
+   ],
+   "claims": [
+    "Siding is typically sold in squares – units of area measuring 100 100 square feet.",
+    "The total cost of siding material is equal to € 1 , ⁣ 944 €1,944.",
+    "Brick siding is undoubtedly the most durable option – such siding can withstand over 100 years of exposure to bad weather, such as rain or extremely low temperatures."
+   ],
+   "schemaTypes": [
+    "Article"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 0,
+   "lists": 6,
+   "images": 0,
+   "videos": 0,
+   "calculatorInputs": [],
+   "selectOptionsSample": "",
+   "unitToggle": true,
+   "wordsBeforeTool": null,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": true,
+    "costEstimate": true,
+    "chart": false,
+    "definitions": false,
+    "tips": false
+   },
+   "eeat": {
+    "author": "Bogna Szyk",
+    "published": "2018-12-09T17:27:56.992Z",
+    "modified": "2026-08-14T16:36:37.482Z",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 738,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": false
+   },
+   "links": {
+    "internal": 23,
+    "external": 1,
+    "contentInternal": 7,
+    "contentExternal": 1,
+    "internalAnchors": [
+     "square footage calculator",
+     "paint calculator",
+     "length converter",
+     "vinyl siding calculator",
+     "shiplap calculator",
+     "board and batten calculator",
+     "Stone Weight Calculator",
+     "Board and Batten Calculator"
+    ],
+    "internalSample": [
+     "https://www.omnicalculator.com/construction/square-footage",
+     "https://www.omnicalculator.com/construction/paint",
+     "https://www.omnicalculator.com/conversion/length-converter",
+     "https://www.omnicalculator.com/construction/vinyl-siding",
+     "https://www.omnicalculator.com/construction/shiplap",
+     "https://www.omnicalculator.com/construction/board-and-batten",
+     "https://www.omnicalculator.com/construction/stone"
+    ],
+    "externalSample": [
+     "https://google.com/preferences/source?q=omnicalculator.com"
+    ]
+   },
+   "pageType": "tool (JS-rendered; inputs not parsed)",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  },
+  "https://www.inchcalculator.com/siding-squares-calculator/": {
+   "url": "https://www.inchcalculator.com/siding-squares-calculator/",
+   "finalUrl": "https://www.inchcalculator.com/siding-squares-calculator/",
+   "mode": "offline-parse",
+   "domain": "www.inchcalculator.com",
+   "fetchedAt": "2026-11-29T17:07:13.615Z",
+   "title": "Siding Material Calculator - Inch Calculator",
+   "metaDescription": "Estimate the squares of siding material needed for your exterior project using our siding calculator. A square is 100 sq ft of material.",
+   "canonical": "https://www.inchcalculator.com/siding-squares-calculator/",
+   "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "lang": "en",
+   "h1": [
+    "Siding Material Calculator"
+   ],
+   "h2": [
+    "Tell Us What You Think",
+    "Results: Siding Material Needed",
+    "Share This Result",
+    "On this page:",
+    "Cite This Page",
+    "How to Measure for Siding",
+    "How to Measure Gable Walls",
+    "How to Account for Doors and Windows",
+    "Material Overages",
+    "Additional Siding Measurement and Installation Resources",
+    "Similar Siding Calculators",
+    "Tell Us What You Think!",
+    "About"
+   ],
+   "h3": [
+    "How Much Is a Square of Siding"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Siding Material Calculator"
+    },
+    {
+     "level": 2,
+     "text": "Tell Us What You Think"
+    },
+    {
+     "level": 2,
+     "text": "Results: Siding Material Needed"
+    },
+    {
+     "level": 2,
+     "text": "Share This Result"
+    },
+    {
+     "level": 2,
+     "text": "On this page:"
+    },
+    {
+     "level": 2,
+     "text": "Cite This Page"
+    },
+    {
+     "level": 2,
+     "text": "How to Measure for Siding"
+    },
+    {
+     "level": 3,
+     "text": "How Much Is a Square of Siding"
+    },
+    {
+     "level": 2,
+     "text": "How to Measure Gable Walls"
+    },
+    {
+     "level": 2,
+     "text": "How to Account for Doors and Windows"
+    },
+    {
+     "level": 2,
+     "text": "Material Overages"
+    },
+    {
+     "level": 2,
+     "text": "Additional Siding Measurement and Installation Resources"
+    },
+    {
+     "level": 2,
+     "text": "Similar Siding Calculators"
+    }
+   ],
+   "wordCount": 1114,
+   "avgSentenceWords": 22,
+   "faqs": [],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "siding",
+     "weight": 33
+    },
+    {
+     "term": "square",
+     "weight": 23
+    },
+    {
+     "term": "material",
+     "weight": 19
+    },
+    {
+     "term": "square footage",
+     "weight": 17
+    },
+    {
+     "term": "wall",
+     "weight": 13
+    },
+    {
+     "term": "gable",
+     "weight": 13
+    },
+    {
+     "term": "calculator",
+     "weight": 11
+    },
+    {
+     "term": "squares",
+     "weight": 11
+    },
+    {
+     "term": "footage",
+     "weight": 11
+    },
+    {
+     "term": "width",
+     "weight": 10
+    },
+    {
+     "term": "height",
+     "weight": 9
+    },
+    {
+     "term": "feet",
+     "weight": 9
+    },
+    {
+     "term": "windows",
+     "weight": 8
+    },
+    {
+     "term": "share",
+     "weight": 8
+    },
+    {
+     "term": "measure",
+     "weight": 8
+    },
+    {
+     "term": "siding material",
+     "weight": 8
+    },
+    {
+     "term": "find",
+     "weight": 7
+    },
+    {
+     "term": "needed",
+     "weight": 7
+    },
+    {
+     "term": "doors",
+     "weight": 7
+    },
+    {
+     "term": "number",
+     "weight": 6
+    },
+    {
+     "term": "account",
+     "weight": 6
+    },
+    {
+     "term": "square feet",
+     "weight": 6
+    },
+    {
+     "term": "area",
+     "weight": 6
+    },
+    {
+     "term": "total",
+     "weight": 6
+    },
+    {
+     "term": "siding calculator",
+     "weight": 6
+    },
+    {
+     "term": "installation",
+     "weight": 5
+    },
+    {
+     "term": "example",
+     "weight": 5
+    },
+    {
+     "term": "material needed",
+     "weight": 5
+    },
+    {
+     "term": "good idea",
+     "weight": 5
+    },
+    {
+     "term": "total square",
+     "weight": 5
+    }
+   ],
+   "claims": [
+    "One square of siding will cover 100 square feet."
+   ],
+   "schemaTypes": [
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 1,
+   "lists": 2,
+   "images": 7,
+   "videos": 0,
+   "calculatorInputs": [
+    "Width",
+    "Width Units",
+    "Height",
+    "Height Units",
+    "Doors",
+    "Windows",
+    "Width",
+    "Width Units",
+    "Height",
+    "Height Units",
+    "Doors",
+    "Windows"
+   ],
+   "selectOptionsSample": "in ft yd cm m in ft yd cm m in ft yd cm m in ft yd cm m",
+   "unitToggle": true,
+   "wordsBeforeTool": 41,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": true,
+    "reset": false
+   },
+   "content": {
+    "formula": false,
+    "examples": true,
+    "stepByStep": false,
+    "costEstimate": true,
+    "chart": false,
+    "definitions": false,
+    "tips": false
+   },
+   "eeat": {
+    "author": "Joe Sexton",
+    "published": "2016-11-19",
+    "modified": "2023-06-26T18:28:06+00:00",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 132,
+    "adNetworks": [
+     "gpt",
+     "adthrive"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": true
+   },
+   "links": {
+    "internal": 48,
+    "external": 13,
+    "contentInternal": 24,
+    "contentExternal": 7,
+    "internalAnchors": [
+     "below",
+     "Add This to Your Site",
+     "Calculator",
+     "How to Measure for Siding",
+     "How Much Is a Square of Siding",
+     "How to Measure Gable Walls",
+     "How to Account for Doors and Windows",
+     "Material Overages",
+     "Additional Siding Measurement and Installation Resources",
+     "Full bio",
+     "Siding Material Calculator",
+     "square feet",
+     "round up",
+     "triangle",
+     "find the area of a rectangle",
+     "Get Free Estimates",
+     "clapboard siding calculator",
+     "board and batten siding calculator",
+     "cost of siding installation",
+     "Siding Installation Cost Guide"
+    ],
+    "internalSample": [
+     "https://www.inchcalculator.com/siding-squares-calculator/#idx_how_calculator_works",
+     "https://www.inchcalculator.com/widgets/w/siding/",
+     "https://www.inchcalculator.com/siding-squares-calculator/#idx_page_heading",
+     "https://www.inchcalculator.com/siding-squares-calculator/#idx_how_to_measure_for_siding",
+     "https://www.inchcalculator.com/siding-squares-calculator/#idx_how_much_is_a_square_of_siding",
+     "https://www.inchcalculator.com/siding-squares-calculator/#idx_how_to_measure_gable_walls",
+     "https://www.inchcalculator.com/siding-squares-calculator/#idx_how_to_account_for_doors_and_windows",
+     "https://www.inchcalculator.com/siding-squares-calculator/#idx_material_overages",
+     "https://www.inchcalculator.com/siding-squares-calculator/#idx_additional_siding_measurement_and_installation_resources",
+     "https://www.inchcalculator.com/author/joe-sexton/",
+     "https://www.inchcalculator.com/author/sarabeth-asaff-south/",
+     "https://www.inchcalculator.com/siding-squares-calculator/",
+     "https://www.inchcalculator.com/square-footage-calculator/",
+     "https://www.inchcalculator.com/rounding-calculator/",
+     "https://www.inchcalculator.com/triangle-calculator/",
+     "https://www.inchcalculator.com/rectangle-calculator/",
+     "https://www.inchcalculator.com/get-free-home-repair-estimates/?preset_project_type=Siding&preset_service_id=",
+     "https://www.inchcalculator.com/siding-clapboard-calculator/",
+     "https://www.inchcalculator.com/board-batten-siding-calculator/",
+     "https://www.inchcalculator.com/find-siding-installers-get-estimates/",
+     "https://www.inchcalculator.com/new-siding-cost-guide/",
+     "https://www.inchcalculator.com/brick-calculator/",
+     "https://www.inchcalculator.com/siding-power-wash-cost-guide/",
+     "https://www.inchcalculator.com/siding-calculators/"
+    ],
+    "externalSample": [
+     "https://www.facebook.com/share.php?u=https%3A%2F%2Fwww.inchcalculator.com%2Fsiding-squares-calculator%2F",
+     "https://twitter.com/share?url=https%3A%2F%2Fwww.inchcalculator.com%2Fsiding-squares-calculator%2F",
+     "https://www.pinterest.com/pin/create/bookmarklet/?url=https%3A%2F%2Fwww.inchcalculator.com%2Fsiding-squares-calculator%2F",
+     "https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.inchcalculator.com%2Fsiding-squares-calculator%2F",
+     "https://twitter.com/share?url=https%3A%2F%2Fwww.inchcalculator.com%2Fsiding-squares-calculator%2F&text=Siding+Material+Calculator",
+     "https://www.pinterest.com/pin/create/bookmarklet/?url=https%3A%2F%2Fwww.inchcalculator.com%2Fsiding-squares-calculator%2F&text=Siding+Material+Calculator",
+     "https://www.google.com/preferences/source?q=inchcalculator.com"
+    ]
+   },
+   "pageType": "tool",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://www.homeadvisor.com/r/siding-calculator": [
+   "unreachable (fetch failed)"
+  ],
+  "https://kaycan.com/estimator/": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

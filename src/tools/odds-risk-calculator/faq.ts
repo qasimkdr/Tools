@@ -1,0 +1,9 @@
+export const faq = [
+  { q: "How do you calculate an odds ratio?", a: "Set up a 2 × 2 table with exposed/unexposed rows and outcome yes/no columns (cells a, b, c, d). OR = (a × d) ÷ (b × c). With a = 20, b = 80, c = 10, d = 90: (20 × 90) ÷ (80 × 10) = 2.25." },
+  { q: "How do you calculate relative risk?", a: "Divide the risk in the exposed group by the risk in the unexposed group: RR = [a ÷ (a + b)] ÷ [c ÷ (c + d)]. With 20/100 vs 10/100, RR = 0.20 ÷ 0.10 = 2.0." },
+  { q: "What is the difference between odds ratio and relative risk?", a: "Relative risk compares probabilities (risks); the odds ratio compares odds (events ÷ non-events). They're close when the outcome is rare, but the OR is further from 1 when the outcome is common. Case-control studies can only estimate the OR; cohort studies and trials can give the RR." },
+  { q: "How is the 95% confidence interval calculated?", a: "On the log scale: SE(ln OR) = √(1/a + 1/b + 1/c + 1/d) and the CI is exp(ln OR ± 1.96 × SE). For RR, SE(ln RR) = √(1/a − 1/(a+b) + 1/c − 1/(c+d)). If the interval includes 1, the result isn't statistically significant at that level." },
+  { q: "What if one of the cells is zero?", a: "The ratio or its standard error would be undefined, so a common fix is to add 0.5 to every cell (the Haldane–Anscombe correction) before calculating. The calculator does this automatically and tells you." },
+  { q: "What is NNT?", a: "The number needed to treat is 1 ÷ the absolute risk difference: how many people need the treatment for one extra person to benefit. If the exposure increases risk, the same figure is the number needed to harm (NNH). A risk difference of 10 points gives an NNT/NNH of 10." },
+  { q: "What does an odds ratio of 1 mean?", a: "No association: the odds of the outcome are the same in both groups. Above 1 means higher odds with exposure; below 1 means lower odds (a protective association)." },
+];

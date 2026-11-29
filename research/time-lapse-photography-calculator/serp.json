@@ -1,0 +1,166 @@
+{
+ "keywords": {
+  "time lapse photography calculator": {
+   "fetchedAt": "2026-11-29T17:06:57.289Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 1000,
+   "fileKd": 13,
+   "fileIntent": "I",
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://www.omnicalculator.com/other/time-lapse",
+     "domain": "www.omnicalculator.com",
+     "title": "Time-lapse calculator",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://imagen-ai.com/tools/timelapse-duration-calc/",
+     "domain": "imagen-ai.com",
+     "title": "timelapse duration calc",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://shotkit.com/time-lapse-calculator/",
+     "domain": "shotkit.com",
+     "title": "time lapse calculator",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://expertphotography.com/time-lapse-calculator",
+     "domain": "expertphotography.com",
+     "title": "How to Use a Time-Lapse Interval Calculator",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://wiki.opensourceecology.org/wiki/Time_Lapse_Calculator",
+     "domain": "wiki.opensourceecology.org",
+     "title": "Time Lapse calculator",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://imagen-ai.com/tools/timelapse-interval-calculator/",
+     "domain": "imagen-ai.com",
+     "title": "timelapse interval calculator",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://enlaps.io/us/guide/time-lapse-calculator.html",
+     "domain": "enlaps.io",
+     "title": "Interval for best results in timelapse",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://www.photopills.com/calculators/timelapse",
+     "domain": "www.photopills.com",
+     "title": "Timelapse calculator",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://apps.apple.com/app/id884547063",
+     "domain": "apps.apple.com",
+     "title": "Time-lapse Calculator app",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://imagen-ai.com/tools/footage-duration-calc/",
+     "domain": "imagen-ai.com",
+     "title": "footage duration calc",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "time-lapse-photography-calculator",
+ "page": "time-lapse-photography-calculator",
+ "category": "science",
+ "name": "Time Lapse Photography Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T17:06:57.289Z",
+ "topCompetitors": [
+  {
+   "domain": "imagen-ai.com",
+   "bestRank": 2,
+   "keywords": 3,
+   "urls": [
+    "https://imagen-ai.com/tools/timelapse-duration-calc/",
+    "https://imagen-ai.com/tools/timelapse-interval-calculator/",
+    "https://imagen-ai.com/tools/footage-duration-calc/"
+   ]
+  },
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://www.omnicalculator.com/other/time-lapse"
+   ]
+  },
+  {
+   "domain": "shotkit.com",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://shotkit.com/time-lapse-calculator/"
+   ]
+  },
+  {
+   "domain": "expertphotography.com",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://expertphotography.com/time-lapse-calculator"
+   ]
+  },
+  {
+   "domain": "opensourceecology.org",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://wiki.opensourceecology.org/wiki/Time_Lapse_Calculator"
+   ]
+  },
+  {
+   "domain": "enlaps.io",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://enlaps.io/us/guide/time-lapse-calculator.html"
+   ]
+  },
+  {
+   "domain": "photopills.com",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://www.photopills.com/calculators/timelapse"
+   ]
+  },
+  {
+   "domain": "apple.com",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://apps.apple.com/app/id884547063"
+   ]
+  }
+ ]
+}

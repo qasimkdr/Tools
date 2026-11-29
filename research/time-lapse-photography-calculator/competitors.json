@@ -1,0 +1,252 @@
+{
+ "pages": {
+  "https://www.omnicalculator.com/other/time-lapse": {
+   "url": "https://www.omnicalculator.com/other/time-lapse",
+   "finalUrl": "https://www.omnicalculator.com/other/time-lapse",
+   "mode": "offline-parse",
+   "domain": "www.omnicalculator.com",
+   "fetchedAt": "2026-11-29T17:07:48.972Z",
+   "title": "Time Lapse Calculator",
+   "metaDescription": "Time lapse calculator helps you determine the perfect parameters for your time-lapse.",
+   "canonical": "https://www.omnicalculator.com/other/time-lapse",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Time Lapse Calculator"
+   ],
+   "h2": [
+    "How to use time lapse photography",
+    "What can our timelapse calculator do?"
+   ],
+   "h3": [],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Time Lapse Calculator"
+    },
+    {
+     "level": 2,
+     "text": "How to use time lapse photography"
+    },
+    {
+     "level": 2,
+     "text": "What can our timelapse calculator do?"
+    },
+    {
+     "level": 3,
+     "text": "Related calculators"
+    }
+   ],
+   "wordCount": 563,
+   "avgSentenceWords": 18,
+   "faqs": [
+    "What can our timelapse calculator do?"
+   ],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "lapse",
+     "weight": 11
+    },
+    {
+     "term": "calculator",
+     "weight": 10
+    },
+    {
+     "term": "photos",
+     "weight": 10
+    },
+    {
+     "term": "size",
+     "weight": 9
+    },
+    {
+     "term": "video",
+     "weight": 9
+    },
+    {
+     "term": "total",
+     "weight": 8
+    },
+    {
+     "term": "number",
+     "weight": 7
+    },
+    {
+     "term": "lapse calculator",
+     "weight": 6
+    },
+    {
+     "term": "total recording",
+     "weight": 6
+    },
+    {
+     "term": "frames",
+     "weight": 6
+    },
+    {
+     "term": "image size",
+     "weight": 6
+    },
+    {
+     "term": "interval",
+     "weight": 6
+    },
+    {
+     "term": "memory",
+     "weight": 6
+    },
+    {
+     "term": "clip",
+     "weight": 5
+    },
+    {
+     "term": "image",
+     "weight": 5
+    },
+    {
+     "term": "clip length",
+     "weight": 5
+    },
+    {
+     "term": "capture interval",
+     "weight": 5
+    },
+    {
+     "term": "memory usage",
+     "weight": 5
+    },
+    {
+     "term": "memory card",
+     "weight": 5
+    },
+    {
+     "term": "lapse photography",
+     "weight": 5
+    },
+    {
+     "term": "recording",
+     "weight": 4
+    },
+    {
+     "term": "second",
+     "weight": 4
+    },
+    {
+     "term": "photography",
+     "weight": 4
+    },
+    {
+     "term": "take",
+     "weight": 4
+    },
+    {
+     "term": "length",
+     "weight": 3
+    },
+    {
+     "term": "size capture",
+     "weight": 3
+    },
+    {
+     "term": "capture",
+     "weight": 3
+    },
+    {
+     "term": "usage",
+     "weight": 3
+    },
+    {
+     "term": "video file",
+     "weight": 3
+    },
+    {
+     "term": "file size",
+     "weight": 3
+    }
+   ],
+   "claims": [],
+   "schemaTypes": [
+    "Article"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 0,
+   "lists": 2,
+   "images": 0,
+   "videos": 0,
+   "calculatorInputs": [],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": null,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": false,
+    "examples": true,
+    "stepByStep": false,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": false,
+    "tips": false
+   },
+   "eeat": {
+    "author": "Bogna Szyk",
+    "published": "2017-06-14T08:09:55.974Z",
+    "modified": "2026-08-26T05:13:22.134Z",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 441,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": false
+   },
+   "links": {
+    "internal": 20,
+    "external": 1,
+    "contentInternal": 4,
+    "contentExternal": 1,
+    "internalAnchors": [
+     "3D render calculator",
+     "video file size calculator",
+     "Poker Odds Calculator",
+     "RAID Calculator"
+    ],
+    "internalSample": [
+     "https://www.omnicalculator.com/other/3d-render-time",
+     "https://www.omnicalculator.com/other/video-size",
+     "https://www.omnicalculator.com/other/poker-odds",
+     "https://www.omnicalculator.com/other/raid"
+    ],
+    "externalSample": [
+     "https://google.com/preferences/source?q=omnicalculator.com"
+    ]
+   },
+   "pageType": "tool (JS-rendered; inputs not parsed)",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://shotkit.com/time-lapse-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.photopills.com/calculators/timelapse": [
+   "unreachable (fetch failed)"
+  ],
+  "https://expertphotography.com/time-lapse-calculator": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

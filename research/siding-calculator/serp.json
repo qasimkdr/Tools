@@ -1,0 +1,183 @@
+{
+ "keywords": {
+  "siding calculator": {
+   "fetchedAt": "2026-11-29T17:06:57.124Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 5400,
+   "fileKd": 28,
+   "fileIntent": "C",
+   "semrushCompetitor": {
+    "position": 5,
+    "url": "www.omnicalculator.com/construction/siding"
+   },
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://www.omnicalculator.com/construction/siding",
+     "domain": "www.omnicalculator.com",
+     "title": "Siding calculator",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://www.homeadvisor.com/r/siding-calculator",
+     "domain": "www.homeadvisor.com",
+     "title": "Siding Calculator",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://www.inchcalculator.com/siding-squares-calculator/",
+     "domain": "www.inchcalculator.com",
+     "title": "Siding Material Calculator",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://www.finehomebuilding.com/forum/computing-of-squares-for-siding",
+     "domain": "www.finehomebuilding.com",
+     "title": "computing of squares for siding",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://kaycan.com/estimator/",
+     "domain": "kaycan.com",
+     "title": "Kaycan Vinyl Siding Calculator",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://calculator.academy/siding-calculator/",
+     "domain": "calculator.academy",
+     "title": "Siding Calculator",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://miniwebtool.com/siding-calculator/",
+     "domain": "miniwebtool.com",
+     "title": "siding calculator",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://www.lowes.com/n/calculators/siding-calculator",
+     "domain": "www.lowes.com",
+     "title": "siding calculator",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://www.remodelai.io/tools/siding-calculator",
+     "domain": "www.remodelai.io",
+     "title": "Siding calculator",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://cznull.com/calculators/construction/siding/",
+     "domain": "cznull.com",
+     "title": "siding",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "siding-calculator",
+ "page": "siding-calculator",
+ "category": "construction",
+ "name": "Siding Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T17:06:57.125Z",
+ "topCompetitors": [
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://www.omnicalculator.com/construction/siding"
+   ]
+  },
+  {
+   "domain": "homeadvisor.com",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://www.homeadvisor.com/r/siding-calculator"
+   ]
+  },
+  {
+   "domain": "inchcalculator.com",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://www.inchcalculator.com/siding-squares-calculator/"
+   ]
+  },
+  {
+   "domain": "finehomebuilding.com",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://www.finehomebuilding.com/forum/computing-of-squares-for-siding"
+   ]
+  },
+  {
+   "domain": "kaycan.com",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://kaycan.com/estimator/"
+   ]
+  },
+  {
+   "domain": "calculator.academy",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://calculator.academy/siding-calculator/"
+   ]
+  },
+  {
+   "domain": "miniwebtool.com",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://miniwebtool.com/siding-calculator/"
+   ]
+  },
+  {
+   "domain": "lowes.com",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://www.lowes.com/n/calculators/siding-calculator"
+   ]
+  },
+  {
+   "domain": "remodelai.io",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://www.remodelai.io/tools/siding-calculator"
+   ]
+  },
+  {
+   "domain": "cznull.com",
+   "bestRank": 10,
+   "keywords": 1,
+   "urls": [
+    "https://cznull.com/calculators/construction/siding/"
+   ]
+  }
+ ]
+}
