@@ -1,0 +1,17 @@
+{
+ "pages": {},
+ "failed": {
+  "https://miniwebtool.com/pension-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://equable.org/how-to-calculate-your-pension/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.michigan.gov/orsstatedb/countdown/estimating-your-pension": [
+   "unreachable (fetch failed)"
+  ],
+  "https://cashcalculator.github.io/calculators/pension.html": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

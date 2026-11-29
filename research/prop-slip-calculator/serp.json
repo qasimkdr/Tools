@@ -1,0 +1,166 @@
+{
+ "keywords": {
+  "prop slip calculator": {
+   "fetchedAt": "2026-11-29T15:41:37.146Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 1000,
+   "fileKd": 12,
+   "fileIntent": "I",
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://www.omnicalculator.com/physics/prop-slip",
+     "domain": "www.omnicalculator.com",
+     "title": "Prop slip",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://www.omnicalculator.com/physics/prop-pitch",
+     "domain": "www.omnicalculator.com",
+     "title": "Prop pitch",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://www.firgelliauto.com/blogs/engineering-calculators/prop-slip-calculator",
+     "domain": "www.firgelliauto.com",
+     "title": "Prop Slip Interactive Calculator",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://goodcalculators.com/boat-prop-calculator/",
+     "domain": "goodcalculators.com",
+     "title": "Boat Propeller Calculator",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://calculator.academy/slip-rate-calculator/",
+     "domain": "calculator.academy",
+     "title": "slip rate calculator",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://continuouswave.com/calculators/propCalc.php",
+     "domain": "continuouswave.com",
+     "title": "continuousWave Prop Calc",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://forums.iboats.com/goto/post?id=2148910",
+     "domain": "forums.iboats.com",
+     "title": "formula for prop calcs",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://www.offshoreonly.com/forums/general-q/33590-prop-slip-formula-help-printthread.html",
+     "domain": "www.offshoreonly.com",
+     "title": "prop slip formula help",
+     "description": null
+    },
+    {
+     "rank": 9,
+     "url": "https://uk.boats.com/how-to/propeller-pitch-need-know/",
+     "domain": "uk.boats.com",
+     "title": "propeller pitch need to know",
+     "description": null
+    },
+    {
+     "rank": 10,
+     "url": "https://www.firgelliauto.com/en-ee/blogs/engineering-calculators/prop-pitch-calculator",
+     "domain": "www.firgelliauto.com",
+     "title": "Prop Pitch Interactive Calculator",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "prop-slip-calculator",
+ "page": "prop-slip-calculator",
+ "category": "science",
+ "name": "Prop Slip Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T15:41:37.147Z",
+ "topCompetitors": [
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 1,
+   "keywords": 2,
+   "urls": [
+    "https://www.omnicalculator.com/physics/prop-slip",
+    "https://www.omnicalculator.com/physics/prop-pitch"
+   ]
+  },
+  {
+   "domain": "firgelliauto.com",
+   "bestRank": 3,
+   "keywords": 2,
+   "urls": [
+    "https://www.firgelliauto.com/blogs/engineering-calculators/prop-slip-calculator",
+    "https://www.firgelliauto.com/en-ee/blogs/engineering-calculators/prop-pitch-calculator"
+   ]
+  },
+  {
+   "domain": "goodcalculators.com",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://goodcalculators.com/boat-prop-calculator/"
+   ]
+  },
+  {
+   "domain": "calculator.academy",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://calculator.academy/slip-rate-calculator/"
+   ]
+  },
+  {
+   "domain": "continuouswave.com",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://continuouswave.com/calculators/propCalc.php"
+   ]
+  },
+  {
+   "domain": "iboats.com",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://forums.iboats.com/goto/post?id=2148910"
+   ]
+  },
+  {
+   "domain": "offshoreonly.com",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://www.offshoreonly.com/forums/general-q/33590-prop-slip-formula-help-printthread.html"
+   ]
+  },
+  {
+   "domain": "boats.com",
+   "bestRank": 9,
+   "keywords": 1,
+   "urls": [
+    "https://uk.boats.com/how-to/propeller-pitch-need-know/"
+   ]
+  }
+ ]
+}

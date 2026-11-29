@@ -1,0 +1,281 @@
+{
+ "pages": {
+  "https://www.omnicalculator.com/physics/rc-filter": {
+   "url": "https://www.omnicalculator.com/physics/rc-filter",
+   "finalUrl": "https://www.omnicalculator.com/physics/rc-filter",
+   "mode": "offline-parse",
+   "domain": "www.omnicalculator.com",
+   "fetchedAt": "2026-11-29T15:42:02.860Z",
+   "title": "RC Filter Calculator",
+   "metaDescription": "Use our RC filter calculator to determine the cutoff frequency for a low-pass or high-pass RC filter circuit.",
+   "canonical": "https://www.omnicalculator.com/physics/rc-filter",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "RC Filter Calculator"
+   ],
+   "h2": [
+    "Calculating RC low-pass filter",
+    "Calculating RC high-pass filter",
+    "Calculating RC band-pass filter calculator",
+    "How to use this online RC filter calculator",
+    "Other filter circuit calculators",
+    "FAQs"
+   ],
+   "h3": [
+    "How do you calculate the cutoff frequency of an RC filter?",
+    "What inductor do I need for a 1 kHz RC high-pass filter?"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "RC Filter Calculator"
+    },
+    {
+     "level": 2,
+     "text": "Calculating RC low-pass filter"
+    },
+    {
+     "level": 2,
+     "text": "Calculating RC high-pass filter"
+    },
+    {
+     "level": 2,
+     "text": "Calculating RC band-pass filter calculator"
+    },
+    {
+     "level": 2,
+     "text": "How to use this online RC filter calculator"
+    },
+    {
+     "level": 2,
+     "text": "Other filter circuit calculators"
+    },
+    {
+     "level": 2,
+     "text": "FAQs"
+    },
+    {
+     "level": 3,
+     "text": "How do you calculate the cutoff frequency of an RC filter?"
+    },
+    {
+     "level": 3,
+     "text": "What inductor do I need for a 1 kHz RC high-pass filter?"
+    }
+   ],
+   "wordCount": 879,
+   "avgSentenceWords": 20,
+   "faqs": [
+    "How do you calculate the cutoff frequency of an RC filter?",
+    "What inductor do I need for a 1 kHz RC high-pass filter?"
+   ],
+   "faqSchemaCount": 2,
+   "topics": [
+    {
+     "term": "filter",
+     "weight": 46
+    },
+    {
+     "term": "pass filter",
+     "weight": 33
+    },
+    {
+     "term": "pass",
+     "weight": 32
+    },
+    {
+     "term": "frequency",
+     "weight": 26
+    },
+    {
+     "term": "cutoff frequency",
+     "weight": 23
+    },
+    {
+     "term": "high pass",
+     "weight": 20
+    },
+    {
+     "term": "high",
+     "weight": 19
+    },
+    {
+     "term": "filter calculator",
+     "weight": 18
+    },
+    {
+     "term": "low",
+     "weight": 16
+    },
+    {
+     "term": "cutoff",
+     "weight": 15
+    },
+    {
+     "term": "low pass",
+     "weight": 15
+    },
+    {
+     "term": "circuit",
+     "weight": 15
+    },
+    {
+     "term": "calculator",
+     "weight": 14
+    },
+    {
+     "term": "filter circuit",
+     "weight": 12
+    },
+    {
+     "term": "frequencies",
+     "weight": 10
+    },
+    {
+     "term": "calculate",
+     "weight": 8
+    },
+    {
+     "term": "capacitor",
+     "weight": 8
+    },
+    {
+     "term": "signal",
+     "weight": 7
+    },
+    {
+     "term": "through",
+     "weight": 7
+    },
+    {
+     "term": "resistance",
+     "weight": 6
+    },
+    {
+     "term": "capacitance",
+     "weight": 6
+    },
+    {
+     "term": "resistor",
+     "weight": 6
+    },
+    {
+     "term": "band pass",
+     "weight": 6
+    },
+    {
+     "term": "input signal",
+     "weight": 6
+    },
+    {
+     "term": "pass through",
+     "weight": 6
+    },
+    {
+     "term": "frequency signals",
+     "weight": 6
+    },
+    {
+     "term": "input",
+     "weight": 5
+    },
+    {
+     "term": "signals",
+     "weight": 5
+    },
+    {
+     "term": "load",
+     "weight": 5
+    },
+    {
+     "term": "high frequencies",
+     "weight": 5
+    }
+   ],
+   "claims": [],
+   "schemaTypes": [
+    "Article",
+    "FAQPage"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 0,
+   "lists": 6,
+   "images": 4,
+   "videos": 0,
+   "calculatorInputs": [],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": null,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": true,
+    "examples": false,
+    "stepByStep": true,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": false,
+    "tips": false
+   },
+   "eeat": {
+    "author": "Krishna Nelaturu",
+    "published": "2023-12-17T09:27:03.245Z",
+    "modified": "2026-03-06T11:41:20.476Z",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 492,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": false
+   },
+   "links": {
+    "internal": 20,
+    "external": 1,
+    "contentInternal": 4,
+    "contentExternal": 1,
+    "internalAnchors": [
+     "RC filter quiz",
+     "Low pass filter calculator",
+     "High pass filter calculator",
+     "LC filter calculator"
+    ],
+    "internalSample": [
+     "https://www.omnicalculator.com/physics/rc-filter-quiz",
+     "https://www.omnicalculator.com/physics/low-pass-filter",
+     "https://www.omnicalculator.com/physics/high-pass-filter",
+     "https://www.omnicalculator.com/physics/lc-filter"
+    ],
+    "externalSample": [
+     "https://google.com/preferences/source?q=omnicalculator.com"
+    ]
+   },
+   "pageType": "tool (JS-rendered; inputs not parsed)",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://www.firgelliauto.com/blogs/engineering-calculators/rc-filter-calculator": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-low-pass-and-high-pass-filter": [
+   "unreachable (fetch failed)"
+  ],
+  "https://uk.farnell.com/passive-filter-calculator": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

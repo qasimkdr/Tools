@@ -1,0 +1,17 @@
+{
+ "pages": {},
+ "failed": {
+  "https://www.emathhelp.net/calculators/differential-equations/euler-method-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://planetcalc.com/8389/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://tutorial.math.lamar.edu/Classes/DE/EulersMethod.aspx": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.firgelliauto.com/blogs/calculators/eulers-method-ode-calculator": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

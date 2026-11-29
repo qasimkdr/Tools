@@ -1,0 +1,1097 @@
+{
+ "pages": {
+  "https://www.inchcalculator.com/probability-calculator/": {
+   "url": "https://www.inchcalculator.com/probability-calculator/",
+   "finalUrl": "https://www.inchcalculator.com/probability-calculator/",
+   "mode": "offline-parse",
+   "domain": "www.inchcalculator.com",
+   "fetchedAt": "2026-11-29T15:42:14.622Z",
+   "title": "Probability Calculator (With Formulas) - Inch Calculator",
+   "metaDescription": "Calculate the probability events or events in a series, plus learn how to find the probability using statistical formulas.",
+   "canonical": "https://www.inchcalculator.com/probability-calculator/",
+   "robotsMeta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "lang": "en",
+   "h1": [
+    "Probability Calculator"
+   ],
+   "h2": [
+    "Tell Us What You Think",
+    "Results: Probability Of",
+    "Share This Result",
+    "On this page:",
+    "Cite This Page",
+    "How to Calculate Probability",
+    "Frequently Asked Questions",
+    "Similar Statistics Calculators",
+    "Tell Us What You Think!",
+    "About"
+   ],
+   "h3": [
+    "Probability Formula",
+    "How to Find the Probability of Independent Events",
+    "How to Find the Probability For a Series of Events",
+    "How to Find the Probability For Conditional Events",
+    "Why is probability important?",
+    "Does probability mean possibility?",
+    "Is probability always accurate?",
+    "How do you know whether two events are independent?"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Probability Calculator"
+    },
+    {
+     "level": 2,
+     "text": "Tell Us What You Think"
+    },
+    {
+     "level": 2,
+     "text": "Results: Probability Of"
+    },
+    {
+     "level": 2,
+     "text": "Share This Result"
+    },
+    {
+     "level": 2,
+     "text": "On this page:"
+    },
+    {
+     "level": 2,
+     "text": "Cite This Page"
+    },
+    {
+     "level": 2,
+     "text": "How to Calculate Probability"
+    },
+    {
+     "level": 3,
+     "text": "Probability Formula"
+    },
+    {
+     "level": 3,
+     "text": "How to Find the Probability of Independent Events"
+    },
+    {
+     "level": 4,
+     "text": "Intersection"
+    },
+    {
+     "level": 4,
+     "text": "Union"
+    },
+    {
+     "level": 4,
+     "text": "Symmetric Difference"
+    },
+    {
+     "level": 4,
+     "text": "Complement of A"
+    },
+    {
+     "level": 4,
+     "text": "Complement of A∪B"
+    },
+    {
+     "level": 3,
+     "text": "How to Find the Probability For a Series of Events"
+    },
+    {
+     "level": 4,
+     "text": "Event Occurring at Least Once"
+    },
+    {
+     "level": 4,
+     "text": "Event Occurring Every Time"
+    },
+    {
+     "level": 4,
+     "text": "Event Never Occurring"
+    },
+    {
+     "level": 3,
+     "text": "How to Find the Probability For Conditional Events"
+    },
+    {
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "level": 3,
+     "text": "Why is probability important?"
+    },
+    {
+     "level": 3,
+     "text": "Does probability mean possibility?"
+    },
+    {
+     "level": 3,
+     "text": "Is probability always accurate?"
+    },
+    {
+     "level": 3,
+     "text": "How do you know whether two events are independent?"
+    },
+    {
+     "level": 2,
+     "text": "Similar Statistics Calculators"
+    }
+   ],
+   "wordCount": 2269,
+   "avgSentenceWords": 22,
+   "faqs": [
+    "Why is probability important?",
+    "Does probability mean possibility?",
+    "Is probability always accurate?",
+    "How do you know whether two events are independent?"
+   ],
+   "faqSchemaCount": 4,
+   "topics": [
+    {
+     "term": "probability",
+     "weight": 79
+    },
+    {
+     "term": "events",
+     "weight": 30
+    },
+    {
+     "term": "event",
+     "weight": 28
+    },
+    {
+     "term": "dice",
+     "weight": 24
+    },
+    {
+     "term": "six",
+     "weight": 21
+    },
+    {
+     "term": "occurring",
+     "weight": 19
+    },
+    {
+     "term": "rolling",
+     "weight": 16
+    },
+    {
+     "term": "example",
+     "weight": 15
+    },
+    {
+     "term": "calculator",
+     "weight": 14
+    },
+    {
+     "term": "complement",
+     "weight": 14
+    },
+    {
+     "term": "find",
+     "weight": 14
+    },
+    {
+     "term": "union",
+     "weight": 11
+    },
+    {
+     "term": "share",
+     "weight": 11
+    },
+    {
+     "term": "equal",
+     "weight": 11
+    },
+    {
+     "term": "independent events",
+     "weight": 11
+    },
+    {
+     "term": "dice example",
+     "weight": 11
+    },
+    {
+     "term": "calculate",
+     "weight": 10
+    },
+    {
+     "term": "occur",
+     "weight": 10
+    },
+    {
+     "term": "likelihood",
+     "weight": 10
+    },
+    {
+     "term": "series",
+     "weight": 9
+    },
+    {
+     "term": "number",
+     "weight": 9
+    },
+    {
+     "term": "intersection",
+     "weight": 9
+    },
+    {
+     "term": "symmetric difference",
+     "weight": 9
+    },
+    {
+     "term": "least once",
+     "weight": 9
+    },
+    {
+     "term": "formula",
+     "weight": 9
+    },
+    {
+     "term": "independent",
+     "weight": 9
+    },
+    {
+     "term": "least",
+     "weight": 8
+    },
+    {
+     "term": "chance",
+     "weight": 8
+    },
+    {
+     "term": "possible",
+     "weight": 8
+    },
+    {
+     "term": "outcomes",
+     "weight": 8
+    }
+   ],
+   "claims": [
+    "The probability of rolling an even number is thus 3/6 since there are three even sides on the die and six total sides, each equally likely to turn up.",
+    "Since there are 13 cards of each suit and 52 total cards, the probability of drawing a spade is 13/52, which simplifies to 1/4.",
+    "For example, if the dice were weighted in some way so that the side opposite the six were much heavier, then the probability of a six arising would likely differ substantially from 1/6.",
+    "The complement can be found using the formula: P(A’) = 1 – P(A) The probability of the complement of A P(A’) is equal to 1 minus P(A).",
+    "This implies that in a room full of 20 people, there is a 1 – 0.55 = 0.45 probability that two people will share a birthday.",
+    "P((A∪B)’) can be found using the formula: P((A∪B)’) = 1 – P(A∪B) The probability of the complement of A union B P((A∪B)’) occurring is equal to 1 minus the chance of A union B PA∪B).",
+    "Event Never Occurring P(A never occurs) = (1 – P(A))n The probability of event A never occurring in the series of n attempts is equal to 1 minus the probability of event A to the nth power.",
+    "In the example of rolling the dice, the probability of rolling the dice and getting a six is 1/6, and the probability of rolling a six on the second roll is also 1/6.",
+    "The probability of rolling a six is always 1/6 for standard dice.",
+    "However, consider the deck of cards; the probability of drawing a king from the deck is 4/52, since there are 4 kings and 52 total cards."
+   ],
+   "schemaTypes": [
+    "Organization",
+    "WebPage",
+    "BreadcrumbList",
+    "FAQPage"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 2,
+   "lists": 2,
+   "images": 9,
+   "videos": 0,
+   "calculatorInputs": [
+    "Probability of A | P(A)",
+    "Probability of B | P(B)",
+    "Probability of A | P(A)",
+    "Probability of B | P(B)",
+    "Number of Events"
+   ],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": 29,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": true,
+    "reset": false
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": false,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": true,
+    "tips": false
+   },
+   "eeat": {
+    "author": "Joe Sexton",
+    "published": "2021-01-04",
+    "modified": "2024-01-10T15:49:34+00:00",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 144,
+    "adNetworks": [
+     "gpt",
+     "adthrive"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": true
+   },
+   "links": {
+    "internal": 49,
+    "external": 13,
+    "contentInternal": 25,
+    "contentExternal": 7,
+    "internalAnchors": [
+     "below",
+     "Add This to Your Site",
+     "Calculator",
+     "How to Calculate Probability",
+     "Probability Formula",
+     "How to Find the Probability of Independent Events",
+     "How to Find the Probability For a Series of Events",
+     "How to Find the Probability For Conditional Events",
+     "Frequently Asked Questions",
+     "Full bio",
+     "Probability Calculator",
+     "simplifies",
+     "combinations",
+     "permutations",
+     "day of the year calendar",
+     "Bayes’ theorem",
+     "p-value calculator",
+     "Expected Value Calculator",
+     "Winning Percentage Calculator",
+     "Standard Error Calculator"
+    ],
+    "internalSample": [
+     "https://www.inchcalculator.com/probability-calculator/#idx_how_calculator_works",
+     "https://www.inchcalculator.com/widgets/w/probability/",
+     "https://www.inchcalculator.com/probability-calculator/#idx_page_heading",
+     "https://www.inchcalculator.com/probability-calculator/#idx_how_to_calculate_probability",
+     "https://www.inchcalculator.com/probability-calculator/#idx_probability_formula",
+     "https://www.inchcalculator.com/probability-calculator/#idx_how_to_find_the_probability_of_independent_events",
+     "https://www.inchcalculator.com/probability-calculator/#idx_how_to_find_the_probability_for_a_series_of_events",
+     "https://www.inchcalculator.com/probability-calculator/#idx_how_to_find_the_probability_for_conditional_events",
+     "https://www.inchcalculator.com/probability-calculator/#idx_frequently_asked_questions",
+     "https://www.inchcalculator.com/author/joe-sexton/",
+     "https://www.inchcalculator.com/author/brian-libgober/",
+     "https://www.inchcalculator.com/author/pateakia-heath/",
+     "https://www.inchcalculator.com/probability-calculator/",
+     "https://www.inchcalculator.com/fraction-simplifier/",
+     "https://www.inchcalculator.com/combinations-calculator/",
+     "https://www.inchcalculator.com/permutations-calculator/",
+     "https://www.inchcalculator.com/day-of-the-year/",
+     "https://www.inchcalculator.com/bayes-theorem-calculator/",
+     "https://www.inchcalculator.com/p-value-calculator/",
+     "https://www.inchcalculator.com/expected-value-calculator/",
+     "https://www.inchcalculator.com/winning-percentage-calculator/",
+     "https://www.inchcalculator.com/standard-error-calculator/",
+     "https://www.inchcalculator.com/average-calculator/",
+     "https://www.inchcalculator.com/central-limit-theorem-calculator/",
+     "https://www.inchcalculator.com/statistics-calculators/"
+    ],
+    "externalSample": [
+     "https://www.facebook.com/share.php?u=https%3A%2F%2Fwww.inchcalculator.com%2Fprobability-calculator%2F",
+     "https://twitter.com/share?url=https%3A%2F%2Fwww.inchcalculator.com%2Fprobability-calculator%2F",
+     "https://www.pinterest.com/pin/create/bookmarklet/?url=https%3A%2F%2Fwww.inchcalculator.com%2Fprobability-calculator%2F",
+     "https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.inchcalculator.com%2Fprobability-calculator%2F",
+     "https://twitter.com/share?url=https%3A%2F%2Fwww.inchcalculator.com%2Fprobability-calculator%2F&text=Probability+Calculator",
+     "https://www.pinterest.com/pin/create/bookmarklet/?url=https%3A%2F%2Fwww.inchcalculator.com%2Fprobability-calculator%2F&text=Probability+Calculator",
+     "https://www.google.com/preferences/source?q=inchcalculator.com"
+    ]
+   },
+   "pageType": "tool + guide",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  },
+  "https://www.calculator.net/probability-calculator.html": {
+   "url": "https://www.calculator.net/probability-calculator.html",
+   "finalUrl": "https://www.calculator.net/probability-calculator.html",
+   "mode": "offline-parse",
+   "domain": "www.calculator.net",
+   "fetchedAt": "2026-11-29T15:42:17.744Z",
+   "title": "Probability Calculator",
+   "metaDescription": "This calculator can calculate the probability of two events, as well as that of a normal distribution. Also, learn more about different types of probabilities.",
+   "canonical": null,
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Probability Calculator"
+   ],
+   "h2": [
+    "Probability of Two Events",
+    "Probability Solver for Two Events",
+    "Probability of a Series of Independent Events",
+    "Probability of a Normal Distribution",
+    "Probability of Two Events",
+    "Normal Distribution"
+   ],
+   "h3": [
+    "Complement of A and B",
+    "Intersection of A and B",
+    "Union of A and B",
+    "Exclusive OR of A and B"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Probability Calculator"
+    },
+    {
+     "level": 2,
+     "text": "Probability of Two Events"
+    },
+    {
+     "level": 2,
+     "text": "Probability Solver for Two Events"
+    },
+    {
+     "level": 2,
+     "text": "Probability of a Series of Independent Events"
+    },
+    {
+     "level": 2,
+     "text": "Probability of a Normal Distribution"
+    },
+    {
+     "level": 2,
+     "text": "Probability of Two Events"
+    },
+    {
+     "level": 3,
+     "text": "Complement of A and B"
+    },
+    {
+     "level": 3,
+     "text": "Intersection of A and B"
+    },
+    {
+     "level": 3,
+     "text": "Union of A and B"
+    },
+    {
+     "level": 3,
+     "text": "Exclusive OR of A and B"
+    },
+    {
+     "level": 2,
+     "text": "Normal Distribution"
+    }
+   ],
+   "wordCount": 3031,
+   "avgSentenceWords": 45,
+   "faqs": [],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "probability",
+     "weight": 61
+    },
+    {
+     "term": "events",
+     "weight": 23
+    },
+    {
+     "term": "normal distribution",
+     "weight": 20
+    },
+    {
+     "term": "event",
+     "weight": 18
+    },
+    {
+     "term": "calculator",
+     "weight": 16
+    },
+    {
+     "term": "distribution",
+     "weight": 16
+    },
+    {
+     "term": "normal",
+     "weight": 15
+    },
+    {
+     "term": "mutually exclusive",
+     "weight": 15
+    },
+    {
+     "term": "between",
+     "weight": 13
+    },
+    {
+     "term": "number",
+     "weight": 13
+    },
+    {
+     "term": "case",
+     "weight": 12
+    },
+    {
+     "term": "exclusive",
+     "weight": 12
+    },
+    {
+     "term": "standard",
+     "weight": 11
+    },
+    {
+     "term": "marble",
+     "weight": 11
+    },
+    {
+     "term": "both",
+     "weight": 10
+    },
+    {
+     "term": "mutually",
+     "weight": 10
+    },
+    {
+     "term": "given",
+     "weight": 10
+    },
+    {
+     "term": "example",
+     "weight": 10
+    },
+    {
+     "term": "probabilities",
+     "weight": 9
+    },
+    {
+     "term": "above",
+     "weight": 9
+    },
+    {
+     "term": "black marble",
+     "weight": 9
+    },
+    {
+     "term": "table",
+     "weight": 9
+    },
+    {
+     "term": "value",
+     "weight": 9
+    },
+    {
+     "term": "values",
+     "weight": 8
+    },
+    {
+     "term": "occur",
+     "weight": 8
+    },
+    {
+     "term": "confidence",
+     "weight": 8
+    },
+    {
+     "term": "mean",
+     "weight": 8
+    },
+    {
+     "term": "black",
+     "weight": 8
+    },
+    {
+     "term": "blue",
+     "weight": 8
+    },
+    {
+     "term": "standard deviation",
+     "weight": 8
+    }
+   ],
+   "claims": [
+    "Probability of A: P(A) Probability of B: P(B) Please input values between 0 and 1.",
+    "Probability Solver for Two Events Please provide any 2 values below to calculate the rest probabilities of two independent events.",
+    "Consider the probability of rolling a 4 and 6 on a single roll of a die; it is not possible.",
+    "To find the probability that two separate rolls of a die result in 6 each time: P(A ∩ B) = P(A) × P(B) 1 6 × 1 6 = 0.0278 The calculator provided considers the case where the probabilities are independent.",
+    "In this case: P(A U B) = P(A) + P(B) - P(A ∩ B) Using the example of rolling dice again, find the probability that an even number or a number that is a multiple of 3 is rolled.",
+    "Normal Distribution The normal distribution or Gaussian distribution is a continuous probability distribution that follows the function of: where μ is the mean and σ2 is the variance.",
+    "P in the diagram above); for example, the probability of the height of a male student is between 5 and 6 feet in a college.",
+    "The table below provides the probability that a statistic is between 0 and Z, where 0 is the mean in the standard normal distribution.",
+    "Thus, the probability of a value falling between 0 and 2 is 0.47725 , while a value between 0 and 1 has a probability of 0.34134."
+   ],
+   "schemaTypes": [
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "schemaFormats": [
+    "microdata"
+   ],
+   "tables": 16,
+   "lists": 0,
+   "images": 9,
+   "videos": 0,
+   "calculatorInputs": [
+    "cal1pa",
+    "cal1pb",
+    "cal3pa",
+    "cal3pb",
+    "cal3na",
+    "cal3nb",
+    "cal3and",
+    "cal3or",
+    "cal3xor",
+    "cal3nab",
+    "cal4pa",
+    "cal4par",
+    "cal4pb",
+    "cal4pbr",
+    "val2mean",
+    "val2deviation",
+    "val2lb",
+    "val2rb"
+   ],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": 32,
+   "actions": {
+    "print": false,
+    "share": false,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": false,
+    "costEstimate": false,
+    "chart": true,
+    "definitions": true,
+    "tips": false
+   },
+   "eeat": {
+    "author": null,
+    "published": null,
+    "modified": null,
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 31,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 1,
+    "viewport": true,
+    "breadcrumbs": true
+   },
+   "links": {
+    "internal": 20,
+    "external": 0,
+    "contentInternal": 20,
+    "contentExternal": 0,
+    "internalAnchors": [
+     "sign in",
+     "home",
+     "math",
+     "probability calculator",
+     "Standard Deviation Calculator",
+     "Sample Size Calculator",
+     "Statistics Calculator",
+     "standard deviation",
+     "Sample Size Calculator for Proportions",
+     "Math Calculators",
+     "Scientific",
+     "Fraction",
+     "Percentage",
+     "Triangle",
+     "Volume",
+     "Standard Deviation",
+     "Random Number Generator",
+     "More Math Calculators",
+     "Financial",
+     "Fitness and Health"
+    ],
+    "internalSample": [
+     "https://www.calculator.net/",
+     "https://www.calculator.net/my-account/sign-in.php",
+     "https://www.calculator.net/math-calculator.html",
+     "https://www.calculator.net/probability-calculator.html",
+     "https://www.calculator.net/standard-deviation-calculator.html",
+     "https://www.calculator.net/sample-size-calculator.html",
+     "https://www.calculator.net/statistics-calculator.html",
+     "https://www.calculator.net/scientific-calculator.html",
+     "https://www.calculator.net/fraction-calculator.html",
+     "https://www.calculator.net/percent-calculator.html",
+     "https://www.calculator.net/triangle-calculator.html",
+     "https://www.calculator.net/volume-calculator.html",
+     "https://www.calculator.net/random-number-generator.html",
+     "https://www.calculator.net/financial-calculator.html",
+     "https://www.calculator.net/fitness-and-health-calculator.html",
+     "https://www.calculator.net/other-calculator.html",
+     "https://www.calculator.net/about-us.html",
+     "https://www.calculator.net/sitemap.html",
+     "https://www.calculator.net/about-us.html#terms",
+     "https://www.calculator.net/about-us.html#privacy"
+    ],
+    "externalSample": []
+   },
+   "pageType": "tool + guide",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  },
+  "https://www.calculator.io/probability-calculator": {
+   "url": "https://www.calculator.io/probability-calculator",
+   "finalUrl": "https://www.calculator.io/probability-calculator/",
+   "mode": "offline-parse",
+   "domain": "www.calculator.io",
+   "fetchedAt": "2026-11-29T15:42:23.737Z",
+   "title": "Probability Calculator",
+   "metaDescription": "Easily calculate the likelihood of single or multiple events, normal distributions, and winning odds with our free, accurate Probability Calculator.",
+   "canonical": "https://www.calculator.io/probability-calculator/",
+   "robotsMeta": "index, follow",
+   "lang": "en",
+   "h1": [
+    "Probability Calculator"
+   ],
+   "h2": [
+    "A Complete Guide to Calculating Probability and Normal Distributions",
+    "Table of Contents",
+    "How to Use the Probability Calculators",
+    "Rules of Event Operations",
+    "Example: Event Operations",
+    "Complement of an Event",
+    "Intersection of Events",
+    "Independent Events",
+    "Union of Events",
+    "Normal Distribution",
+    "Calculating the Probability of a Normal Distribution",
+    "Example: Normal Distribution"
+   ],
+   "h3": [
+    "Probability of Two Events Calculator",
+    "Probability Solver for Two Events",
+    "Probability of a Series of Independent Events",
+    "Probability of a Normal Distribution"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Probability Calculator"
+    },
+    {
+     "level": 2,
+     "text": "A Complete Guide to Calculating Probability and Normal Distributions"
+    },
+    {
+     "level": 2,
+     "text": "Table of Contents"
+    },
+    {
+     "level": 2,
+     "text": "How to Use the Probability Calculators"
+    },
+    {
+     "level": 3,
+     "text": "Probability of Two Events Calculator"
+    },
+    {
+     "level": 3,
+     "text": "Probability Solver for Two Events"
+    },
+    {
+     "level": 3,
+     "text": "Probability of a Series of Independent Events"
+    },
+    {
+     "level": 3,
+     "text": "Probability of a Normal Distribution"
+    },
+    {
+     "level": 2,
+     "text": "Rules of Event Operations"
+    },
+    {
+     "level": 2,
+     "text": "Example: Event Operations"
+    },
+    {
+     "level": 2,
+     "text": "Complement of an Event"
+    },
+    {
+     "level": 2,
+     "text": "Intersection of Events"
+    },
+    {
+     "level": 2,
+     "text": "Independent Events"
+    },
+    {
+     "level": 2,
+     "text": "Union of Events"
+    },
+    {
+     "level": 2,
+     "text": "Normal Distribution"
+    },
+    {
+     "level": 2,
+     "text": "Calculating the Probability of a Normal Distribution"
+    },
+    {
+     "level": 2,
+     "text": "Example: Normal Distribution"
+    }
+   ],
+   "wordCount": 3061,
+   "avgSentenceWords": 35,
+   "faqs": [],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "probability",
+     "weight": 102
+    },
+    {
+     "term": "events",
+     "weight": 49
+    },
+    {
+     "term": "left",
+     "weight": 46
+    },
+    {
+     "term": "right",
+     "weight": 46
+    },
+    {
+     "term": "app",
+     "weight": 30
+    },
+    {
+     "term": "normal distribution",
+     "weight": 30
+    },
+    {
+     "term": "normal",
+     "weight": 28
+    },
+    {
+     "term": "event",
+     "weight": 28
+    },
+    {
+     "term": "occuring",
+     "weight": 26
+    },
+    {
+     "term": "distribution",
+     "weight": 23
+    },
+    {
+     "term": "calculator",
+     "weight": 22
+    },
+    {
+     "term": "calculators",
+     "weight": 22
+    },
+    {
+     "term": "independent events",
+     "weight": 21
+    },
+    {
+     "term": "student",
+     "weight": 21
+    },
+    {
+     "term": "app free",
+     "weight": 18
+    },
+    {
+     "term": "works offline",
+     "weight": 18
+    },
+    {
+     "term": "independent",
+     "weight": 17
+    },
+    {
+     "term": "both",
+     "weight": 16
+    },
+    {
+     "term": "intersection",
+     "weight": 15
+    },
+    {
+     "term": "free",
+     "weight": 13
+    },
+    {
+     "term": "probability calculator",
+     "weight": 12
+    },
+    {
+     "term": "ask",
+     "weight": 12
+    },
+    {
+     "term": "works",
+     "weight": 12
+    },
+    {
+     "term": "offline",
+     "weight": 12
+    },
+    {
+     "term": "union",
+     "weight": 12
+    },
+    {
+     "term": "business faculty",
+     "weight": 12
+    },
+    {
+     "term": "cap",
+     "weight": 12
+    },
+    {
+     "term": "probabilities",
+     "weight": 11
+    },
+    {
+     "term": "calculator statistics",
+     "weight": 11
+    },
+    {
+     "term": "venn diagram",
+     "weight": 11
+    }
+   ],
+   "claims": [
+    "When an event is absolutely certain to happen, its probability is 1.",
+    "Conversely, when an event is impossible, its probability is 0.",
+    "Consequently, any given event's probability always falls between 0 and 1.",
+    "The total area of the rectangle represents the overall probability of the sample space, which is exactly 1.",
+    "$$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)=0.6+0.3-0.18=0.72$$ Thanks to our Probability of Two Events Calculator and Probability Solver for Two Events, you can perform all these calculations instantly.",
+    "If a student is selected at random, determine the probability of the following scenarios: The student's score is equal to or above 70."
+   ],
+   "schemaTypes": [
+    "Organization",
+    "BreadcrumbList",
+    "WebApplication"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 2,
+   "lists": 4,
+   "images": 36,
+   "videos": 0,
+   "calculatorInputs": [
+    "Link",
+    "select-one",
+    "select-one",
+    "select-one"
+   ],
+   "selectOptionsSample": "probability of two events probability solver for two events series of independent events normal distribution a: p(a) b: p(b) a not occuring: p(a') b not occuring: p(b') a and b both occuring: p(a∩b) a or b or both occur: p(a∪b) a or b occurs but not both: p(aδb) neither a nor b occuring: p((a∪b)') a",
+   "unitToggle": false,
+   "wordsBeforeTool": 106,
+   "actions": {
+    "print": false,
+    "share": false,
+    "download": false,
+    "copy": true,
+    "reset": false
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": true,
+    "costEstimate": false,
+    "chart": true,
+    "definitions": true,
+    "tips": false
+   },
+   "eeat": {
+    "author": null,
+    "published": null,
+    "modified": "2026-10-19T16:20:23+05:00",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 127,
+    "adNetworks": [
+     "adsense"
+    ],
+    "adSlots": 6,
+    "viewport": true,
+    "breadcrumbs": true
+   },
+   "links": {
+    "internal": 61,
+    "external": 4,
+    "contentInternal": 21,
+    "contentExternal": 3,
+    "internalAnchors": [
+     "Dice Roller Miscellaneous",
+     "Z-Score Calculator Statistics",
+     "Combinations Calculator Statistics",
+     "Number Generator Math",
+     "Odds Calculator Statistics",
+     "Permutation Calculator Statistics",
+     "How to Use the Probability Calculators",
+     "Probability of Two Events Calculator",
+     "Probability Solver for Two Events",
+     "Probability of a Series of Independent Events",
+     "Probability of a Normal Distribution",
+     "Rules of Event Operations",
+     "Example: Event Operations",
+     "Complement of an Event",
+     "Intersection of Events",
+     "Independent Events",
+     "Union of Events",
+     "Normal Distribution",
+     "Calculating the Probability of a Normal Distribution",
+     "Example: Normal Distribution"
+    ],
+    "internalSample": [
+     "https://www.calculator.io/ask-ai/",
+     "https://www.calculator.io/dice-roller/",
+     "https://www.calculator.io/z-score-calculator/",
+     "https://www.calculator.io/combinations-calculator/",
+     "https://www.calculator.io/number-generator/",
+     "https://www.calculator.io/odds-calculator/",
+     "https://www.calculator.io/permutation-calculator/",
+     "https://www.calculator.io/probability-calculator/#how-to-use-the-probability-calculators-1",
+     "https://www.calculator.io/probability-calculator/#probability-of-two-events-calculator-2",
+     "https://www.calculator.io/probability-calculator/#probability-solver-for-two-events-3",
+     "https://www.calculator.io/probability-calculator/#probability-of-a-series-of-independent-events-4",
+     "https://www.calculator.io/probability-calculator/#probability-of-a-normal-distribution-5",
+     "https://www.calculator.io/probability-calculator/#rules-of-event-operations-6",
+     "https://www.calculator.io/probability-calculator/#example-event-operations-7",
+     "https://www.calculator.io/probability-calculator/#complement-of-an-event-8",
+     "https://www.calculator.io/probability-calculator/#intersection-of-events-9",
+     "https://www.calculator.io/probability-calculator/#independent-events-10",
+     "https://www.calculator.io/probability-calculator/#union-of-events-11",
+     "https://www.calculator.io/probability-calculator/#normal-distribution-12",
+     "https://www.calculator.io/probability-calculator/#calculating-the-probability-of-a-normal-distribution-13",
+     "https://www.calculator.io/probability-calculator/#example-normal-distribution-14"
+    ],
+    "externalSample": [
+     "https://play.google.com/store/apps/details?id=com.arsidian.calculatorio&referrer=utm_source%3Dcalculator.io%26utm_medium%3Dhouse_ad",
+     "https://apps.apple.com/app/id6814820777",
+     "https://play.google.com/store/apps/details?id=com.arsidian.calculatorio&referrer=utm_source%3Dcalculator.io%26utm_medium%3Dhouse_ad%26utm_content%3Ddesktop"
+    ]
+   },
+   "pageType": "tool + guide",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://www.miniwebtool.com/probability-calculator/": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

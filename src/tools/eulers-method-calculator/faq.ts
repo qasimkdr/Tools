@@ -1,0 +1,9 @@
+export const faq = [
+  { q: "What is Euler's method?", a: "A numerical way to approximate the solution of a first-order differential equation dy/dx = f(x, y) with a starting point y(x₀) = y₀. From each point you move a small step h along the tangent line, whose slope is f(x, y), to estimate the next point." },
+  { q: "What is the Euler's method formula?", a: "xₙ₊₁ = xₙ + h and yₙ₊₁ = yₙ + h·f(xₙ, yₙ). For dy/dx = x + y, y(0) = 1, h = 0.1: y₁ = 1 + 0.1·(0 + 1) = 1.1, y₂ = 1.1 + 0.1·(0.1 + 1.1) = 1.22, and so on." },
+  { q: "How accurate is Euler's method?", a: "It's a first-order method: the error at a fixed end point shrinks roughly in proportion to h, so halving the step about halves the error. For dy/dx = x + y from 0 to 1, h = 0.1 gives an error of about 0.249 (7.2%); improved Euler and RK4 are far more accurate for the same h." },
+  { q: "What is the improved Euler (Heun) method?", a: "It averages the slope at the start of the step with the slope at the predicted end: yₙ₊₁ = yₙ + (h/2)·[f(xₙ, yₙ) + f(xₙ + h, yₙ + h·f(xₙ, yₙ))]. It's second-order, so the error falls with h²." },
+  { q: "What is RK4?", a: "The classic fourth-order Runge–Kutta method combines four slope estimates per step. For smooth equations it's very accurate: for dy/dx = x + y on [0, 1] with h = 0.1, it matches the exact value to about 5 decimal places." },
+  { q: "How do I choose the step size?", a: "Smaller steps are more accurate but need more steps. Try h, then h/2: if the answer barely changes, h is small enough. Very large steps can make the approximation unstable, especially for equations like dy/dx = −10y." },
+  { q: "Can I solve second-order equations?", a: "Not directly here. A second-order equation can be rewritten as a system of two first-order equations, which needs a system solver. This calculator handles one first-order equation y' = f(x, y)." },
+];

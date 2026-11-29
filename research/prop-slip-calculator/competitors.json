@@ -1,0 +1,301 @@
+{
+ "pages": {
+  "https://www.omnicalculator.com/physics/prop-slip": {
+   "url": "https://www.omnicalculator.com/physics/prop-slip",
+   "finalUrl": "https://www.omnicalculator.com/physics/prop-slip",
+   "mode": "offline-parse",
+   "domain": "www.omnicalculator.com",
+   "fetchedAt": "2026-11-29T15:41:50.969Z",
+   "title": "Prop Slip Calculator",
+   "metaDescription": "Use this tool to calculate the prop slip of a boat propeller.",
+   "canonical": "https://www.omnicalculator.com/physics/prop-slip",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Prop Slip Calculator"
+   ],
+   "h2": [
+    "What is prop slip?",
+    "Formula for prop slip calculation",
+    "Boat prop slip calculation example",
+    "How to use this propeller slip calculator",
+    "FAQs"
+   ],
+   "h3": [
+    "How do I calculate prop slip?",
+    "What is the prop slip of a 25-inch pitch prop at 65 mph?",
+    "Does prop slip depend on the boat's speed?",
+    "Can the weather and sea conditions influence prop slip?"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Prop Slip Calculator"
+    },
+    {
+     "level": 2,
+     "text": "What is prop slip?"
+    },
+    {
+     "level": 2,
+     "text": "Formula for prop slip calculation"
+    },
+    {
+     "level": 2,
+     "text": "Boat prop slip calculation example"
+    },
+    {
+     "level": 2,
+     "text": "How to use this propeller slip calculator"
+    },
+    {
+     "level": 2,
+     "text": "FAQs"
+    },
+    {
+     "level": 3,
+     "text": "How do I calculate prop slip?"
+    },
+    {
+     "level": 3,
+     "text": "What is the prop slip of a 25-inch pitch prop at 65 mph?"
+    },
+    {
+     "level": 3,
+     "text": "Does prop slip depend on the boat's speed?"
+    },
+    {
+     "level": 3,
+     "text": "Can the weather and sea conditions influence prop slip?"
+    }
+   ],
+   "wordCount": 1228,
+   "avgSentenceWords": 25,
+   "faqs": [
+    "How do I calculate prop slip?",
+    "What is the prop slip of a 25-inch pitch prop at 65 mph?",
+    "Does prop slip depend on the boat's speed?",
+    "Can the weather and sea conditions influence prop slip?",
+    "What is prop slip?"
+   ],
+   "faqSchemaCount": 4,
+   "topics": [
+    {
+     "term": "speed",
+     "weight": 56
+    },
+    {
+     "term": "slip",
+     "weight": 48
+    },
+    {
+     "term": "prop",
+     "weight": 46
+    },
+    {
+     "term": "prop slip",
+     "weight": 42
+    },
+    {
+     "term": "pitch",
+     "weight": 38
+    },
+    {
+     "term": "gear ratio",
+     "weight": 30
+    },
+    {
+     "term": "theoretical speed",
+     "weight": 30
+    },
+    {
+     "term": "theoretical",
+     "weight": 29
+    },
+    {
+     "term": "boat",
+     "weight": 27
+    },
+    {
+     "term": "prop pitch",
+     "weight": 24
+    },
+    {
+     "term": "engine",
+     "weight": 23
+    },
+    {
+     "term": "ratio",
+     "weight": 22
+    },
+    {
+     "term": "gear",
+     "weight": 20
+    },
+    {
+     "term": "propeller",
+     "weight": 19
+    },
+    {
+     "term": "boat speed",
+     "weight": 18
+    },
+    {
+     "term": "actual",
+     "weight": 18
+    },
+    {
+     "term": "rpm",
+     "weight": 15
+    },
+    {
+     "term": "engine rpm",
+     "weight": 15
+    },
+    {
+     "term": "calculate",
+     "weight": 13
+    },
+    {
+     "term": "calculator",
+     "weight": 12
+    },
+    {
+     "term": "actual speed",
+     "weight": 12
+    },
+    {
+     "term": "theoretical boat",
+     "weight": 11
+    },
+    {
+     "term": "propeller slip",
+     "weight": 11
+    },
+    {
+     "term": "slip calculator",
+     "weight": 9
+    },
+    {
+     "term": "rpm gear",
+     "weight": 9
+    },
+    {
+     "term": "geometrical pitch",
+     "weight": 9
+    },
+    {
+     "term": "mph",
+     "weight": 9
+    },
+    {
+     "term": "geometrical",
+     "weight": 8
+    },
+    {
+     "term": "speed actual",
+     "weight": 8
+    },
+    {
+     "term": "boat prop",
+     "weight": 8
+    }
+   ],
+   "claims": [
+    "slip = g e o m e t r i c a l p i t c h − a c t u a l p i t c h geometrical pitch × 100 slip=geometrical pitchgeometricalpitch​−actualpitch​​×100 It is common to find boat propellers with a prop slip of 10%-20%.",
+    "If the actual top speed is 60 mph and the gear ratio is 2:1, calculate the prop slip if the pitch of the propeller is 24 inches.",
+    "For instance, by entering an engine speed of 6000 rpm, a 2:1 gear ratio, and a prop pitch of 24 inches, we get the theoretical boat speed of 68.18 mph.",
+    "Then, by entering the actual boat speed at 60 mph, we can immediately determine that the prop slip is 12%.",
+    "Multiply the result by 100 to get the prop slip as a percentage.",
+    "The prop slip of a 25-inch pitch prop at 65 mph is 8.48%, assuming the engine speed is 6000 rpm, and the gear ratio is 2:1.",
+    "At top speed, it is common for propellers to have a slip of 10%-20%."
+   ],
+   "schemaTypes": [
+    "Article",
+    "FAQPage"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 0,
+   "lists": 6,
+   "images": 0,
+   "videos": 0,
+   "calculatorInputs": [],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": null,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": true,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": true,
+    "tips": false
+   },
+   "eeat": {
+    "author": "Krishna Nelaturu",
+    "published": "2024-03-31T08:03:40.819Z",
+    "modified": "2026-09-22T17:09:03.844Z",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 643,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": false
+   },
+   "links": {
+    "internal": 22,
+    "external": 1,
+    "contentInternal": 6,
+    "contentExternal": 1,
+    "internalAnchors": [
+     "prop pitch calculator",
+     "average piston speed",
+     "thread pitch calculator",
+     "Gear ratio",
+     "engine cc calculator",
+     "thrust to weight ratio calculator"
+    ],
+    "internalSample": [
+     "https://www.omnicalculator.com/physics/prop-pitch",
+     "https://www.omnicalculator.com/physics/piston-speed",
+     "https://www.omnicalculator.com/construction/thread-pitch",
+     "https://www.omnicalculator.com/physics/gear-ratio",
+     "https://www.omnicalculator.com/physics/engine-displacement",
+     "https://www.omnicalculator.com/physics/thrust-weight"
+    ],
+    "externalSample": [
+     "https://google.com/preferences/source?q=omnicalculator.com"
+    ]
+   },
+   "pageType": "tool (JS-rendered; inputs not parsed)",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://www.firgelliauto.com/blogs/engineering-calculators/prop-slip-calculator": [
+   "unreachable (fetch failed)"
+  ],
+  "https://goodcalculators.com/boat-prop-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://continuouswave.com/calculators/propCalc.php": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}
