@@ -22,7 +22,9 @@
     "roadmap:overlap": "python3 -I scripts/check-overlap.py",
     "tools:count": "node scripts/count-tools.mjs",
     "seo:self": "node scripts/seo/self-score.mjs",
-    "seo:gaps": "node scripts/seo/gaps.mjs"
+    "seo:gaps": "node scripts/seo/gaps.mjs",
+    "seo:record-text": "node scripts/seo/record-text.mjs",
+    "seo:screens": "node scripts/seo/screens.mjs"
   },
   "dependencies": {
     "mathjs": "15.2.0",

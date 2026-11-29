@@ -65,16 +65,20 @@ You get: primary keyword, volume, KD, all merged keywords (≤40), competitor UR
 
 ## Step 4 — Write content (`Content.tsx`, `faq.ts`) → follow `04-CONTENT-TEMPLATE.md`
 
-4. Do NOT edit live tools to add reverse links (live tools are frozen). Put strong matches in the NEW tool's `related`; the engine scores reciprocal links, so live pages' auto-generated related blocks pick the new tool up without touching their files.
-1. `src/tools/<slug>/meta.ts` (ToolMeta: title ≤60, description 140–160, category, keywords, `related` 2–6 slugs).
-   `related` may name unpublished slugs (ignored until they go live, then links appear automatically).
+1. `src/tools/<slug>/meta.ts` (ToolMeta: title ≤60, description 140–160, category, keywords, `related` 2–6 slugs,
+   `publishAt: "2099-01-01T12:00:00+05:00"` as a placeholder until `npm run schedule` sets the real slot).
+   `related` and body links may only point to tools that are live or publish EARLIER (`scripts/check-schedule.mjs`).
    `sources`: 1–3 official/primary references (`{ name, url }`, prefer .gov/.edu/standards bodies, else Wikipedia) rendered
    as a "Sources" list. Only URLs returned by a search or already verified — never guess a URL. Byline/author (Mohammad Qasim,
    Founder & Editor) and the Copy/Share/Print result actions come from `ToolLayout`/`ResultCard` automatically.
-2. `src/app/<slug>/page.tsx`: copy `src/app/days-from-today/page.tsx`, change imports + intro.
-3. Add to `TOOLS` in `src/tools/registry.ts`.
-4. Add the reverse link: put the new slug into `related` of 1–3 existing live tools that match.
+2. Page module at `src/tools/<slug>/page.tsx` (copy another tool's `page.tsx`, change imports + intro). NEVER create
+   `src/app/<slug>/` and NEVER add scheduled tools to `src/tools/registry.ts`: the prebuild generates the route and
+   `scheduled-registry.ts` once `publishAt` has passed (CLAUDE.md, Architecture).
+3. Date-dependent tools take `buildISO` (page passes `BUILD_ISO` from `@/lib/build`; calculator uses `useToday(buildISO)`).
+4. Do NOT edit live tools to add reverse links (live tools are frozen). Put strong matches in the NEW tool's `related`; the
+   engine scores reciprocal links, so live pages' auto-generated related blocks pick the new tool up without touching their files.
 5. If a new category gets its first tool, its hub page/nav links appear automatically.
+6. After all checks pass: `npm run schedule -- --slugs a,b,c --per-day 3-3` (see `08-SESSION-HANDBOOK.md` for the exact routine).
 
 ## Step 6 — QA gate (all must pass)
 - `npm run lint && npm run build` → 0 errors.
@@ -82,7 +86,8 @@ You get: primary keyword, volume, KD, all merged keywords (≤40), competitor UR
 - `grep -c '<url>' out/sitemap.xml` increased.
 - `npm run test:e2e` passes (SEO checks on every sitemap URL, internal links, no console errors, no mobile overflow).
   Add a functional spec `tests/e2e/<slug>.spec.ts` with 2–3 hand-verified calculations.
-- Screenshot desktop+mobile, light+dark for a visual check.
+- Screenshot desktop+mobile, light+dark: serve `out/` on :4173, `npm run seo:screens -- <dir> <slugs>` (also flags page errors
+  and horizontal overflow on phones; tables in articles should have ≤4 columns).
 - `npm run seo:gaps -- --slugs <new slugs>` (Step 2.5): no unreviewed ✗ left in `research/<slug>/gaps.md`.
 - `npm run seo:self -- --slugs <new slugs>` (serve `out/` on :4173): our page must score ≥ the best researched competitor
   on the same rubric (`research/SELF-SCORE.md`). If behind, fix the real gap (content, sources, features), not the wording.

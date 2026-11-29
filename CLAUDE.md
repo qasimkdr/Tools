@@ -2,9 +2,13 @@
 
 Static Next.js 16 calculator site (`output: "export"`). Goal: rank on Google + AdSense approval. Quality > quantity.
 
+**New session? Read `docs/08-SESSION-HANDBOOK.md` first**: what the owner's short commands mean ("Next 5" = build 5,
+schedule 3 + 2 over two days), the exact batch routine and commands, the report format, gotchas, and what is already set up.
+
 ## Read-on-demand docs (don't load all of them every time)
 | Task | Read |
 |---|---|
+| Start of a session / "Next N" / report format | `docs/08-SESSION-HANDBOOK.md` |
 | Build the next tool | `docs/03-TOOL-BUILD-WORKFLOW.md` (the full checklist; it links to the others) |
 | Write the article/FAQ | `docs/04-CONTENT-TEMPLATE.md` |
 | SEO decisions / is a skill's advice outdated? | `docs/01-SEO-RULES.md` |
@@ -40,13 +44,19 @@ Rows with status `hold` are policy-sensitive: never build without the owner's OK
 - `npm run build` → static site in `out/` (includes `sitemap.xml`, `robots.txt`). Must pass before commit.
 - **FREE MODE research (current):** `npm run seo:batch -- next --size 5` → WebSearch each keyword → `npm run seo:record -- --slug <id> --kw "…" --file r.json`
   → `npm run seo:batch -- run --size 5` → reports in `research/<id>/report.md`, progress in `research/INDEX.md`.
-  After building: `npm run seo:gaps -- --slugs <ids>` → feature-parity checklist `research/<id>/gaps.md` (rule 12). `npm run seo:check` = browser health check.
+  Many keywords at once: `npm run seo:record-text -- <file.txt>` ("## slug|keyword" then "title|url" lines).
+  After building: `npm run seo:gaps -- --slugs <ids>` → feature-parity checklist `research/<id>/gaps.md` (rule 12).
+  Screenshots + phone-overflow check: serve `out/` on :4173, `npm run seo:screens -- <dir> <slugs>`. `npm run seo:check` = browser health check.
   Details: `docs/07-SEO-RESEARCH-PIPELINE.md`.
   Paid mode later: `npm run seo:research -- --slug <slug>` (DataForSEO).
 - `npm run test:e2e` → Playwright SEO + functional tests on the static build (desktop + mobile). Must pass before commit.
   With scheduled tools in the queue: `SHOW_SCHEDULED=1 npm run build && npm run test:e2e` (tests the whole queue), then
   `npm run build && node scripts/check-links.mjs` (production view: no live page links to a hidden tool).
 - `npm run lint` (tsc). `npm run roadmap` regenerates roadmap from `data/source/*.xlsx`.
+- Sitemaps: `/sitemap.xml` + identical `/sitemap-v2.xml` (npm `postbuild`, `scripts/publish-sitemap-copy.mjs`); robots.txt lists
+  both; Search Console reads v2 (Success). Keep both.
+- Ahrefs Web Analytics: script in `src/app/layout.tsx` `<head>`, only when `NEXT_PUBLIC_AHREFS_KEY` is set (netlify.toml), so
+  test builds have no third-party script.
 - Hosting: Netlify (`netlify.toml`, publish `out`), auto-deploys `main`; daily rebuild via build hook in `.github/workflows/daily-build.yml`.
 - IndexNow (Bing): key file `public/271741e4e3c340c1a727f239846ca9c1.txt`, `scripts/indexnow.mjs`; pushes to main submit changed pages, Actions → daily-build → Run workflow with "indexnow_all" submits everything.
 - Visual check: `cd out && python3 -m http.server 4173` + Playwright screenshot (desktop 1366 + mobile 390, light + dark).
@@ -81,3 +91,6 @@ Rows with status `hold` are policy-sensitive: never build without the owner's OK
    built or logged as skipped with a reason (irrelevant, filler essay, unverifiable data, unsafe). Never copy their text,
    never invent data to match a feature. Word count is NOT a target (owner, 2026-11-26): fewer words than competitors is
    fine; match their features and topics, never pad. Details: `docs/03-TOOL-BUILD-WORKFLOW.md` Step 2.5.
+13. Environment (owner, 2026-11): the owner DECLINED allowlisting `mathico.xyz` and `pacompendium.com`: don't ask again; ask the
+   owner for screenshots of live pages/Search Console instead. Never print or commit the Netlify build-hook URL (secret).
+   Search Console is judged on 7/28-day daily views; never change live pages because of short dips (docs/08 §8).
