@@ -1,0 +1,150 @@
+{
+ "keywords": {
+  "rate buydown calculator": {
+   "fetchedAt": "2026-11-29T18:16:44.252Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 720,
+   "fileKd": 10,
+   "fileIntent": "C",
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://www.guildmortgage.com/mortgage-calculators/temporary-buydown-calculator/",
+     "domain": "www.guildmortgage.com",
+     "title": "Temporary Buydown Calculator",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://www.thetruthaboutmortgage.com/mortgage-rate-buydown-calculator/",
+     "domain": "www.thetruthaboutmortgage.com",
+     "title": "mortgage rate buydown calculator",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://www.lower.com/mortgages/calculators/temporary-buydown-calculator?p=3",
+     "domain": "www.lower.com",
+     "title": "Temporary Buydown Calculator",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://www.penfed.org/mortgage/interest-rate-buydown-calculator",
+     "domain": "www.penfed.org",
+     "title": "Interest Rate Buydown Calculator",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://lo.primelending.com/cvo/calculators/buydown-calculator",
+     "domain": "lo.primelending.com",
+     "title": "Buydown Calculator",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://capcenter.com/calculators/temporary-buydown-calculator",
+     "domain": "capcenter.com",
+     "title": "Temporary Buydown Calculator",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://www.thinkglink.com/tools-old/buydown-calculator/",
+     "domain": "www.thinkglink.com",
+     "title": "buydown calculator",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://www.newamericanfunding.com/calculators/buydown-calculator/",
+     "domain": "www.newamericanfunding.com",
+     "title": "What is a mortgage buydown?",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "rate-buydown-calculator",
+ "page": "rate-buydown-calculator",
+ "category": "finance",
+ "name": "Rate Buydown Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T18:16:44.253Z",
+ "topCompetitors": [
+  {
+   "domain": "guildmortgage.com",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://www.guildmortgage.com/mortgage-calculators/temporary-buydown-calculator/"
+   ]
+  },
+  {
+   "domain": "thetruthaboutmortgage.com",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://www.thetruthaboutmortgage.com/mortgage-rate-buydown-calculator/"
+   ]
+  },
+  {
+   "domain": "lower.com",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://www.lower.com/mortgages/calculators/temporary-buydown-calculator?p=3"
+   ]
+  },
+  {
+   "domain": "penfed.org",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://www.penfed.org/mortgage/interest-rate-buydown-calculator"
+   ]
+  },
+  {
+   "domain": "primelending.com",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://lo.primelending.com/cvo/calculators/buydown-calculator"
+   ]
+  },
+  {
+   "domain": "capcenter.com",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://capcenter.com/calculators/temporary-buydown-calculator"
+   ]
+  },
+  {
+   "domain": "thinkglink.com",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://www.thinkglink.com/tools-old/buydown-calculator/"
+   ]
+  },
+  {
+   "domain": "newamericanfunding.com",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://www.newamericanfunding.com/calculators/buydown-calculator/"
+   ]
+  }
+ ]
+}

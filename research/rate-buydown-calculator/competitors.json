@@ -1,0 +1,20 @@
+{
+ "pages": {},
+ "failed": {
+  "https://www.guildmortgage.com/mortgage-calculators/temporary-buydown-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.thetruthaboutmortgage.com/mortgage-rate-buydown-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.penfed.org/mortgage/interest-rate-buydown-calculator": [
+   "unreachable (fetch failed)"
+  ],
+  "https://capcenter.com/calculators/temporary-buydown-calculator": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.newamericanfunding.com/calculators/buydown-calculator/": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

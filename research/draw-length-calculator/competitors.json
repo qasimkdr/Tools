@@ -1,0 +1,296 @@
+{
+ "pages": {
+  "https://www.omnicalculator.com/health/draw-length": {
+   "url": "https://www.omnicalculator.com/health/draw-length",
+   "finalUrl": "https://www.omnicalculator.com/health/draw-length",
+   "mode": "offline-parse",
+   "domain": "www.omnicalculator.com",
+   "fetchedAt": "2026-11-29T18:17:38.530Z",
+   "title": "Draw Length Calculator",
+   "metaDescription": "Our draw length calculator helps you determine your ideal draw length, ensuring the perfect fit for your archery equipment and improved performance.",
+   "canonical": "https://www.omnicalculator.com/health/draw-length",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Draw Length Calculator"
+   ],
+   "h2": [
+    "What is draw length?",
+    "How to calculate draw length — How do you figure out bow draw length?",
+    "Why is draw length important in archery?",
+    "FAQs"
+   ],
+   "h3": [
+    "What is the draw length when the wingspan is 100 inches?",
+    "How do I calculate the draw length?",
+    "What happens if my draw length is too short or too long?",
+    "How do I choose arrows based on my draw length?"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Draw Length Calculator"
+    },
+    {
+     "level": 2,
+     "text": "What is draw length?"
+    },
+    {
+     "level": 2,
+     "text": "How to calculate draw length — How do you figure out bow draw length?"
+    },
+    {
+     "level": 2,
+     "text": "Why is draw length important in archery?"
+    },
+    {
+     "level": 2,
+     "text": "FAQs"
+    },
+    {
+     "level": 3,
+     "text": "What is the draw length when the wingspan is 100 inches?"
+    },
+    {
+     "level": 3,
+     "text": "How do I calculate the draw length?"
+    },
+    {
+     "level": 3,
+     "text": "What happens if my draw length is too short or too long?"
+    },
+    {
+     "level": 3,
+     "text": "How do I choose arrows based on my draw length?"
+    }
+   ],
+   "wordCount": 814,
+   "avgSentenceWords": 17,
+   "faqs": [
+    "What is the draw length when the wingspan is 100 inches?",
+    "How do I calculate the draw length?",
+    "What happens if my draw length is too short or too long?",
+    "How do I choose arrows based on my draw length?",
+    "What is draw length?",
+    "How to calculate draw length — How do you figure out bow draw length?",
+    "Why is draw length important in archery?"
+   ],
+   "faqSchemaCount": 4,
+   "topics": [
+    {
+     "term": "draw length",
+     "weight": 57
+    },
+    {
+     "term": "length",
+     "weight": 39
+    },
+    {
+     "term": "draw",
+     "weight": 38
+    },
+    {
+     "term": "wingspan",
+     "weight": 11
+    },
+    {
+     "term": "inches",
+     "weight": 11
+    },
+    {
+     "term": "calculator",
+     "weight": 8
+    },
+    {
+     "term": "too",
+     "weight": 8
+    },
+    {
+     "term": "body",
+     "weight": 7
+    },
+    {
+     "term": "archery",
+     "weight": 6
+    },
+    {
+     "term": "calculate",
+     "weight": 6
+    },
+    {
+     "term": "bow",
+     "weight": 6
+    },
+    {
+     "term": "too short",
+     "weight": 6
+    },
+    {
+     "term": "too long",
+     "weight": 6
+    },
+    {
+     "term": "help",
+     "weight": 5
+    },
+    {
+     "term": "arrow",
+     "weight": 5
+    },
+    {
+     "term": "calculation",
+     "weight": 5
+    },
+    {
+     "term": "point",
+     "weight": 5
+    },
+    {
+     "term": "bowstring",
+     "weight": 5
+    },
+    {
+     "term": "ideal draw",
+     "weight": 5
+    },
+    {
+     "term": "length formula",
+     "weight": 5
+    },
+    {
+     "term": "ideal",
+     "weight": 4
+    },
+    {
+     "term": "performance",
+     "weight": 4
+    },
+    {
+     "term": "measurement",
+     "weight": 4
+    },
+    {
+     "term": "arrows",
+     "weight": 4
+    },
+    {
+     "term": "short",
+     "weight": 4
+    },
+    {
+     "term": "long",
+     "weight": 4
+    },
+    {
+     "term": "length calculator",
+     "weight": 3
+    },
+    {
+     "term": "optimal performance",
+     "weight": 3
+    },
+    {
+     "term": "arrow speed",
+     "weight": 3
+    },
+    {
+     "term": "have",
+     "weight": 3
+    }
+   ],
+   "claims": [
+    "Next, once you have your wingspan measurement, you can use the draw length formula below to calculate the draw length: Draw length = Wingspan / 2.5 Hence, in this instance, the Draw length is 70 inches / 2.5 = 28 inches.",
+    "Based on the calculation, your draw length is 28 inches.",
+    "This means that the distance measured from the nocking point on the bowstring to your grip's pivot point when the bowstring is fully drawn back is 28 inches.",
+    "The draw length will be 40 inches when your wingspan is 100 inches.",
+    "You can calculate the draw length in just 2 steps: Determine your wingspan in inches.",
+    "Your arrow length should be 1 to 2 inches longer than your draw length."
+   ],
+   "schemaTypes": [
+    "Article",
+    "FAQPage"
+   ],
+   "schemaFormats": [
+    "JSON-LD"
+   ],
+   "tables": 0,
+   "lists": 5,
+   "images": 1,
+   "videos": 0,
+   "calculatorInputs": [],
+   "selectOptionsSample": "",
+   "unitToggle": false,
+   "wordsBeforeTool": null,
+   "actions": {
+    "print": false,
+    "share": true,
+    "download": false,
+    "copy": false,
+    "reset": true
+   },
+   "content": {
+    "formula": true,
+    "examples": true,
+    "stepByStep": true,
+    "costEstimate": false,
+    "chart": false,
+    "definitions": true,
+    "tips": true
+   },
+   "eeat": {
+    "author": "Wei Bin Loo",
+    "published": "2024-12-29T18:56:36.493Z",
+    "modified": "2026-08-17T14:46:14.387Z",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 410,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": false
+   },
+   "links": {
+    "internal": 20,
+    "external": 1,
+    "contentInternal": 4,
+    "contentExternal": 1,
+    "internalAnchors": [
+     "arrow speed calculator",
+     "arrow FOC calculator",
+     "body frame size calculator",
+     "bedridden patient height calculator"
+    ],
+    "internalSample": [
+     "https://www.omnicalculator.com/physics/arrow-speed",
+     "https://www.omnicalculator.com/sports/foc",
+     "https://www.omnicalculator.com/health/body-frame-size",
+     "https://www.omnicalculator.com/health/estimate-height-in-bedridden-patients"
+    ],
+    "externalSample": [
+     "https://google.com/preferences/source?q=omnicalculator.com"
+    ]
+   },
+   "pageType": "tool (JS-rendered; inputs not parsed)",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://bowhuntamerica.com/tools/draw-length-calculator": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.sportsmans.com/bow-draw-length-chart": [
+   "unreachable (fetch failed)"
+  ],
+  "https://n1outdoors.com/bow-draw-length-measurement-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://everycalculators.com/draw-length-calculator.html": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

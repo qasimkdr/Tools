@@ -1,0 +1,150 @@
+{
+ "keywords": {
+  "cardiac output calculator": {
+   "fetchedAt": "2026-11-29T18:16:44.463Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 1000,
+   "fileKd": 14,
+   "fileIntent": "I",
+   "semrushCompetitor": null,
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://www.pearson.com/channels/it/calculators/cardiac-output-calculator",
+     "domain": "www.pearson.com",
+     "title": "cardiac output calculator",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://omnicalculator.com/health/cardiac-output",
+     "domain": "omnicalculator.com",
+     "title": "Cardiac Output Calculator",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://www.msdmanuals.com/iframe/manual/medical-calculators/cardiacoutput_mc.htm",
+     "domain": "www.msdmanuals.com",
+     "title": "Cardiac Output MultiCalc",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://www.merckmanuals.com/medical-calculators/CardiacOutput.htm",
+     "domain": "www.merckmanuals.com",
+     "title": "Cardiac Output",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://www.learningaboutelectronics.com/Articles/Cardiac-output-calculator.php",
+     "domain": "www.learningaboutelectronics.com",
+     "title": "Cardiac Output Calculator",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://e-echocardiography.com/calculators/myocardial-performance/cardiac-output",
+     "domain": "e-echocardiography.com",
+     "title": "cardiac output",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://qxmd.com/calculate/calculator_892/cardiac-output-fick-method",
+     "domain": "qxmd.com",
+     "title": "Cardiac output - Fick method",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://www.physiologyweb.com/calculators/cardiac_output_calculator.html",
+     "domain": "www.physiologyweb.com",
+     "title": "Cardiac Output Calculator",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "cardiac-output-calculator",
+ "page": "cardiac-output-calculator",
+ "category": "health",
+ "name": "Cardiac Output Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T18:16:44.464Z",
+ "topCompetitors": [
+  {
+   "domain": "pearson.com",
+   "bestRank": 1,
+   "keywords": 1,
+   "urls": [
+    "https://www.pearson.com/channels/it/calculators/cardiac-output-calculator"
+   ]
+  },
+  {
+   "domain": "omnicalculator.com",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://omnicalculator.com/health/cardiac-output"
+   ]
+  },
+  {
+   "domain": "msdmanuals.com",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://www.msdmanuals.com/iframe/manual/medical-calculators/cardiacoutput_mc.htm"
+   ]
+  },
+  {
+   "domain": "merckmanuals.com",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://www.merckmanuals.com/medical-calculators/CardiacOutput.htm"
+   ]
+  },
+  {
+   "domain": "learningaboutelectronics.com",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://www.learningaboutelectronics.com/Articles/Cardiac-output-calculator.php"
+   ]
+  },
+  {
+   "domain": "e-echocardiography.com",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://e-echocardiography.com/calculators/myocardial-performance/cardiac-output"
+   ]
+  },
+  {
+   "domain": "qxmd.com",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://qxmd.com/calculate/calculator_892/cardiac-output-fick-method"
+   ]
+  },
+  {
+   "domain": "physiologyweb.com",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://www.physiologyweb.com/calculators/cardiac_output_calculator.html"
+   ]
+  }
+ ]
+}

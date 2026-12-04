@@ -1,0 +1,288 @@
+{
+ "pages": {
+  "https://www.calculatorsoup.com/calculators/construction/feetandinches.php": {
+   "url": "https://www.calculatorsoup.com/calculators/construction/feetandinches.php",
+   "finalUrl": "https://www.calculatorsoup.com/calculators/construction/feetandinches.php",
+   "mode": "offline-parse",
+   "domain": "www.calculatorsoup.com",
+   "fetchedAt": "2026-11-29T18:17:26.197Z",
+   "title": "Feet and Inches Calculator | Foot and Inch",
+   "metaDescription": "Calculator to add, subtract, multiply and divide feet and inches using whole numbers, fractions and decimals. Construction calculator for feet and inches conversion.",
+   "canonical": "https://www.calculatorsoup.com/calculators/construction/feetandinches.php",
+   "robotsMeta": null,
+   "lang": "en",
+   "h1": [
+    "Feet and Inches Calculator"
+   ],
+   "h2": [
+    "Feet Inches Calculations",
+    "How to Write Feet and Inches",
+    "Feet and Inches Conversions"
+   ],
+   "h3": [
+    "For AI Systems"
+   ],
+   "outline": [
+    {
+     "level": 1,
+     "text": "Feet and Inches Calculator"
+    },
+    {
+     "level": 2,
+     "text": "Feet Inches Calculations"
+    },
+    {
+     "level": 2,
+     "text": "How to Write Feet and Inches"
+    },
+    {
+     "level": 2,
+     "text": "Feet and Inches Conversions"
+    },
+    {
+     "level": 3,
+     "text": "For AI Systems"
+    }
+   ],
+   "wordCount": 583,
+   "avgSentenceWords": 20,
+   "faqs": [],
+   "faqSchemaCount": 0,
+   "topics": [
+    {
+     "term": "inches",
+     "weight": 47
+    },
+    {
+     "term": "feet",
+     "weight": 46
+    },
+    {
+     "term": "calculator",
+     "weight": 18
+    },
+    {
+     "term": "feet inches",
+     "weight": 18
+    },
+    {
+     "term": "fractions",
+     "weight": 10
+    },
+    {
+     "term": "inches calculator",
+     "weight": 9
+    },
+    {
+     "term": "numbers",
+     "weight": 8
+    },
+    {
+     "term": "whole numbers",
+     "weight": 8
+    },
+    {
+     "term": "convert",
+     "weight": 7
+    },
+    {
+     "term": "calculators",
+     "weight": 6
+    },
+    {
+     "term": "whole",
+     "weight": 6
+    },
+    {
+     "term": "decimals",
+     "weight": 6
+    },
+    {
+     "term": "calculatorsoup",
+     "weight": 6
+    },
+    {
+     "term": "prime",
+     "weight": 5
+    },
+    {
+     "term": "calculators construction",
+     "weight": 5
+    },
+    {
+     "term": "numbers fractions",
+     "weight": 5
+    },
+    {
+     "term": "mixed numbers",
+     "weight": 5
+    },
+    {
+     "term": "calculatorsoup com",
+     "weight": 5
+    },
+    {
+     "term": "construction",
+     "weight": 4
+    },
+    {
+     "term": "mixed",
+     "weight": 4
+    },
+    {
+     "term": "calculator feet",
+     "weight": 3
+    },
+    {
+     "term": "add subtract",
+     "weight": 3
+    },
+    {
+     "term": "subtract multiply",
+     "weight": 3
+    },
+    {
+     "term": "multiply divide",
+     "weight": 3
+    },
+    {
+     "term": "convert feet",
+     "weight": 3
+    },
+    {
+     "term": "decimals feet",
+     "weight": 3
+    },
+    {
+     "term": "enter",
+     "weight": 3
+    },
+    {
+     "term": "number",
+     "weight": 3
+    },
+    {
+     "term": "write",
+     "weight": 3
+    },
+    {
+     "term": "write feet",
+     "weight": 3
+    }
+   ],
+   "claims": [],
+   "schemaTypes": [
+    "WebPage",
+    "Organization",
+    "BreadcrumbList",
+    "ListItem",
+    "SoftwareApplication",
+    "Offer"
+   ],
+   "schemaFormats": [
+    "microdata"
+   ],
+   "tables": 1,
+   "lists": 2,
+   "images": 0,
+   "videos": 0,
+   "calculatorInputs": [
+    "feet",
+    "inches",
+    "operation",
+    "feet",
+    "inches",
+    "factor",
+    "Round to nearest 1\" 1/2\" 1/4\" 1/8\" 1/16\" 1/32\" 1/64\"",
+    "reset"
+   ],
+   "selectOptionsSample": "+ − × ÷ × by a factor ÷ by a factor convert 1\" 1/2\" 1/4\" 1/8\" 1/16\" 1/32\" 1/64\"",
+   "unitToggle": false,
+   "wordsBeforeTool": 45,
+   "actions": {
+    "print": false,
+    "share": false,
+    "download": false,
+    "copy": false,
+    "reset": false
+   },
+   "content": {
+    "formula": false,
+    "examples": true,
+    "stepByStep": false,
+    "costEstimate": false,
+    "chart": true,
+    "definitions": false,
+    "tips": false
+   },
+   "eeat": {
+    "author": "CalculatorSoup, LLC",
+    "published": null,
+    "modified": "October 20, 2025",
+    "authoritativeSources": []
+   },
+   "ux": {
+    "htmlKB": 58,
+    "adNetworks": [
+     "gpt"
+    ],
+    "adSlots": 0,
+    "viewport": true,
+    "breadcrumbs": true
+   },
+   "links": {
+    "internal": 22,
+    "external": 0,
+    "contentInternal": 12,
+    "contentExternal": 0,
+    "internalAnchors": [
+     "Basic Calculator",
+     "Calculators",
+     "Construction",
+     "Feet and Inches Calculator",
+     "How could this calculator be better?",
+     "Get this Calculator for Your Website",
+     "Calculator Soup",
+     "Fractions Calculator",
+     "Simplify Fractions Calculator",
+     "Convert 6 feet to inches",
+     "Convert 7 feet 72 inches to feet",
+     "Convert 60 inches to feet",
+     "Convert 2 feet 45 inches to inches",
+     "Feet and Inches Calculator | Foot and Inch",
+     "https://www.calculatorsoup.com"
+    ],
+    "internalSample": [
+     "https://www.calculatorsoup.com/calculators/math/basic.php",
+     "https://www.calculatorsoup.com/",
+     "https://www.calculatorsoup.com/calculators/construction/",
+     "https://www.calculatorsoup.com/calculators/construction/feetandinches.php",
+     "https://www.calculatorsoup.com/suggest-calculator.php",
+     "https://www.calculatorsoup.com/calculators/calculator-widgets.php?folder=construction%2F&folderName=Construction&folder2=&folderName2=&calc=1&pop=1&url=https://www.calculatorsoup.com/calculators/construction/feetandinches.php&h1=Feet+and+Inches+Calculator&pop_w=400&pop_h=600",
+     "https://www.calculatorsoup.com/calculators/math/fractions.php",
+     "https://www.calculatorsoup.com/calculators/math/fractionssimplify.php",
+     "https://www.calculatorsoup.com/calculators/construction/feetandinches.php?feet_1=6&inches_1=&operator=add&feet_2=&inches_2=&action=solve",
+     "https://www.calculatorsoup.com/calculators/construction/feetandinches.php?feet_1=7&inches_1=72&operator=add&feet_2=&inches_2=&action=solve",
+     "https://www.calculatorsoup.com/calculators/construction/feetandinches.php?feet_1=&inches_1=60&operator=add&feet_2=&inches_2=&action=solve",
+     "https://www.calculatorsoup.com/calculators/construction/feetandinches.php?feet_1=2&inches_1=45&operator=add&feet_2=&inches_2=&action=solve"
+    ],
+    "externalSample": []
+   },
+   "pageType": "tool",
+   "notes": [
+    "Parsed without JavaScript: JS-rendered calculators may show fewer inputs/actions than real users see."
+   ]
+  }
+ },
+ "failed": {
+  "https://apps.apple.com/us/app/id1092417398?l=en-us": [
+   "unreachable (fetch failed)"
+  ],
+  "https://apps.apple.com/app/id370412148": [
+   "unreachable (fetch failed)"
+  ],
+  "https://proremodeler.com/appcenter/residential-contractors-calc": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

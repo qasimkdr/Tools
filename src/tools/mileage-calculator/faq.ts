@@ -1,0 +1,9 @@
+export const faq = [
+  { q: "What is the IRS mileage rate for 2026?", a: "For business use it's 72.5 cents per mile from January 1 to June 30, 2026 and 76 cents per mile from July 1 to December 31, 2026. Medical and military moving miles are 20.5 cents, then 23.5 cents; charity miles stay at 14 cents (IRS, Standard mileage rates)." },
+  { q: "How do I calculate mileage reimbursement?", a: "Multiply the miles by the rate. 500 business miles at 76 cents = 500 × $0.76 = $380.00. For a round trip, double the one-way distance; for repeated trips, multiply by the number of trips." },
+  { q: "Which rate applies if I drove in both halves of 2026?", a: "Use the rate in force on the date of each trip: 72.5 cents for business miles driven through June 30 and 76 cents from July 1. The trip log mode picks the rate from each date for you." },
+  { q: "Can I deduct commuting miles?", a: "No. Driving between your home and your regular place of work is commuting, which isn't deductible. Trips from work to a client, between job sites or to a temporary work location usually count as business miles (IRS Topic 510)." },
+  { q: "Can I deduct tolls and parking too?", a: "For business trips, parking fees and tolls are deductible in addition to the standard mileage rate. They aren't included in the cents-per-mile figure." },
+  { q: "Do employers have to pay the IRS rate?", a: "Not under federal law. Under an accountable plan, reimbursement up to the IRS rate is tax-free to you; anything above it is taxable pay. Some states, such as California, require employers to reimburse necessary expenses. Use the custom rate option for your employer's rate." },
+  { q: "What records do I need for a mileage deduction?", a: "Keep a log with the date, miles, destination and business purpose of each trip, made at or near the time of the trip. Odometer readings at the start and end of the year also help." },
+];

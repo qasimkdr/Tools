@@ -1,0 +1,20 @@
+{
+ "pages": {},
+ "failed": {
+  "https://omnicalculator.com/health/cardiac-output": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.msdmanuals.com/iframe/manual/medical-calculators/cardiacoutput_mc.htm": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.physiologyweb.com/calculators/cardiac_output_calculator.html": [
+   "unreachable (fetch failed)"
+  ],
+  "https://qxmd.com/calculate/calculator_892/cardiac-output-fick-method": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.pearson.com/channels/it/calculators/cardiac-output-calculator": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

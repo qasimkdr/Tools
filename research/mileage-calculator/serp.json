@@ -1,0 +1,145 @@
+{
+ "keywords": {
+  "mileage calculator 2026": {
+   "fetchedAt": "2026-11-29T18:16:44.307Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 1900,
+   "fileKd": 32,
+   "fileIntent": "I",
+   "semrushCompetitor": {
+    "position": 1,
+    "url": "www.calculator.net/mileage-calculator.html"
+   },
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://www.brex.com/tools/mileage-reimburse-calculator",
+     "domain": "www.brex.com",
+     "title": "2026 Mileage Reimbursement Rates & Calculator For All States",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://www.zoho.com/us/expense/mileage-reimbursement-calculator/",
+     "domain": "www.zoho.com",
+     "title": "2026 Mileage reimbursement calculator and rates for USA",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://aspireapp.com/en-us/calculators/mileage-reimbursement-calculator",
+     "domain": "aspireapp.com",
+     "title": "Mileage Reimbursement Calculator",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://www.shoeboxed.com/blog/current-irs-federal-mileage-rate",
+     "domain": "www.shoeboxed.com",
+     "title": "IRS Mileage Rate Calculator 2026",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://www.everlance.com/blog/irs-mileage-calculator",
+     "domain": "www.everlance.com",
+     "title": "Free IRS Mileage Calculator",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://fylehq.com/mileage-reimbursement-calculator",
+     "domain": "fylehq.com",
+     "title": "Mileage Reimbursement Calculator",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://www.landlordstudio.com/calculators/free-mileage-calculator",
+     "domain": "www.landlordstudio.com",
+     "title": "Free Mileage Calculator",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://www.codeitbro.com/tool/mileage-calculator",
+     "domain": "www.codeitbro.com",
+     "title": "Mileage Calculator",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "mileage-calculator",
+ "page": "mileage-calculator",
+ "category": "time-date",
+ "name": "Mileage Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T18:16:44.307Z",
+ "topCompetitors": [
+  {
+   "domain": "zoho.com",
+   "bestRank": 2,
+   "keywords": 1,
+   "urls": [
+    "https://www.zoho.com/us/expense/mileage-reimbursement-calculator/"
+   ]
+  },
+  {
+   "domain": "aspireapp.com",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://aspireapp.com/en-us/calculators/mileage-reimbursement-calculator"
+   ]
+  },
+  {
+   "domain": "shoeboxed.com",
+   "bestRank": 4,
+   "keywords": 1,
+   "urls": [
+    "https://www.shoeboxed.com/blog/current-irs-federal-mileage-rate"
+   ]
+  },
+  {
+   "domain": "everlance.com",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://www.everlance.com/blog/irs-mileage-calculator"
+   ]
+  },
+  {
+   "domain": "fylehq.com",
+   "bestRank": 6,
+   "keywords": 1,
+   "urls": [
+    "https://fylehq.com/mileage-reimbursement-calculator"
+   ]
+  },
+  {
+   "domain": "landlordstudio.com",
+   "bestRank": 7,
+   "keywords": 1,
+   "urls": [
+    "https://www.landlordstudio.com/calculators/free-mileage-calculator"
+   ]
+  },
+  {
+   "domain": "codeitbro.com",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://www.codeitbro.com/tool/mileage-calculator"
+   ]
+  }
+ ]
+}

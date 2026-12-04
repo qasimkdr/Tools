@@ -1,0 +1,20 @@
+{
+ "pages": {},
+ "failed": {
+  "https://www.brex.com/tools/mileage-reimburse-calculator": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.zoho.com/us/expense/mileage-reimbursement-calculator/": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.everlance.com/blog/irs-mileage-calculator": [
+   "unreachable (fetch failed)"
+  ],
+  "https://fylehq.com/mileage-reimbursement-calculator": [
+   "unreachable (fetch failed)"
+  ],
+  "https://www.landlordstudio.com/calculators/free-mileage-calculator": [
+   "unreachable (fetch failed)"
+  ]
+ }
+}

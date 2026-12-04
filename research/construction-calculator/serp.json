@@ -1,0 +1,125 @@
+{
+ "keywords": {
+  "construction calculator": {
+   "fetchedAt": "2026-11-29T18:16:44.358Z",
+   "device": "n/a",
+   "location": "United States (web search tool)",
+   "provider": "agent-websearch",
+   "rankNote": "position in web-search output, not a verified Google rank",
+   "fileVolume": 12100,
+   "fileKd": 36,
+   "fileIntent": "C",
+   "semrushCompetitor": {
+    "position": 4,
+    "url": "www.omnicalculator.com/construction"
+   },
+   "seResultsCount": null,
+   "features": [],
+   "featuredSnippet": null,
+   "peopleAlsoAsk": [],
+   "relatedSearches": [],
+   "organic": [
+    {
+     "rank": 1,
+     "url": "https://apps.apple.com/us/app/id1092417398?l=en-us",
+     "domain": "apps.apple.com",
+     "title": "Construction Calculator 4+",
+     "description": null
+    },
+    {
+     "rank": 2,
+     "url": "https://apps.apple.com/app/id370412148",
+     "domain": "apps.apple.com",
+     "title": "Construction Master 5 Calc",
+     "description": null
+    },
+    {
+     "rank": 3,
+     "url": "https://proremodeler.com/appcenter/residential-contractors-calc",
+     "domain": "proremodeler.com",
+     "title": "residential contractors calc",
+     "description": null
+    },
+    {
+     "rank": 4,
+     "url": "https://apps.apple.com/us/app/id293843441",
+     "domain": "apps.apple.com",
+     "title": "inchCALC+",
+     "description": null
+    },
+    {
+     "rank": 5,
+     "url": "https://www.calculatorsoup.com/calculators/construction/feetandinches.php",
+     "domain": "www.calculatorsoup.com",
+     "title": "Feet and Inches Calculator",
+     "description": null
+    },
+    {
+     "rank": 6,
+     "url": "https://apps.apple.com/us/app/id1493364318",
+     "domain": "apps.apple.com",
+     "title": "Feet&Inches for Builders",
+     "description": null
+    },
+    {
+     "rank": 7,
+     "url": "https://apps.apple.com/us/app/id1551464972",
+     "domain": "apps.apple.com",
+     "title": "Construction Calc",
+     "description": null
+    },
+    {
+     "rank": 8,
+     "url": "https://askjan.org/products/Calculated-Industries-Construction-Master-Construction-Calculator.cfm",
+     "domain": "askjan.org",
+     "title": "Construction Master Construction Calculator",
+     "description": null
+    }
+   ]
+  }
+ },
+ "slug": "construction-calculator",
+ "page": "construction-calculator",
+ "category": "construction",
+ "name": "Construction Calculator",
+ "keywordSource": "data/roadmap.json (Semrush)",
+ "updatedAt": "2026-11-29T18:16:44.358Z",
+ "topCompetitors": [
+  {
+   "domain": "apple.com",
+   "bestRank": 1,
+   "keywords": 5,
+   "urls": [
+    "https://apps.apple.com/us/app/id1092417398?l=en-us",
+    "https://apps.apple.com/app/id370412148",
+    "https://apps.apple.com/us/app/id293843441",
+    "https://apps.apple.com/us/app/id1493364318",
+    "https://apps.apple.com/us/app/id1551464972"
+   ]
+  },
+  {
+   "domain": "proremodeler.com",
+   "bestRank": 3,
+   "keywords": 1,
+   "urls": [
+    "https://proremodeler.com/appcenter/residential-contractors-calc"
+   ]
+  },
+  {
+   "domain": "calculatorsoup.com",
+   "bestRank": 5,
+   "keywords": 1,
+   "urls": [
+    "https://www.calculatorsoup.com/calculators/construction/feetandinches.php"
+   ]
+  },
+  {
+   "domain": "askjan.org",
+   "bestRank": 8,
+   "keywords": 1,
+   "urls": [
+    "https://askjan.org/products/Calculated-Industries-Construction-Master-Construction-Calculator.cfm"
+   ]
+  }
+ ]
+}
